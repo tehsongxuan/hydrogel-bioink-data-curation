@@ -5,6 +5,34 @@
 - Notebook: [`notebooks/03_standardisation_and_quality_checks.ipynb`](../../notebooks/03_standardisation_and_quality_checks.ipynb)
 - Executed report: [`reports/03_standardisation_and_quality_checks.html`](../../reports/03_standardisation_and_quality_checks.html) · [view in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/03_standardisation_and_quality_checks.html)
 
+## Reproducible run (current version)
+
+**Result:** `Phase 03: 12 of 12 checks passed, 0 warning(s), 0 failure(s).` The detailed ledger (`validation_summary.csv`) records 674 of 674 checks passed. Published run: 27 November 2026, on Windows with the pinned environment, after Phases 00–02.
+
+**How to run.** From the repository root, download the source files with `python scripts/download_data.py`. Open the notebook, select the kernel built from `environment.yml`, then choose **Kernel → Restart Kernel and Run All Cells**. Phases run in order, because each phase reads the outputs of the phase before it.
+
+| Check | What is checked | Result in the published run |
+|---|---|---|
+| P03-01 | Project folder located | Pass |
+| P03-02 | Phase 01 and Phase 02 manifests present | Pass |
+| P03-03 | All inputs match their manifests, counts and schemas | Pass — 41 files verified; 133 handoff checks passed |
+| P03-04 | Phase 02 tables identical to the reference run | Pass — 26 of 26 tables identical |
+| P03-05 | Every source cell and image record matches the original files | Pass — 39,100 cells and 1,031 image records reconciled |
+| P03-06 | Transformations applied only where supported | Pass — applied 29,900; text preserved 4,600; unit semantics deferred 4,600 |
+| P03-07 | Strain conversion matches the preview and reverses exactly | Pass — 100 percentage cells divided by 100; 2,200 fraction cells kept |
+| P03-08 | Image blanks unchanged and dates standardised | Pass — 1,031 of 1,031 dates; blanks kept as unknown |
+| P03-09 | QC findings linked to exact cells and records | Pass — 25 findings (24 from Phase 02, 1 new); 2,302 links; 415 shear-rate cells below 0.01 s⁻¹ |
+| P03-10 | Structural ledger | Pass — 674 of 674 |
+| P03-11 | Inputs unchanged and outputs written | Pass — 41 inputs unchanged; 13 tables and the run manifest written |
+| P03-12 | Output tables identical to the reference run (SHA-256) | Pass — 11 of 11 comparable tables identical |
+
+What the checks establish:
+- **Standardisation reproduces exactly.** 11 of the 13 output tables are byte-identical to the reference run (P03-12). The other two, `input_verification.csv` and `validation_summary.csv`, record checksums of the Phase 01 and Phase 02 run manifests, which contain run times; they are saved but not compared.
+- **Supporting documents are references only.** Checksums of the publication and supplementary files are kept as reference records; the notebook does not need them to run.
+- **Standard project paths.** The notebook finds the project folder by looking for `README.md`, `environment.yml` and `notebooks/`, and reads every input from its standard location. Paths in the notebook, report and outputs are relative to the project folder, so no personal folder names appear.
+- **Outputs written only after the checks pass.** If any earlier check in the same run fails, the notebook stops with the reason and writes nothing.
+- **Findings with status labels.** The notebook's final section lists its findings as **Verified**, **Preliminary**, **Assumption** or **Unresolved**.
+
 ## Scope and method
 
 **Question:** Can equivalent information be represented consistently without losing the original evidence?
@@ -17,7 +45,7 @@ Validate required fields, ID uniqueness, foreign keys, duplicate records, numeri
 
 The original Phase 3 scope above is retained in full. The executed `03_standardisation_and_quality_checks.ipynb` implements a production standardisation-and-quality-control layer on top of the verified Phase 2 checkpoint. It does not rebuild Phases 1 or 2, does not infer physical sample identity, and does not treat successful software joins as proof of experimental relationships.
 The implemented scope includes:
-- content-addressed discovery and SHA-256 verification of the raw source files, Phase 1 checkpoint, Phase 2 manifest and all 26 Phase 2 exports;
+- SHA-256 verification of the raw source files, the Phase 1 checkpoint, the Phase 2 manifest and all 26 Phase 2 exports, read from their standard project folders;
 - runtime recording for Python, pandas, NumPy, openpyxl and IPython;
 - exact reconciliation of source coordinates against the original rheology ZIP;
 - a 13-rule transformation register tied to the observed Phase 2 source-header mapping;
@@ -33,14 +61,14 @@ The implemented scope includes:
 - deterministic export of 13 CSV tables plus one JSON run manifest; and
 - a final preservation check confirming that the protected inputs remained byte-identical.
 
-The notebook is designed for the lifecycle **save → close Jupyter → reopen Jupyter → Restart Kernel → Run All → complete from top to bottom**. Browser-added filename suffixes can be tolerated only when the file bytes match the hashes recorded in the controlled manifests. Scientific identity is therefore established by content rather than by a convenient filename alone.
+The notebook runs from top to bottom after **Kernel → Restart Kernel and Run All Cells**. Inputs are read from their standard project folders and accepted only when their bytes match the checksums recorded in the upstream manifests, so file identity is established by content rather than by file name.
 
 ## Phase 3 verified results and scientific interpretation
 
 | Phase 3 item | Verified result | Interpretation |
 |---|---|---|
 | Controlled input verification | 41 hash-pinned dependencies resolved and recorded | The Phase 3 run is tied to the raw source snapshot plus the complete Phase 1 and Phase 2 checkpoints rather than to similarly named files |
-| Runtime environment | Python 3.12.15; pandas 2.2.3; NumPy 1.26.4; openpyxl 3.1.5; IPython 9.17.1 | Matches the scientific Python stack used by the preceding checkpoint |
+| Runtime environment | Python 3.12; pandas 2.2.3; NumPy 2.5.3; openpyxl 3.1.5 (pinned in `environment.yml`) | The same pinned environment is used by every phase |
 | Source worksheets | 92 retained | Digital source records; not 92 independent physical samples |
 | Measurement points | 4,600 retained | Nested observations within source worksheets |
 | Source measurement cells | 39,100 retained | Original Phase 2 cell-level evidence remains available alongside Phase 3 standardisation fields |
@@ -60,12 +88,12 @@ The notebook is designed for the lifecycle **save → close Jupyter → reopen J
 
 ### Data-science rationale
 
-**Content-addressed provenance.** Phase 3 accepts controlled inputs by their recorded SHA-256 content rather than trusting a filename alone. This allows a browser-suffixed local copy to be recognised only when it is byte-identical to the expected checkpoint and rejects altered similarly named files.
+**Content-checked provenance.** Phase 3 reads its inputs from the standard project folders and accepts each one only when its SHA-256 checksum matches the value recorded in the upstream manifest. A file with the right name but altered content is rejected.
 **Source-preserving transformation.** `measurement_values_standardised.csv` retains every original Phase 2 measurement-value column and adds canonical-field, rule, evidence, standardised-value, standardised-unit and transformation-status fields. A standardised representation therefore does not erase the source scalar, source unit or exact source coordinate.
 **Validation versus cleaning.** The workflow tests rules without silently repairing the source. A QC finding remains a review signal. Flagged values are not automatically deleted, clipped, imputed, winsorised or replaced.
 **Measurement hierarchy and pseudoreplication.** The 39,100 source cells are nested within 4,600 measurement points and 92 source worksheets. They are not 39,100 independent materials. Preserving this hierarchy is necessary before later summaries, record linkage or model validation.
 **Missingness semantics.** Blank image annotations remain observed unknowns. Structural absence, a literal source token, a numeric zero and a deferred transformation are represented differently so later analysis does not manufacture labels from missing metadata.
-**Idempotence and reproducibility.** The notebook recreates its named Phase 3 outputs from verified upstream inputs and does not append duplicate records on rerun. The run timestamp may change; the scientific content should remain logically stable for the same controlled inputs.
+**Idempotence and reproducibility.** The notebook recreates its named outputs from verified inputs and does not append duplicate records on rerun. Rerunning from a clean download reproduces 11 of the 13 output tables byte for byte; the two remaining tables record checksums of the upstream run manifests, which contain run times.
 
 ### Polymer, hydrogel and rheology interpretation
 
@@ -78,7 +106,7 @@ The notebook is designed for the lifecycle **save → close Jupyter → reopen J
 
 ### Phase 3 output inventory
 
-The Phase 3 notebook generated the following local outputs in its standardisation-and-quality-checks output folder. The executed portable run used a `phase3_outputs/standardisation_and_quality_checks/` folder beside the resolved Phase 2 checkpoint because a canonical repository root was not detected. When the canonical repository structure is available, the notebook supports `data/processed/standardisation_and_quality_checks/`. This inventory describes reproducible local outputs; it does not imply that all source-derived tables should be redistributed publicly.
+The Phase 3 notebook writes the following outputs to `data/processed/standardisation_and_quality_checks/`.
 | Generated filename | Rows | Purpose |
 |---|---:|---|
 | `input_verification.csv` | 41 | Canonical logical paths, resolved local filenames, hashes and verification notes for protected dependencies |

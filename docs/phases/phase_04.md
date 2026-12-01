@@ -5,6 +5,32 @@
 - Notebook: [`notebooks/04_record_linkage_and_analysis_ready_evidence_layer.ipynb`](../../notebooks/04_record_linkage_and_analysis_ready_evidence_layer.ipynb)
 - Executed report: [`reports/04_record_linkage_and_analysis_ready_evidence_layer.html`](../../reports/04_record_linkage_and_analysis_ready_evidence_layer.html) · [view in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/04_record_linkage_and_analysis_ready_evidence_layer.html)
 
+## Reproducible run (current version)
+
+**Result:** `Phase 04: 10 of 10 checks passed, 0 warning(s), 0 failure(s).` The detailed ledger (`phase4_validation_summary.csv`) records 26 of 26 checks passed. Published run: 1 December 2026, on Windows with the pinned environment, after Phases 00–03.
+
+**How to run.** From the repository root, download the source files with `python scripts/download_data.py`. Open the notebook, select the kernel built from `environment.yml`, then choose **Kernel → Restart Kernel and Run All Cells**. Phases run in order, because each phase reads the outputs of the phase before it.
+
+| Check | What is checked | Result in the published run |
+|---|---|---|
+| P04-01 | Project folder located | Pass |
+| P04-02 | All inputs present | Pass — 21 inputs present |
+| P04-03 | Inputs match their upstream manifests | Pass — 20 files matched the Phase 01–03 manifests |
+| P04-04 | Phase 03 tables identical to the reference run | Pass — 11 of 11 comparable tables identical |
+| P04-05 | Phase 03 outputs have the expected rows and columns | Pass — 39,100 values, 4,600 points, 1,031 image records, 25 QC findings, 674 Phase 03 checks |
+| P04-06 | Source keys unique and traceable to the source files | Pass — 92 workbooks; 4,600 point keys; 39,100 value keys; image IDs match `image_index.csv` |
+| P04-07 | Linkage layers keep every row; candidates stay candidates | Pass — 62 candidate stems; 0 confirmed links |
+| P04-08 | QC findings and open questions carried forward | Pass — 25 QC findings; 11 open review items; 26 of 26 ledger checks |
+| P04-09 | Outputs written | Pass — 12 files written |
+| P04-10 | Output tables identical to the reference run (SHA-256) | Pass — 9 of 9 tables identical |
+
+What the checks establish:
+- **Lineage from Phases 01–03.** Every input is checked against the checksum recorded in the manifest of the phase that produced it (P04-03), and the Phase 03 tables are compared with the reference run (P04-04).
+- **Identical results on Windows and Linux.** Every CSV is written with Unix line endings, so output checksums do not depend on the operating system. All 9 comparable output tables are byte-identical to the reference run (P04-10); `phase4_input_file_resolution.csv` records run-specific checksums and is not compared.
+- **Standard project paths.** The notebook finds the project folder by looking for `README.md`, `environment.yml` and `notebooks/`, and reads every input from its standard location. Paths in the notebook, report and outputs are relative to the project folder, so no personal folder names appear.
+- **Outputs written only after the checks pass.** If any earlier check in the same run fails, the notebook stops with the reason and writes nothing.
+- **Findings with status labels.** The notebook's final section lists its findings as **Verified**, **Preliminary**, **Assumption** or **Unresolved**.
+
 ## Scope and method
 
 **Question:** Can the curated rheology, image metadata, acquisition context and QC evidence be linked into an analysis-ready materials-informatics evidence layer without inventing physical sample relationships?
@@ -22,7 +48,7 @@ For each candidate relationship, the notebook records the join basis, source evi
 The original Phase 4 scope above is retained. The submitted notebook and matching HTML report implement the phase as a reproducible checkpoint named `04_record_linkage_and_analysis_ready_evidence_layer.ipynb`.
 
 The implemented scope includes:
-- controlled input resolution for canonical and browser-suffixed filenames, including files such as `input_verification(1).csv`, `validation_summary(2).csv`, `filename_candidates_unconfirmed(2).csv`, `worksheet_register(3).csv`, `ALG-Ph_HA-Ph_rheology_data(5).zip` and `image_index(6).csv`;
+- input resolution from the standard project folders, with each input checked against the manifest of the phase that produced it;
 - verification of the exact Phase 3 checkpoint and Phase 2 evidence files used for linkage;
 - raw-source verification for the rheology archive and `image_index.csv` where available;
 - stable source-coordinate keys for worksheet, point and source-cell provenance;
@@ -38,7 +64,7 @@ The implemented scope includes:
 
 | Phase 4 item | Verified result | Interpretation |
 |---|---:|---|
-| Controlled input roles resolved | 21 | Required raw, Phase 2 and Phase 3 inputs were located, hashed and mapped to canonical roles. Browser suffixes were recorded instead of ignored. |
+| Controlled input roles resolved | 21 | Required raw, Phase 2 and Phase 3 inputs were read from their standard folders, hashed and mapped to their roles; 20 were matched against upstream manifests. |
 | Raw rheology workbook coverage | 92 workbook members | The archive coverage matches the worksheet register used for linkage. |
 | Raw image-index coverage | 1,031 image records | Image metadata remained source-grounded; image pixels were not audited in Phase 4. |
 | Linked measurement evidence layer | 39,100 rows | Source-cell-level evidence was preserved with provenance, transformation status, QC context and candidate linkage information. These rows are not independent material samples. |
@@ -76,9 +102,12 @@ The implemented scope includes:
 
 ### Phase 4 output inventory
 
+All outputs are written to `data/processed/record_linkage_and_analysis_ready_evidence_layer/`.
+
+
 | Output file | Rows | Purpose |
 |---|---:|---|
-| `phase4_input_file_resolution.csv` | 21 | Maps required canonical inputs to the actual uploaded filenames, file hashes, roles and resolution notes. |
+| `phase4_input_file_resolution.csv` | 21 | Lists each required input with its role, relative path and SHA-256 checksum. |
 | `linked_measurement_evidence_layer.csv` | 39,100 | Long source-cell-level rheology evidence table with provenance, transformation status, QC context and candidate worksheet linkage. |
 | `measurement_point_linkage_layer.csv` | 4,600 | One row per source measurement point with worksheet context and candidate linkage status. |
 | `image_metadata_linkage_layer.csv` | 1,031 | Image metadata linked back to raw `image_index.csv` identifiers without auditing image pixels. |
@@ -90,6 +119,7 @@ The implemented scope includes:
 | `phase4_data_dictionary.csv` | 138 | Column-level description of the generated Phase 4 outputs. |
 | `phase4_readme_summary.md` | — | Short generated handoff summary, including the optional image-audit note. |
 | `phase4_run_manifest.json` | — | Runtime metadata, input-resolution records, output paths, row counts, hashes and validation summary. |
+| `phase04_checks.csv` | 10 | The ten phase checks from the run, with status and detail. |
 
 ### Phase 4 handoff
 

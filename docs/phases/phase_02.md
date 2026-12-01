@@ -5,6 +5,34 @@
 - Notebook: [`notebooks/02_schema_and_quality_control.ipynb`](../../notebooks/02_schema_and_quality_control.ipynb)
 - Executed report: [`reports/02_schema_and_quality_control.html`](../../reports/02_schema_and_quality_control.html) · [view in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/02_schema_and_quality_control.html)
 
+## Reproducible run (current version)
+
+**Result:** `Phase 02: 12 of 12 checks passed, 0 warning(s), 0 failure(s).` The detailed ledger (`validation_summary.csv`) records 43 of 43 structural and reconciliation checks passed. Published run: 27 November 2026, on Windows with the pinned environment, after Phases 00–01.
+
+**How to run.** From the repository root, download the source files with `python scripts/download_data.py`. Open the notebook, select the kernel built from `environment.yml`, then choose **Kernel → Restart Kernel and Run All Cells**. Phases run in order, because each phase reads the outputs of the phase before it.
+
+| Check | What is checked | Result in the published run |
+|---|---|---|
+| P02-01 | Project folder located | Pass |
+| P02-02 | Source files and Phase 01 manifest present | Pass |
+| P02-03 | Phase 01 files match its run manifest | Pass — 13 files matched |
+| P02-04 | Phase 01 tables identical to the reference audit | Pass — 11 of 11 tables identical |
+| P02-05 | Every worksheet, point and cell represented | Pass — 92 worksheets, 4,600 points, 39,100 cells |
+| P02-06 | Every image record represented with its expected file name | Pass — 1,031 records; `completeness_sam` 943 blank; `contain_sps` 922 blank |
+| P02-07 | Data dictionary covers every field | Pass — 37 fields across 4 tables |
+| P02-08 | Non-positive responses match Phase 01 | Pass — 20 cells in 8 worksheets, same locations as Phase 01 |
+| P02-09 | Value-QC findings match the reference run | Pass — 24 findings |
+| P02-10 | Structural and reconciliation checks | Pass — 43 of 43 (`validation_summary.csv`) |
+| P02-11 | Inputs unchanged and outputs written | Pass — 14 inputs unchanged; 26 tables and the run manifest written |
+| P02-12 | Output tables identical to the reference run (SHA-256) | Pass — 26 of 26 tables identical |
+
+What the checks establish:
+- **Lineage from Phase 01.** Each Phase 01 table is checked against the checksum recorded in the Phase 01 run manifest (P02-03) and against the reference audit (P02-04). The run manifest itself is not compared, because it records the time of each run.
+- **The schema reproduces exactly.** All 26 output tables are byte-identical to the reference run (P02-12).
+- **Standard project paths.** The notebook finds the project folder by looking for `README.md`, `environment.yml` and `notebooks/`, and reads every input from its standard location. Paths in the notebook, report and outputs are relative to the project folder, so no personal folder names appear.
+- **Outputs written only after the checks pass.** If any earlier check in the same run fails, the notebook stops with the reason and writes nothing.
+- **Findings with status labels.** The notebook's final section lists its findings as **Verified**, **Preliminary**, **Assumption** or **Unresolved**.
+
 ## Scope and method
 
 **Question:** What real-world entity does one row represent in each table?

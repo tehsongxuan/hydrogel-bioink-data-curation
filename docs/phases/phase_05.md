@@ -5,6 +5,31 @@
 - Notebook: [`notebooks/05_hydrogel_rheology_and_printing_context_analysis.ipynb`](../../notebooks/05_hydrogel_rheology_and_printing_context_analysis.ipynb)
 - Executed report: [`reports/05_hydrogel_rheology_and_printing_context_analysis.html`](../../reports/05_hydrogel_rheology_and_printing_context_analysis.html) · [view in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/05_hydrogel_rheology_and_printing_context_analysis.html)
 
+## Reproducible run (current version)
+
+**Result:** `Phase 05: 8 of 8 checks passed, 0 warning(s), 0 failure(s).` The detailed ledger (`phase5_validation_summary.csv`) records 86 of 86 checks passed, and all 25 figures were saved. Published run: 1 December 2026, on Windows with the pinned environment, after Phases 00–04.
+
+**How to run.** From the repository root, download the source files with `python scripts/download_data.py`. Open the notebook, select the kernel built from `environment.yml`, then choose **Kernel → Restart Kernel and Run All Cells**. Phases run in order, because each phase reads the outputs of the phase before it.
+
+| Check | What is checked | Result in the published run |
+|---|---|---|
+| P05-01 | Project folder located | Pass |
+| P05-02 | Phase 04 outputs present | Pass — 10 inputs present |
+| P05-03 | Phase 04 outputs match its run manifest | Pass — 9 files matched |
+| P05-04 | Phase 04 tables identical to the reference run | Pass — 9 of 9 comparable tables identical |
+| P05-05 | Phase 04 columns and row counts as expected | Pass — 40 input-contract checks; 4,600 points, 1,031 image records, 62 candidate stems |
+| P05-06 | Outputs and validation ledger written | Pass — 20 tables; 86 of 86 ledger checks; manifest written |
+| P05-07 | All figures saved | Pass — 25 of 25 figures; gallery written |
+| P05-08 | Output tables identical to the reference run (SHA-256) | Pass — 18 of 18 tables identical |
+
+What the checks establish:
+- **Lineage from Phase 04.** Every Phase 04 table is checked against the Phase 04 run manifest (P05-03) and against the reference run (P05-04).
+- **Identical results on Windows and Linux.** Every CSV is written with Unix line endings. The per-worksheet log–log viscosity slope is rounded to 12 decimal places, because the last digits of a least-squares fit differ between operating systems' numerical libraries (relative difference about 4 × 10⁻¹⁵); no screening label changes. All 18 comparable output tables are byte-identical to the reference run (P05-08).
+- **No automatic installation.** The notebook checks that the required packages are available and stops with a message if one is missing; the environment is set up once from `environment.yml`.
+- **Standard project paths.** The notebook finds the project folder by looking for `README.md`, `environment.yml` and `notebooks/`, and reads every input from its standard location. Paths in the notebook, report and outputs are relative to the project folder, so no personal folder names appear.
+- **Outputs written only after the checks pass.** If any earlier check in the same run fails, the notebook stops with the reason and writes nothing.
+- **Findings with status labels.** The notebook's final section lists its findings as **Verified**, **Preliminary**, **Assumption** or **Unresolved**.
+
 ## Scope and method
 
 **Question:** What patterns occur in validated, comparable measurements?
@@ -16,11 +41,11 @@ Explore image and printing metadata only if source-defined identifiers link them
 
 ## Phase 5 implementation status
 
-The original Phase 5 scope and handoff statement above are retained. The submitted `05_hydrogel_rheology_and_printing_context_analysis.ipynb` and matching HTML export document a completed descriptive-analysis checkpoint using the verified Phase 4 evidence layer. The notebook ran in the selected Windows `Python (hydrogel-bioink)` environment, producing the named outputs below. These results refer to that executed run; they are not an independent verification of physical-sample identity or a predictive model.
+The original Phase 5 scope and handoff statement above are retained. The submitted `05_hydrogel_rheology_and_printing_context_analysis.ipynb` and matching HTML export document a completed descriptive-analysis checkpoint using the verified Phase 4 evidence layer. The published run used the pinned environment from `environment.yml` on Windows, producing the named outputs below. These results refer to that executed run; they are not an independent verification of physical-sample identity or a predictive model.
 
 The implemented workflow includes:
-- a kernel-specific start-up check for NumPy, pandas, Matplotlib and IPython, with a bounded one-time Matplotlib installation attempt when it is missing; the executed report says Matplotlib was already available in this particular run;
-- documented project-root discovery and controlled input resolution for all ten required Phase 4 CSV/JSON files;
+- a start-up package check for NumPy, pandas, Matplotlib and IPython; a missing package stops the notebook with a message rather than being installed automatically;
+- standard project-folder detection and input resolution for all ten required Phase 4 CSV/JSON files, each checked against the Phase 4 run manifest;
 - source-provenance, field-presence, record-count and output-validation checks;
 - distinction among 39,100 source-cell evidence rows, 4,600 measurement points and 92 source rheology worksheets, so nested observations are not mistaken for independent formulations;
 - exploratory steady-shear curves, log-scale eligibility screening and worksheet-level apparent shear-thinning diagnostics;

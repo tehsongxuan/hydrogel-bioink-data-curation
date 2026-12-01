@@ -5,6 +5,35 @@
 - Notebook: [`notebooks/01_zenodo_source_audit.ipynb`](../../notebooks/01_zenodo_source_audit.ipynb)
 - Executed report: [`reports/01_zenodo_source_audit.html`](../../reports/01_zenodo_source_audit.html) · [view in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/01_zenodo_source_audit.html)
 
+## Reproducible run (current version)
+
+**Result:** `Phase 01: 14 of 14 checks passed, 0 warning(s), 0 failure(s).` Published run: 25 November 2026, on Windows with the pinned environment, from a clean download.
+
+**How to run.** From the repository root, download the source files with `python scripts/download_data.py`. Open the notebook, select the kernel built from `environment.yml`, then choose **Kernel → Restart Kernel and Run All Cells**. Phases run in order, because each phase reads the outputs of the phase before it.
+
+| Check | What is checked | Result in the published run |
+|---|---|---|
+| P01-01 | Project folder located | Pass |
+| P01-02 | Source files present | Pass — both files present |
+| P01-03 | Source files match the audited release (MD5) | Pass — both checksums match |
+| P01-04 | Archive is safe and intact | Pass — 94 members; paths safe, names unique, CRC passed |
+| P01-05 | Workbook count matches the published audit | Pass — 92 workbooks: 46 modulus, 46 viscosity |
+| P01-06 | All workbooks readable | Pass — 92 of 92 read, 0 errors |
+| P01-07 | Worksheet and row counts match the published audit | Pass — 92 worksheets, 4,600 measurement rows |
+| P01-08 | Header vocabulary matches the published audit | Pass — 13 distinct headers |
+| P01-09 | Image index readable with consistent row widths | Pass — 1,031 records × 7 columns |
+| P01-10 | Image index matches the published audit | Pass — `image_id` unique |
+| P01-11 | Candidate correspondences match the published audit | Pass — 62 file-name stems; 30 with one workbook in each folder |
+| P01-12 | Source files unchanged during the audit | Pass — SHA-256 identical before and after |
+| P01-13 | Issue count matches the published audit | Pass — 15 findings logged |
+| P01-14 | Audit tables identical to the published audit (SHA-256) | Pass — 11 of 11 tables identical |
+
+What the checks establish:
+- **The audit reproduces exactly.** All 11 audit tables are byte-identical to the reference run (P01-14). Tables are sorted with explicit rules, so rows with equal counts appear in the same order on every computer.
+- **Standard project paths.** The notebook finds the project folder by looking for `README.md`, `environment.yml` and `notebooks/`, and reads every input from its standard location. Paths in the notebook, report and outputs are relative to the project folder, so no personal folder names appear.
+- **Outputs written only after the checks pass.** If any earlier check in the same run fails, the notebook stops with the reason and writes nothing.
+- **Findings with status labels.** The notebook's final section lists its findings as **Verified**, **Preliminary**, **Assumption** or **Unresolved**.
+
 ## Scope and method
 
 **Question:** What files, fields, units, identifiers, and relationships are actually present?
@@ -38,7 +67,7 @@ The original Phase 1 scope above is retained in full. The following results desc
 **Profiling before transformation.** Column profiles describe missing values, numeric content, distinct values and numerical ranges before conversion, imputation or aggregation. The audit preserves unknown information instead of replacing blank metadata with zero or an assumed outcome. It records potential problems so later decisions can cite explicit evidence.
 **Granularity and independence.** The 4,600 rows are measurement points nested within rheology workbooks. Treating each point as an independent material would overstate the available evidence and could produce pseudoreplication. Later model evaluation must keep dependent observations together once the source-supported experimental hierarchy is established.
 **Record linkage.** Matching workbook stems can suggest a correspondence between viscosity and modulus exports. A matching string does not establish that measurements were made on the same physical sample, batch or replicate. Similarly, an image-index identifier is not automatically a formulation or sample identifier. These distinctions constrain joins and prevent unsupported many-to-many relationships.
-**Reproducibility.** The notebook initializes its imports, configuration and audit objects in execution order. It reports the running package versions, reads the two source files and regenerates named outputs instead of appending duplicate results. The submitted export contains completed outputs for all nine code cells and no Python error traceback. Its execution labels are `4, 6, 8, …, 20`; that export alone does not independently verify a fresh-kernel execution sequence.
+**Reproducibility.** The notebook initializes its imports, configuration and audit objects in execution order. It reports the running package versions, reads the two source files and regenerates named outputs instead of appending duplicate results. The published report comes from a fresh-kernel run (**Restart Kernel and Run All Cells**), and check P01-14 confirms that all 11 audit tables are identical to the reference run.
 
 ### Materials-science context
 
