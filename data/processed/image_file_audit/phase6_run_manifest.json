@@ -1,27 +1,26 @@
 {
-  "run_id": "phase6_20261012T042010Z",
+  "run_id": "phase6_20261201T164704Z",
   "phase": "Phase 6 - Image-file Audit, Image Metadata Validation and Exploratory Image Analysis",
-  "started_at_utc": "2026-10-12T04:20:10.902525+00:00",
-  "finished_at_utc": "2026-10-12T04:23:32.868088+00:00",
-  "duration_seconds": 201.965563,
-  "project_root": "C:\\Users\\sufer\\Documents\\hydrogel-bioink",
-  "raw_dir": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\raw\\zenodo_19602891",
-  "output_dir": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\image_file_audit_optional",
-  "python_executable": "C:\\Users\\sufer\\anaconda3\\envs\\hydrogel-bioink\\python.exe",
-  "python_version": "3.12.15 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:14:50) [MSC v.1942 64 bit (AMD64)]",
+  "started_at_utc": "2026-12-01T16:47:04.518714+00:00",
+  "finished_at_utc": "2026-12-01T16:51:56.890045+00:00",
+  "duration_seconds": 292.371331,
+  "project_root": ".",
+  "raw_dir": "data/raw/zenodo_19602891",
+  "output_dir": "data/processed/image_file_audit",
+  "python_version": "3.12.16 | packaged by conda-forge | (main, Oct 26 2026, 11:29:01) [MSC v.1944 64 bit (AMD64)]",
   "platform": "Windows-11-10.0.26200-SP0",
   "scikit_image_requested": false,
   "scikit_image_available": false,
   "scikit_image_import_status": "skipped",
   "scikit_image_import_message": "scikit-image was skipped; NumPy-only image feature methods will be used.",
-  "threshold_fallback": "numpy_histogram_otsu_when_scikit_image_unavailable",
+  "threshold_method": "numpy_histogram_otsu",
   "config": {
     "phase_name": "Phase 6 - Image-file Audit, Image Metadata Validation and Exploratory Image Analysis",
     "archive_name": "images.zip",
     "image_index_name": "image_index.csv",
-    "raw_subdir": "data\\raw\\zenodo_19602891",
-    "processed_subdir": "data\\processed",
-    "output_subdir": "data\\processed\\image_file_audit_optional",
+    "raw_subdir": "data/raw/zenodo_19602891",
+    "processed_subdir": "data/processed",
+    "output_subdir": "data/processed/image_file_audit",
     "figures_subdir_name": "figures",
     "max_preview_dimension_px": 768,
     "feature_dimension_px": 512,
@@ -36,8 +35,7 @@
   "input_summary": [
     {
       "logical_name": "images_zip",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\raw\\zenodo_19602891\\images.zip",
-      "relative_path": "data\\raw\\zenodo_19602891\\images.zip",
+      "relative_path": "data/raw/zenodo_19602891/images.zip",
       "mandatory": true,
       "role": "Original raw image archive",
       "exists": true,
@@ -47,8 +45,7 @@
     },
     {
       "logical_name": "image_index_csv",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\raw\\zenodo_19602891\\image_index.csv",
-      "relative_path": "data\\raw\\zenodo_19602891\\image_index.csv",
+      "relative_path": "data/raw/zenodo_19602891/image_index.csv",
       "mandatory": true,
       "role": "Source image metadata table",
       "exists": true,
@@ -58,134 +55,122 @@
     },
     {
       "logical_name": "phase4_validation_summary",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\phase4_validation_summary.csv",
-      "relative_path": "data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\phase4_validation_summary.csv",
+      "relative_path": "data/processed/record_linkage_and_analysis_ready_evidence_layer/phase4_validation_summary.csv",
       "mandatory": false,
       "role": "Phase 4 supporting evidence and linkage boundary file",
       "exists": true,
-      "file_size_bytes": 3789,
-      "sha256": "34e65e2e7449b9ec02cdc42cefca5dc65d8b797f74331d8567cd20232e559d38",
+      "file_size_bytes": 3762,
+      "sha256": "af7e622d3ae4b7cd4c0e692dc30073469e0f2e4a5dfbae9611836c25449368c2",
       "status": "available"
     },
     {
       "logical_name": "phase4_run_manifest",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\phase4_run_manifest.json",
-      "relative_path": "data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\phase4_run_manifest.json",
+      "relative_path": "data/processed/record_linkage_and_analysis_ready_evidence_layer/phase4_run_manifest.json",
       "mandatory": false,
       "role": "Phase 4 supporting evidence and linkage boundary file",
       "exists": true,
-      "file_size_bytes": 21385,
-      "sha256": "c7e5760997a72afc9f338b89f73aa496d6897ec85c383680a615e8747644b0a9",
+      "file_size_bytes": 15654,
+      "sha256": "dfd57573e847b07155a63b0b9566d91246bce5030d3a877f9651839dda2f9d41",
       "status": "available"
     },
     {
       "logical_name": "qc_linkage_summary",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\qc_linkage_summary.csv",
-      "relative_path": "data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\qc_linkage_summary.csv",
+      "relative_path": "data/processed/record_linkage_and_analysis_ready_evidence_layer/qc_linkage_summary.csv",
       "mandatory": false,
       "role": "Phase 4 supporting evidence and linkage boundary file",
       "exists": true,
-      "file_size_bytes": 8779,
-      "sha256": "116548169a6f849aef82b48753f493ce2ca03a5d171b7f12e1d0f9106b4a6671",
+      "file_size_bytes": 8753,
+      "sha256": "713440a3d15c1d66e5fd548f4b9ff16ef84cb892beea3263781bd75299e71d8c",
       "status": "available"
     },
     {
       "logical_name": "candidate_rheology_image_linkage",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\candidate_rheology_image_linkage.csv",
-      "relative_path": "data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\candidate_rheology_image_linkage.csv",
+      "relative_path": "data/processed/record_linkage_and_analysis_ready_evidence_layer/candidate_rheology_image_linkage.csv",
       "mandatory": false,
       "role": "Phase 4 supporting evidence and linkage boundary file",
       "exists": true,
-      "file_size_bytes": 22937,
-      "sha256": "f6314d467ccf0c516d08475d287b1a9e94b430f025ea1f584227049d41e58e42",
+      "file_size_bytes": 22874,
+      "sha256": "d129af89e75a41c533943b535d37724fa5235d2364efa96ecda84b3839ee5b1e",
       "status": "available"
     },
     {
       "logical_name": "image_metadata_linkage_layer",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\image_metadata_linkage_layer.csv",
-      "relative_path": "data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\image_metadata_linkage_layer.csv",
+      "relative_path": "data/processed/record_linkage_and_analysis_ready_evidence_layer/image_metadata_linkage_layer.csv",
       "mandatory": false,
       "role": "Phase 4 supporting evidence and linkage boundary file",
       "exists": true,
-      "file_size_bytes": 549169,
-      "sha256": "d9155262e0126c0dbaf0b916b53148298969a9ba729c2ab9d30b547604beea5d",
+      "file_size_bytes": 548137,
+      "sha256": "d8821221f8f033493aad330888637989f657376fd05747d983fca698d07eb5ae",
       "status": "available"
     },
     {
       "logical_name": "unresolved_linkage_review_items",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\unresolved_linkage_review_items.csv",
-      "relative_path": "data\\processed\\record_linkage_and_analysis_ready_evidence_layer\\unresolved_linkage_review_items.csv",
+      "relative_path": "data/processed/record_linkage_and_analysis_ready_evidence_layer/unresolved_linkage_review_items.csv",
       "mandatory": false,
       "role": "Phase 4 supporting evidence and linkage boundary file",
       "exists": true,
-      "file_size_bytes": 2810,
-      "sha256": "a6ac675bf398343b459e19bc99563e618bd2ccee3d172dd87161261b5d779ec4",
+      "file_size_bytes": 2798,
+      "sha256": "75f7d18ceb657f02c236d095976e567f33e6b6ce76de4b48f5ea1c3f38a1a663",
       "status": "available"
     },
     {
       "logical_name": "phase5_validation_summary",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_validation_summary.csv",
-      "relative_path": "data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_validation_summary.csv",
+      "relative_path": "data/processed/hydrogel_rheology_and_printing_context_analysis/phase5_validation_summary.csv",
       "mandatory": false,
       "role": "Phase 5 supporting validation and analysis-boundary file",
       "exists": true,
-      "file_size_bytes": 16189,
-      "sha256": "5b14d5bcb03aef8b986d15c58ab3e8131ac9771a7a636549d3777c67b469d60b",
+      "file_size_bytes": 16053,
+      "sha256": "5b66840e17a4e8975becb5eb85d9f06121c2cdf97f69e06b6c76de259454385d",
       "status": "available"
     },
     {
       "logical_name": "phase5_run_manifest",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_run_manifest.json",
-      "relative_path": "data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_run_manifest.json",
+      "relative_path": "data/processed/hydrogel_rheology_and_printing_context_analysis/phase5_run_manifest.json",
       "mandatory": false,
       "role": "Phase 5 supporting validation and analysis-boundary file",
       "exists": true,
-      "file_size_bytes": 19519,
-      "sha256": "ff78705cacb78ee43580ed7f7e44f547fe14b79b5b6c2b4b40a994787bc9fac1",
+      "file_size_bytes": 19491,
+      "sha256": "2a79e6674769cd42110e94a4a25fa996149c1e3ee658e3f06ae3fb8800dce314",
       "status": "available"
     },
     {
       "logical_name": "phase5_input_file_resolution",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_input_file_resolution.csv",
-      "relative_path": "data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_input_file_resolution.csv",
+      "relative_path": "data/processed/hydrogel_rheology_and_printing_context_analysis/phase5_input_file_resolution.csv",
       "mandatory": false,
       "role": "Phase 5 supporting validation and analysis-boundary file",
       "exists": true,
-      "file_size_bytes": 2485,
-      "sha256": "d073cd07077735361a307e861cfc24582cf41aac2d5afc91eacc3f329b473e73",
+      "file_size_bytes": 2474,
+      "sha256": "d8d6fa1799008ee54773bffaeebccfbfe50d34d033be0b170595754e5d7cea1b",
       "status": "available"
     },
     {
       "logical_name": "phase5_qc_and_boundary_summary",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_qc_and_boundary_summary.csv",
-      "relative_path": "data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_qc_and_boundary_summary.csv",
+      "relative_path": "data/processed/hydrogel_rheology_and_printing_context_analysis/phase5_qc_and_boundary_summary.csv",
       "mandatory": false,
       "role": "Phase 5 supporting validation and analysis-boundary file",
       "exists": true,
-      "file_size_bytes": 765,
-      "sha256": "8864f01b531452a879ebcbdcccf542c8afceb6e2cb6b060e8f5803acdb1d0257",
+      "file_size_bytes": 758,
+      "sha256": "07bdf4eb554e1ce8a7f5cf0f28f7d486dfd2bc686a4f4b020aa45e568b278aa6",
       "status": "available"
     },
     {
       "logical_name": "phase5_analysis_boundary_table",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_analysis_boundary_table.csv",
-      "relative_path": "data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_analysis_boundary_table.csv",
+      "relative_path": "data/processed/hydrogel_rheology_and_printing_context_analysis/phase5_analysis_boundary_table.csv",
       "mandatory": false,
       "role": "Phase 5 supporting validation and analysis-boundary file",
       "exists": true,
-      "file_size_bytes": 1415,
-      "sha256": "39bdbafa317393981b6946a092e6647a56fdfb481992ac5d912df1a795ff32bb",
+      "file_size_bytes": 1409,
+      "sha256": "5c55422d621c24bff4cf7f9a1cb6a18df431c4504d6c21780e060d80f5133641",
       "status": "available"
     },
     {
       "logical_name": "phase5_data_dictionary",
-      "expected_path": "C:\\Users\\sufer\\Documents\\hydrogel-bioink\\data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_data_dictionary.csv",
-      "relative_path": "data\\processed\\hydrogel_rheology_and_printing_context_analysis\\phase5_data_dictionary.csv",
+      "relative_path": "data/processed/hydrogel_rheology_and_printing_context_analysis/phase5_data_dictionary.csv",
       "mandatory": false,
       "role": "Phase 5 supporting validation and analysis-boundary file",
       "exists": true,
-      "file_size_bytes": 6343,
-      "sha256": "3138321a037e0fc8ef1dd6503561e5b5c5c5e9c335f979dc51352df99508b260",
+      "file_size_bytes": 6294,
+      "sha256": "9abcaea47fedcbde43b311c12c0be05a64ec4bcafbc7c4f44e6f6ed3e9602a7b",
       "status": "available"
     }
   ],
@@ -214,274 +199,317 @@
   ],
   "output_inventory": [
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_01_image_file_format_counts.png",
+      "relative_path": "data/processed/image_file_audit/.gitkeep",
+      "file_name": ".gitkeep",
+      "file_size_bytes": 1,
+      "suffix": ""
+    },
+    {
+      "relative_path": "data/processed/image_file_audit/figures/.gitkeep",
+      "file_name": ".gitkeep",
+      "file_size_bytes": 1,
+      "suffix": ""
+    },
+    {
+      "relative_path": "data/processed/image_file_audit/figures/phase6_01_image_file_format_counts.png",
       "file_name": "phase6_01_image_file_format_counts.png",
       "file_size_bytes": 27444,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_02_image_index_matching_coverage.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_02_image_index_matching_coverage.png",
       "file_name": "phase6_02_image_index_matching_coverage.png",
       "file_size_bytes": 33705,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_03_image_dimensions_scatter.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_03_image_dimensions_scatter.png",
       "file_name": "phase6_03_image_dimensions_scatter.png",
       "file_size_bytes": 37013,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_04_metadata_missingness_map.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_04_metadata_missingness_map.png",
       "file_name": "phase6_04_metadata_missingness_map.png",
       "file_size_bytes": 41264,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_05_ink_type_distribution.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_05_ink_type_distribution.png",
       "file_name": "phase6_05_ink_type_distribution.png",
       "file_size_bytes": 73911,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_06_printed_shape_distribution.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_06_printed_shape_distribution.png",
       "file_name": "phase6_06_printed_shape_distribution.png",
       "file_size_bytes": 28000,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_07_irradiation_intensity_distribution.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_07_irradiation_intensity_distribution.png",
       "file_name": "phase6_07_irradiation_intensity_distribution.png",
       "file_size_bytes": 27279,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_08_brightness_contrast_scatter.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_08_brightness_contrast_scatter.png",
       "file_name": "phase6_08_brightness_contrast_scatter.png",
       "file_size_bytes": 119493,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_09_foreground_area_by_shape.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_09_foreground_area_by_shape.png",
       "file_name": "phase6_09_foreground_area_by_shape.png",
       "file_size_bytes": 45358,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_10_example_image_grid.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_10_example_image_grid.png",
       "file_name": "phase6_10_example_image_grid.png",
       "file_size_bytes": 2510944,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_11_source_processed_comparison.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_11_source_processed_comparison.png",
       "file_name": "phase6_11_source_processed_comparison.png",
-      "file_size_bytes": 2033381,
+      "file_size_bytes": 2033392,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_12_example_grid_by_ink_type.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_12_example_grid_by_ink_type.png",
       "file_name": "phase6_12_example_grid_by_ink_type.png",
       "file_size_bytes": 3752417,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_13_example_grid_by_shape.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_13_example_grid_by_shape.png",
       "file_name": "phase6_13_example_grid_by_shape.png",
       "file_size_bytes": 2506196,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_14_example_grid_by_irradiation_intensity.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_14_example_grid_by_irradiation_intensity.png",
       "file_name": "phase6_14_example_grid_by_irradiation_intensity.png",
       "file_size_bytes": 4096793,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_15_feature_heatmap_by_ink_type.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_15_feature_heatmap_by_ink_type.png",
       "file_name": "phase6_15_feature_heatmap_by_ink_type.png",
-      "file_size_bytes": 75678,
+      "file_size_bytes": 75680,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_16_feature_heatmap_by_shape.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_16_feature_heatmap_by_shape.png",
       "file_name": "phase6_16_feature_heatmap_by_shape.png",
       "file_size_bytes": 68403,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_17_feature_heatmap_by_irradiation_intensity.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_17_feature_heatmap_by_irradiation_intensity.png",
       "file_name": "phase6_17_feature_heatmap_by_irradiation_intensity.png",
       "file_size_bytes": 71905,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_18_missing_metadata_image_review_panel.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_18_missing_metadata_image_review_panel.png",
       "file_name": "phase6_18_missing_metadata_image_review_panel.png",
       "file_size_bytes": 3953218,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_19_duplicate_group_review_panel.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_19_duplicate_group_review_panel.png",
       "file_name": "phase6_19_duplicate_group_review_panel.png",
       "file_size_bytes": 749471,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\figures\\phase6_20_unusual_image_review_panel.png",
+      "relative_path": "data/processed/image_file_audit/figures/phase6_20_unusual_image_review_panel.png",
       "file_name": "phase6_20_unusual_image_review_panel.png",
       "file_size_bytes": 4339887,
       "suffix": ".png"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_archive_only_images.csv",
+      "relative_path": "data/processed/image_file_audit/phase06_checks.csv",
+      "file_name": "phase06_checks.csv",
+      "file_size_bytes": 1019,
+      "suffix": ".csv"
+    },
+    {
+      "relative_path": "data/processed/image_file_audit/phase6_archive_only_images.csv",
       "file_name": "phase6_archive_only_images.csv",
-      "file_size_bytes": 180,
+      "file_size_bytes": 179,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_data_dictionary.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_data_dictionary.csv",
       "file_name": "phase6_data_dictionary.csv",
-      "file_size_bytes": 2511,
+      "file_size_bytes": 2486,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_duplicate_group_review_panel.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_duplicate_group_review_panel.csv",
       "file_name": "phase6_duplicate_group_review_panel.csv",
-      "file_size_bytes": 4515,
+      "file_size_bytes": 4160,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_duplicate_image_diagnostics.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_duplicate_image_diagnostics.csv",
       "file_name": "phase6_duplicate_image_diagnostics.csv",
-      "file_size_bytes": 485,
+      "file_size_bytes": 482,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_duplicate_image_ids.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_duplicate_image_ids.csv",
       "file_name": "phase6_duplicate_image_ids.csv",
-      "file_size_bytes": 90,
+      "file_size_bytes": 89,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_figure_gallery.html",
+      "relative_path": "data/processed/image_file_audit/phase6_figure_gallery.html",
       "file_name": "phase6_figure_gallery.html",
       "file_size_bytes": 12234,
       "suffix": ".html"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_figure_register.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_figure_register.csv",
       "file_name": "phase6_figure_register.csv",
-      "file_size_bytes": 8530,
+      "file_size_bytes": 8329,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_image_feature_summary.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_image_feature_summary.csv",
       "file_name": "phase6_image_feature_summary.csv",
-      "file_size_bytes": 495391,
+      "file_size_bytes": 416568,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_image_file_inventory.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_image_file_inventory.csv",
       "file_name": "phase6_image_file_inventory.csv",
-      "file_size_bytes": 187822,
+      "file_size_bytes": 186790,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_image_index_profile.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_image_index_profile.csv",
       "file_name": "phase6_image_index_profile.csv",
-      "file_size_bytes": 589,
+      "file_size_bytes": 569,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_image_index_to_archive_linkage.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_image_index_to_archive_linkage.csv",
       "file_name": "phase6_image_index_to_archive_linkage.csv",
-      "file_size_bytes": 275269,
+      "file_size_bytes": 274237,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_image_integrity_properties.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_image_integrity_properties.csv",
       "file_name": "phase6_image_integrity_properties.csv",
-      "file_size_bytes": 694307,
+      "file_size_bytes": 602658,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_image_metadata_feature_layer.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_image_metadata_feature_layer.csv",
       "file_name": "phase6_image_metadata_feature_layer.csv",
-      "file_size_bytes": 855704,
+      "file_size_bytes": 764055,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_input_verification.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_input_verification.csv",
       "file_name": "phase6_input_verification.csv",
-      "file_size_bytes": 5384,
+      "file_size_bytes": 3573,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_metadata_completeness.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_metadata_completeness.csv",
       "file_name": "phase6_metadata_completeness.csv",
-      "file_size_bytes": 1023,
+      "file_size_bytes": 1003,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_metadata_group_feature_summary.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_metadata_group_feature_summary.csv",
       "file_name": "phase6_metadata_group_feature_summary.csv",
-      "file_size_bytes": 7024,
+      "file_size_bytes": 5216,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_missing_metadata_review_panel.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_missing_metadata_review_panel.csv",
       "file_name": "phase6_missing_metadata_review_panel.csv",
-      "file_size_bytes": 886576,
+      "file_size_bytes": 794927,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_output_inventory.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_output_inventory.csv",
       "file_name": "phase6_output_inventory.csv",
-      "file_size_bytes": 5950,
+      "file_size_bytes": 5691,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_qc_findings.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_qc_findings.csv",
       "file_name": "phase6_qc_findings.csv",
-      "file_size_bytes": 971,
+      "file_size_bytes": 967,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_run_manifest.json",
+      "relative_path": "data/processed/image_file_audit/phase6_run_manifest.json",
       "file_name": "phase6_run_manifest.json",
-      "file_size_bytes": 22338,
+      "file_size_bytes": 21840,
       "suffix": ".json"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_unusual_image_review_panel.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_unusual_image_review_panel.csv",
       "file_name": "phase6_unusual_image_review_panel.csv",
-      "file_size_bytes": 1016667,
+      "file_size_bytes": 898284,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_validation_summary.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_validation_summary.csv",
       "file_name": "phase6_validation_summary.csv",
-      "file_size_bytes": 1024,
+      "file_size_bytes": 890,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_visual_group_feature_summary.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_visual_group_feature_summary.csv",
       "file_name": "phase6_visual_group_feature_summary.csv",
-      "file_size_bytes": 1949,
+      "file_size_bytes": 1485,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_visual_review_panel_index.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_visual_review_panel_index.csv",
       "file_name": "phase6_visual_review_panel_index.csv",
-      "file_size_bytes": 26190,
+      "file_size_bytes": 26101,
       "suffix": ".csv"
     },
     {
-      "relative_path": "data\\processed\\image_file_audit_optional\\phase6_zip_file_inventory.csv",
+      "relative_path": "data/processed/image_file_audit/phase6_zip_file_inventory.csv",
       "file_name": "phase6_zip_file_inventory.csv",
-      "file_size_bytes": 187906,
+      "file_size_bytes": 186873,
       "suffix": ".csv"
     }
-  ]
+  ],
+  "output_sha256": {
+    "phase6_archive_only_images.csv": "b281f1d7b63cafed23684846b8f04f369c8a38f90f6e8880fdda8cf0608e8373",
+    "phase6_data_dictionary.csv": "cbaadea6e0f021bbe343515ff4f58ce7a0c6397869e0bd51067a5423bcfa82f5",
+    "phase6_duplicate_group_review_panel.csv": "3d499351977abf3aadc2f343d956c3ef63130cb063fdc3d85be294cfa386b5fc",
+    "phase6_duplicate_image_diagnostics.csv": "1942f75bcf900dcdbfb7eb4d18812c50adf0a1d237ef4f69399085259ede9099",
+    "phase6_duplicate_image_ids.csv": "b6309a09762c33681e5d6fb42b46b43c45063a660451016c30a0c8f9f456c3ec",
+    "phase6_figure_register.csv": "fadded2a90e57a158a597528affd380002389eee93f522234bec61ec5ad92307",
+    "phase6_image_feature_summary.csv": "365de97f609b72dbe44d44c93f1d0be92a2a72cef6204edb8abd8be92be7af36",
+    "phase6_image_file_inventory.csv": "e26606fd6afb5de4405863009f2cc5c94bb9f56736eec38921839a8e204ca425",
+    "phase6_image_index_profile.csv": "32af17427489ff8bf211b4b56defd7ff11952c0858c5c1380584cdb884d86b8e",
+    "phase6_image_index_to_archive_linkage.csv": "f40437dab5b38c18f628a6b8ad12c71f124eb68c267a6637370feac4aafa3019",
+    "phase6_image_integrity_properties.csv": "63a9ec6f22c775f2d798c42a81f562c060e675ac97554652857e53f890ce3a6e",
+    "phase6_image_metadata_feature_layer.csv": "2b3860d049249ff128a9edc39bd021e2502af69de27f7cf46f86264789dab83e",
+    "phase6_input_verification.csv": "2ef2041d4410de7f7c689e5d65530d5bc460eb9562f2e8a21f399eaf67d89153",
+    "phase6_metadata_completeness.csv": "bcc16e22e23efa0dcb9b35d184e649d8d6163b1882b60aac7f669b4c41b0d4d6",
+    "phase6_metadata_group_feature_summary.csv": "4535eb2b42786850522120f9765d1eb57deb78e8da64701c49bda4fba8d33f7c",
+    "phase6_missing_metadata_review_panel.csv": "db1f51e0ca6cdcbe732b68c83e527436f8c73901f88346b2afbe1cb313429284",
+    "phase6_output_inventory.csv": "e3f8b6319f0f7909b7108f41ac5d880766085c252130c0aa9cf494da2ac7d08f",
+    "phase6_qc_findings.csv": "06e91988f0eefb5f63e0efe14c236eab9674b3024b0b6a2a380568ce3315056c",
+    "phase6_unusual_image_review_panel.csv": "6b21338be30ea359bceb892512b6487de48872b67d07c3c6e9be49953fc0809f",
+    "phase6_validation_summary.csv": "11c2305dc3fcc606ff79cb4fe43a2d05c623a663c9da4429d9383f139f3fd442",
+    "phase6_visual_group_feature_summary.csv": "d091bea406ac516bc18727a223018a38ed874ec8b48794f2877ad856ccc548a6",
+    "phase6_visual_review_panel_index.csv": "579052def87bdeeec27f2843cb21c965a4210e40534afb8f4da5c35cc8b1ff3f",
+    "phase6_zip_file_inventory.csv": "c0741b59cd45401ce00ceb4c6dea8bce85693ac8abf02eb74bc1c001f12db347"
+  }
 }

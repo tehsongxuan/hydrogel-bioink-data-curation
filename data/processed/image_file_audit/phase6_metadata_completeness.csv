@@ -4,5 +4,5 @@ date,1031,1031,0,0.0,18,2025/05/28; 2025/05/29; 2025/06/05; 2025/06/10; 2025/06/
 ink_type_ph,1031,1031,0,0.0,48,ALG2.0; ALG1.0; ALG3.0; ALG4.0; ALG5.0; ALG1.5; ALG2.5; HA1.0,Field complete in supplied image_index.csv.
 shape,1031,1031,0,0.0,4,grid; star; ichou; nose,Field complete in supplied image_index.csv.
 intensity,1031,1031,0,0.0,7,1; 50; 100; 0; 75; 25; 10,Field complete in supplied image_index.csv.
-completeness_sam,1031,88,943,0.9146459747817652,1,no,Missing values retained as missing source metadata; do not impute as experimental measurements.
-contain_sps,1031,109,922,0.8942774005819593,1,no,Missing values retained as missing source metadata; do not impute as experimental measurements.
+completeness_sam,1031,88,943,0.9146459748,1,no,Missing values retained as missing source metadata; do not impute as experimental measurements.
+contain_sps,1031,109,922,0.8942774006,1,no,Missing values retained as missing source metadata; do not impute as experimental measurements.

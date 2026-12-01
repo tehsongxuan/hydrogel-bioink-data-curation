@@ -1,0 +1,11 @@
+﻿check_id,description,status,detail
+P06-01,Project folder located,PASS,repository root found ('hydrogel-github-main')
+P06-02,Source files present,PASS,images.zip and image_index.csv present
+P06-03,Source files identical to the verified download (MD5),PASS,both checksums match
+P06-04,Phase 04 and 05 files match their run manifests,PASS,10 files matched
+P06-05,Archive intact and image index unique,PASS,"1032 archive members, 1031 images, CRC passed; 1031 index records, image_id unique"
+P06-06,Every index record matched to one image file,PASS,1031 of 1031 records matched one file; 0 archive-only images
+P06-07,All images readable,PASS,1031 of 1031 images opened and measured
+P06-08,QC findings and validation ledger written,PASS,3 QC findings; 10 of 10 ledger checks passed
+P06-09,All figures saved,PASS,20 of 20 figures saved; gallery written
+P06-10,Output tables identical to the reference run (SHA-256),PASS,21 of 21 comparable tables identical (2 run-specific tables not compared)
