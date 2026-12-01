@@ -2,14 +2,14 @@
 
 A reproducible data-curation workflow that turns an open hydrogel bioink dataset — raw rheometer exports, a printing image index and 1,031 construct images — into structured, validated and traceable records, and then asks honestly what those records can and cannot support.
 
-**Status:** Phases 00–05 rerun from a clean download with automated PASS/WARN/FAIL checks and byte-identical outputs (December 2026). Phase 06 (optional image audit) is complete in its earlier version and is being updated to the same standard. Planned phases 07–12 are described in the [roadmap](docs/roadmap.md).
+**Status:** Phases 00–06 rerun from a clean download with automated PASS/WARN/FAIL checks and byte-identical outputs (December 2026). Planned phases 07–12 are described in the [roadmap](docs/roadmap.md).
 
 | | |
 |---|---|
 | Source | [Zenodo 19602891](https://doi.org/10.5281/zenodo.19602891): phenol-modified alginate (ALG-Ph) and hyaluronic-acid (HA-Ph) inks for 3D bioprinting ([associated publication](https://doi.org/10.1080/17452759.2026.2671497)) |
 | Rheology | 92 workbooks (46 viscosity, 46 modulus) → 4,600 measurement points → 39,100 source cells, each traceable to its archive member, worksheet, row and header |
 | Images | 1,031 image-index records matched to 1,031 PNG files, with 0 unmatched and 0 unreadable |
-| Validation | Phases 00–05: 61 of 62 phase checks passed (1 expected warning: `images.zip` is needed only for Phase 06), plus 829 detailed ledger checks in Phases 02–05, all passed |
+| Validation | Phases 00–06: 71 of 72 phase checks passed, plus 839 detailed ledger checks in Phases 02–06, all passed. The one warning is from the published Phase 00 run, made before `images.zip` was downloaded |
 | Tools | Python, pandas, NumPy, openpyxl, Matplotlib, Pillow, Jupyter |
 
 ## Phases, notebooks and reports
@@ -35,7 +35,7 @@ flowchart LR
 | 03 | Standardises values with 13 explicit transformation rules, keeping every original value and unit | 12 of 12 · 674 | [ipynb](notebooks/03_standardisation_and_quality_checks.ipynb) | [view](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/03_standardisation_and_quality_checks.html) | [phase 03](docs/phases/phase_03.md) |
 | 04 | Tests which records can be linked, separating candidate links from confirmed ones | 10 of 10 · 26 | [ipynb](notebooks/04_record_linkage_and_analysis_ready_evidence_layer.ipynb) | [view](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/04_record_linkage_and_analysis_ready_evidence_layer.html) | [phase 04](docs/phases/phase_04.md) |
 | 05 | Explores viscosity, G′, G″ and tan δ, and the printing metadata — 25 figures | 8 of 8 · 86 | [ipynb](notebooks/05_hydrogel_rheology_and_printing_context_analysis.ipynb) | [view](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/05_hydrogel_rheology_and_printing_context_analysis.html) · [figures](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/data/processed/hydrogel_rheology_and_printing_context_analysis/phase5_figure_gallery.html) | [phase 05](docs/phases/phase_05.md) |
-| 06 | Audits the image files against the index, computes screening descriptors, flags duplicates — 20 figures | 10 (earlier version) | [ipynb](notebooks/06_image_file_audit_optional.ipynb) | [view](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit_optional.html) · [figures](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/data/processed/image_file_audit/phase6_figure_gallery.html) | [phase 06](docs/phases/phase_06.md) |
+| 06 | Audits the image files against the index, computes screening descriptors, flags duplicates — 20 figures | 10 of 10 · 10 | [ipynb](notebooks/06_image_file_audit.ipynb) | [view](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit.html) · [figures](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/data/processed/image_file_audit/phase6_figure_gallery.html) | [phase 06](docs/phases/phase_06.md) |
 
 The "view" links render the executed notebooks through HTML Preview, a third-party viewer. The same HTML files are stored in [`reports/`](reports/).
 
