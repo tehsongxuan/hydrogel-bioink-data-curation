@@ -2,31 +2,58 @@
 
 [← Back to project README](../../README.md)
 
-- Notebook: [`notebooks/06_image_file_audit_optional.ipynb`](../../notebooks/06_image_file_audit_optional.ipynb)
-- Executed report: [`reports/06_image_file_audit_optional.html`](../../reports/06_image_file_audit_optional.html) · [view in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit_optional.html)
+- Notebook: [`notebooks/06_image_file_audit.ipynb`](../../notebooks/06_image_file_audit.ipynb)
+- Executed report: [`reports/06_image_file_audit.html`](../../reports/06_image_file_audit.html) · [view in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit.html)
+
+## Reproducible run (current version)
+
+**Result:** `Phase 06: 10 of 10 checks passed, 0 warning(s), 0 failure(s).` The detailed ledger (`phase6_validation_summary.csv`) records 10 of 10 checks passed. Published run: 2 December 2026, on Windows with the pinned environment, after Phases 00–05.
+
+**How to run.** From the repository root, download the source files including the image archive with `python scripts/download_data.py --images` (460 MiB). Open the notebook, select the kernel built from `environment.yml`, then choose **Kernel → Restart Kernel and Run All Cells**. Phases run in order, because each phase reads the outputs of the phase before it. Phase 06 takes about 3–5 minutes, because each of the 1,031 images is opened once.
+
+| Check | What is checked | Result in the published run |
+|---|---|---|
+| P06-01 | Project folder located | Pass |
+| P06-02 | Source files present | Pass — `images.zip` and `image_index.csv` present |
+| P06-03 | Source files identical to the verified download (MD5) | Pass — both checksums match |
+| P06-04 | Phase 04 and 05 files match their run manifests | Pass — 10 files matched |
+| P06-05 | Archive intact and image index unique | Pass — 1,032 archive members, 1,031 images, CRC passed; 1,031 index records, `image_id` unique |
+| P06-06 | Every index record matched to one image file | Pass — 1,031 of 1,031 records matched one file; 0 archive-only images |
+| P06-07 | All images readable | Pass — 1,031 of 1,031 images opened and measured |
+| P06-08 | QC findings and validation ledger written | Pass — 3 QC findings; 10 of 10 ledger checks passed |
+| P06-09 | All figures saved | Pass — 20 of 20 figures saved; gallery written |
+| P06-10 | Output tables identical to the reference run (SHA-256) | Pass — 21 of 21 comparable tables identical |
+
+What the checks establish:
+- **The image audit reproduces exactly.** All 21 comparable output tables are byte-identical to the reference run (P06-10), including every image measurement. `phase6_input_verification.csv` and `phase6_output_inventory.csv` record checksums and file sizes from the run itself and are not compared.
+- **Identical results on Windows and Linux.** Every CSV is written with Unix line endings, and decimal values are rounded to 10 decimal places. Grayscale descriptors are computed in double precision (float64), and review panels are sorted with a fixed tie-breaker (score, then source record), because the order of tied rows otherwise depends on the processor.
+- **Lineage from the source and from Phases 04–05.** `images.zip` and `image_index.csv` are checked against the verified download (P06-03), and the Phase 04 and 05 files used for context against their run manifests (P06-04).
+- **Standard project paths.** The notebook finds the project folder by looking for `README.md`, `environment.yml` and `notebooks/`, and reads every input from its standard location. Paths in the notebook, report and outputs are relative to the project folder, so no personal folder names appear. Outputs are written to `data/processed/image_file_audit/`.
+- **No optional switches.** Thresholds always use the NumPy implementation; the optional scikit-image setting and the local Matplotlib cache folder were removed, so results do not depend on an environment variable.
+- **Findings with status labels.** The notebook's final section lists its findings as **Verified**, **Preliminary**, **Assumption** or **Unresolved**.
 
 ## Scope and method
 
 **Question:** Do the physical image files match the curated `image_index.csv` metadata, and are they suitable for later exploratory computer-vision analysis?
 
-This optional phase uses the locally retained `images.zip` archive rather than repeated large uploads. The archive contains the printed-construct image files used by the source dataset, and the audit checks whether the expected filenames match the image-index records, whether the images are readable, and whether the image metadata has enough coverage for cautious exploratory review.
+This phase uses the `images.zip` archive downloaded with `scripts/download_data.py --images`. The archive contains the printed-construct image files used by the source dataset, and the audit checks whether the expected filenames match the image-index records, whether the images are readable, and whether the image metadata has enough coverage for cautious exploratory review.
 
 **Data-science concept:** file-level audit, metadata linkage, image-feature engineering and leakage control must come before computer vision. The notebook treats every image as evidence with provenance, not as an automatic training example.
 
 **Bioink concept:** hydrogel construct images can show visible morphology, shape context and imaging artefacts. They do not by themselves prove material performance, rheology, crosslinking success, printability, cell response or clinical relevance.
 
-**Output and handoff:** image-file inventory, image-index match report, integrity checks, label-distribution summary and optional simple image features. Exit when image files and metadata can be traced without inventing image-to-rheology identity.
+**Output and handoff:** image-file inventory, image-index match report, integrity checks, label-distribution summary and simple image features. Exit when image files and metadata can be traced without inventing image-to-rheology identity.
 
 ## Phase 6 implementation status
 
-The original Phase 6 scope and handoff statement above are retained. The submitted `06_image_file_audit_optional.ipynb` and matching HTML export document a completed image-file audit using the verified Phase 4/5 context and the local `images.zip` archive. The notebook ran in the selected Windows `Python (hydrogel-bioink)` environment. These results refer to that executed run; they are not an independent verification of physical-sample identity, printability or biological outcome.
+The original Phase 6 scope and handoff statement above are retained. The published notebook and HTML report come from a fresh-kernel run on Windows with the pinned environment from `environment.yml`, using the verified `images.zip` archive and the Phase 4/5 outputs.
 
 The implemented workflow includes:
-- restart-kernel-safe project-root discovery and controlled input verification for the image archive, image-index CSV and available Phase 4/5 context files;
+- standard project-folder detection and input verification for the image archive and image-index CSV (MD5 against the verified download) and the Phase 4/5 context files (SHA-256 against their run manifests);
 - direct ZIP integrity testing, file inventory construction and image suffix counting before image decoding;
 - deterministic matching from `image_index.csv` records to archive filenames using documented identifier rules;
 - Pillow-based image readability checks, dimensions, colour mode, hashes and thumbnail-derived descriptors;
-- NumPy-safe image-feature extraction that avoids dependency failure from binary-incompatible `scikit-image` builds under NumPy 2.x;
+- image-feature extraction with NumPy only, including a NumPy implementation of the Otsu threshold;
 - metadata completeness profiling for image ID, date, recorded ink type, recorded shape, irradiation-intensity token, `completeness_sam` and `contain_sps`;
 - simple visual descriptors including brightness, contrast, edge-density cue and foreground-area fraction;
 - duplicate and near-duplicate screening using exact hashes and thumbnail-hash cues;
@@ -41,7 +68,7 @@ The executed Phase 6 run verified the expected image-evidence layer:
 - `0` image files were unreadable.
 - `0` image-index records were unmatched to archive files.
 - `0` archive-only image files were detected.
-- `20` PNG figures and `25` supporting CSV/JSON/HTML outputs were generated.
+- `20` PNG figures and `26` supporting CSV/JSON/HTML outputs were generated, including `phase06_checks.csv`.
 - `10` of `10` validation checks passed, with `0` critical failures.
 - `3` review-level QC findings were recorded: `2` duplicate or near-duplicate diagnostic groups, `943` missing `completeness_sam` values and `922` missing `contain_sps` values.
 

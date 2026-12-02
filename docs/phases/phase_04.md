@@ -127,16 +127,16 @@ The verified Phase 4 outputs form the controlled computational handoff to Phase 
 
 Candidate filename links may be reviewed and visualised as candidate evidence, but they should not be used as confirmed labels, training targets or ground-truth rheology-image relationships. Image metadata can support coverage and grouping checks; it should not be interpreted as image quality or construct geometry until the actual image files are audited.
 
-### Optional bioink-specific Phase 6 and Phase 7 extensions
+### Bioink-specific Phase 6 and Phase 7 extensions
 
-The Phase 4 outputs also make two later bioink-specific extensions realistic, provided they remain explicitly optional and source-bounded.
+The Phase 4 outputs also make two later bioink-specific extensions realistic, provided they remain source-bounded. Phase 6 is now part of the main workflow; Phase 7 remains optional.
 
-| Optional phase | Extension | What it would do | Required source file |
+| Phase | Extension | What it would do | Required source file |
 |---|---|---|---|
-| Optional Phase 6 | Image-file audit | Count image files, check the expected `resized_IMG_{image_id}.png` filename pattern, match images to `image_index.csv`, inspect dimensions, colour mode and corruption, review label balance, and optionally compute simple exploratory image features such as area, brightness or edge density. | `images.zip` |
+| Phase 6 | Image-file audit | Count image files, check the expected `resized_IMG_{image_id}.png` filename pattern, match images to `image_index.csv`, inspect dimensions, colour mode and corruption, review label balance, and optionally compute simple exploratory image features such as area, brightness or edge density. | `images.zip` |
 | Optional Phase 7 | Authors’ model and generation-workflow audit | Inventory the authors’ trained model artefacts and fitted rheology-parameter files, compare them with the curated evidence layer, and assess whether beta-CVAE generation or model reproduction is feasible without treating authors’ artefacts as new experimental ground truth. | `models.zip` and `csv_data_files_generation.zip` |
 
-For Optional Phase 6, the image audit would be scoped as:
+For Phase 6, the image audit is scoped as:
 
 | Phase 6 section | What it does |
 |---|---|
@@ -144,6 +144,6 @@ For Optional Phase 6, the image audit would be scoped as:
 | Image metadata QC | Check missing labels, duplicate image IDs, shape distribution and ink formulation distribution. |
 | Linkage to curated metadata | Connect image records to Phase 4/5 formulation and printing-condition records where the source evidence supports the link. |
 | Basic image inspection | Read dimensions, file integrity, colour mode and corrupted-file status. |
-| Optional simple CV features | Calculate area, brightness and edge-density style features for exploratory analysis, not deep learning yet. |
+| Simple CV features | Calculate area, brightness and edge-density style features for exploratory analysis, not deep learning yet. |
 
 For Optional Phase 7, model comparison remains a reproduction and audit exercise, not proof that the curated Phase 4 tables are ready for supervised hydrogel prediction.
