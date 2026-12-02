@@ -228,7 +228,7 @@ The Phase 4 run expects the verified Phase 3 outputs, the Phase 2 linkage eviden
 4. Open `reports/` and upload the matching report using the exact filename `04_record_linkage_and_analysis_ready_evidence_layer.html`.
 5. Open the updated README and test the new Phase 4 quick-navigation links. The notebook link should open the executable notebook, the HTML-export link should open the stored HTML file, and the **View HTML report in browser** link should render that same report through HTML Preview.
 6. Keep the generated Phase 4 CSV/JSON/Markdown outputs local for now unless selected outputs are separately reviewed for publication and source terms permit redistribution.
-7. Keep `images.zip`, `models.zip` and `csv_data_files_generation.zip` local until Optional Phase 6 or Optional Phase 7 is deliberately started.
+7. Keep `images.zip`, `models.zip` and `csv_data_files_generation.zip` local until Phase 6 or Optional Phase 7 is deliberately started.
 8. Verify that Phase 0, Phase 1, Phase 2 and Phase 3 links still resolve and that no earlier files were accidentally renamed or removed.
 
 Suggested commit messages: `Update README with Phase 4 record-linkage results`, `Add Phase 4 record-linkage notebook`, and `Add Phase 4 record-linkage HTML report`.
@@ -449,9 +449,9 @@ The raw source archive `data/raw/zenodo_19602891/images.zip` is `459.76 MiB` in 
 | Item | Canonical GitHub path | Link |
 |---|---|---|
 | README | `README.md` | [Open repository README](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/README.md) |
-| Executable notebook | `notebooks/06_image_file_audit_optional.ipynb` | [Open notebook](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/notebooks/06_image_file_audit_optional.ipynb) |
-| Executed HTML report | `reports/06_image_file_audit_optional.html` | [Open stored HTML](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit_optional.html) |
-| Browser-view report | `reports/06_image_file_audit_optional.html` | [View executed report in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit_optional.html) |
+| Executable notebook | `notebooks/06_image_file_audit.ipynb` | [Open notebook](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/notebooks/06_image_file_audit.ipynb) |
+| Executed HTML report | `reports/06_image_file_audit.html` | [Open stored HTML](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit.html) |
+| Browser-view report | `reports/06_image_file_audit.html` | [View executed report in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit.html) |
 | Figure gallery | `data/processed/image_file_audit/phase6_figure_gallery.html` | [View Phase 6 figure gallery](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/data/processed/image_file_audit/phase6_figure_gallery.html) |
 | Upload manifest | `data/processed/image_file_audit/phase6_github_upload_manifest.csv` | [Open manifest](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/data/processed/image_file_audit/phase6_github_upload_manifest.csv) |
 
@@ -464,8 +464,8 @@ The Phase 6 repository checkpoint is organised as three documentation/source fil
 | No. | Deliverable | Canonical GitHub path | Direct link | Purpose |
 |---:|---|---|---|---|
 | 1 | Repository README | `README.md` | [Open repository README](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/README.md) | Phase 6 narrative, methodology, interpretation boundaries and publication instructions. |
-| 2 | Phase 6 executable notebook | `notebooks/06_image_file_audit_optional.ipynb` | [Open notebook](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/notebooks/06_image_file_audit_optional.ipynb) | Restart-kernel-safe Python workflow for the image-file audit. |
-| 3 | Phase 6 executed HTML report | `reports/06_image_file_audit_optional.html` | [View report in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit_optional.html) | Executed notebook report with validation output, tables and visual interpretation. |
+| 2 | Phase 6 executable notebook | `notebooks/06_image_file_audit.ipynb` | [Open notebook](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/notebooks/06_image_file_audit.ipynb) | Restart-kernel-safe Python workflow for the image-file audit. |
+| 3 | Phase 6 executed HTML report | `reports/06_image_file_audit.html` | [View report in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit.html) | Executed notebook report with validation output, tables and visual interpretation. |
 
 #### Files 4–23 — 20 scientific figures
 
@@ -536,11 +536,11 @@ hydrogel-bioink-data-curation/
 ├── notebooks/
 │   ├── 00_scope_and_source_registry.ipynb
 │   ├── ...
-│   └── 06_image_file_audit_optional.ipynb
+│   └── 06_image_file_audit.ipynb
 ├── reports/
 │   ├── 00_scope_and_source_registry.html
 │   ├── ...
-│   └── 06_image_file_audit_optional.html
+│   └── 06_image_file_audit.html
 └── data/
     └── processed/
         └── image_file_audit/
@@ -597,7 +597,7 @@ The Phase 4 and Phase 5 context files are supporting evidence. The core Phase 6 
 **Restart-kernel and run-all workflow:**
 
 1. Keep `images.zip` on the local laptop at `hydrogel-bioink/data/raw/zenodo_19602891/images.zip`.
-2. Open `notebooks/06_image_file_audit_optional.ipynb` in the project directory and select **Python (hydrogel-bioink)**.
+2. Open `notebooks/06_image_file_audit.ipynb` in the project directory and select **Python (hydrogel-bioink)**.
 3. Select **Restart Kernel → Run All Cells**. The notebook should not rely on variables from a previous Jupyter session.
 4. Confirm that the input-verification table marks `images_zip` and `image_index_csv` as available.
 5. Check `phase6_validation_summary.csv`; in the submitted run, all 10 validation checks passed and there were 0 critical failures.
@@ -614,7 +614,7 @@ The Phase 6 images and review panels are scientific audit artefacts, not new exp
 
 1. Keep earlier notebooks and reports (Phases 0–5) unchanged; their original navigation is preserved.
 2. Replace the repository-root `README.md` with this revised Markdown file, saved as UTF-8.
-3. Upload `notebooks/06_image_file_audit_optional.ipynb` and `reports/06_image_file_audit_optional.html`.
+3. Upload `notebooks/06_image_file_audit.ipynb` and `reports/06_image_file_audit.html`.
 4. Upload `data/processed/image_file_audit/phase6_figure_gallery.html`, the selected Phase 6 CSV/JSON outputs and the `figures/` directory if image reuse review permits public display.
 5. Do not upload `data/raw/zenodo_19602891/images.zip`; document the local path and source record instead.
 6. Click **View Phase 6 figures in browser** and **View HTML report in browser — Phase 6 image-file audit** in [Quick navigation](../README.md#phases-notebooks-and-reports). If HTML Preview does not display a page, inspect the stored GitHub HTML file directly.

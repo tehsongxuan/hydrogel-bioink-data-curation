@@ -103,7 +103,7 @@ open-materials-hydrogel-bioink-pipeline/
 │   ├── 03_standardisation_and_quality_checks.ipynb
 │   ├── 04_record_linkage_and_analysis_ready_evidence_layer.ipynb
 │   ├── 05_hydrogel_rheology_and_printing_context_analysis.ipynb
-│   ├── 06_image_file_audit_optional.ipynb
+│   ├── 06_image_file_audit.ipynb
 │   ├── 07_authors_model_and_generation_workflow_audit_optional.ipynb
 │   ├── 08_materials_project_api_ingestion.ipynb
 │   ├── 09_matbench_reproduction.ipynb
@@ -137,7 +137,7 @@ notebooks/
 ├── 03_standardisation_and_quality_checks.ipynb
 ├── 04_record_linkage_and_analysis_ready_evidence_layer.ipynb
 ├── 05_hydrogel_rheology_and_printing_context_analysis.ipynb
-├── 06_image_file_audit_optional.ipynb
+├── 06_image_file_audit.ipynb
 ├── 07_authors_model_and_generation_workflow_audit_optional.ipynb
 ├── 08_materials_project_api_ingestion.ipynb
 ├── 09_matbench_reproduction.ipynb
