@@ -453,7 +453,6 @@ The raw source archive `data/raw/zenodo_19602891/images.zip` is `459.76 MiB` in 
 | Executed HTML report | `reports/06_image_file_audit.html` | [Open stored HTML](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit.html) |
 | Browser-view report | `reports/06_image_file_audit.html` | [View executed report in browser](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/reports/06_image_file_audit.html) |
 | Figure gallery | `data/processed/image_file_audit/phase6_figure_gallery.html` | [View Phase 6 figure gallery](https://htmlpreview.github.io/?https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/data/processed/image_file_audit/phase6_figure_gallery.html) |
-| Upload manifest | `data/processed/image_file_audit/phase6_github_upload_manifest.csv` | [Open manifest](https://github.com/tehsongxuan/hydrogel-bioink-data-curation/blob/main/data/processed/image_file_audit/phase6_github_upload_manifest.csv) |
 
 ### Phase 6 complete output register — 48-item plan
 
@@ -545,7 +544,6 @@ hydrogel-bioink-data-curation/
     └── processed/
         └── image_file_audit/
             ├── phase6_figure_gallery.html
-            ├── phase6_github_upload_manifest.csv
             ├── phase6_validation_summary.csv
             ├── phase6_run_manifest.json
             ├── phase6_qc_findings.csv
