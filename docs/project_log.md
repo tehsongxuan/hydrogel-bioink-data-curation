@@ -620,3 +620,10 @@ The Phase 6 images and review panels are scientific audit artefacts, not new exp
 8. Review local paths and source-derived content before committing.
 
 **Suggested commit message:** `Add Phase 6 image-file audit README and outputs`.
+
+## Update: 4 December 2026
+
+- **Dataset licence confirmed.** Zenodo record 19602891 (Colin Zhang, version v0.0.2, published 15 April 2026) is released under CC BY 4.0. The licence findings in Phases 00 and 06 are now Verified. Earlier notes in this log that describe the reuse terms as under review are superseded.
+- **Phase 00 rerun** after `images.zip` was downloaded: 6 of 6 checks passed. All phases now pass all 72 phase checks.
+- **Explanations added** before nine code cells in Phases 02, 03, 05 and 06; no code or outputs changed.
+- **Repository files added:** `LICENSE` (MIT, code and documentation only), `CITATION.cff`, and `data/raw/` in `.gitignore`.
