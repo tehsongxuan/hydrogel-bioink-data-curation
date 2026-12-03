@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data: raw source files are downloaded from Zenodo with scripts/download_data.py
+# and are never committed (the record on Zenodo is the system of record).
+data/raw/
