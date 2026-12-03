@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below, and cite the source dataset (Zenodo record 19602891) separately."
+title: "Open Materials Data Pipeline for Hydrogel Bioink Design: data curation and workflow engineering"
+type: software
+authors:
+  - family-names: "Teh"
+    given-names: "Song Xuan"
+repository-code: "https://github.com/tehsongxuan/hydrogel-bioink-data-curation"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+keywords:
+  - data curation
+  - workflow engineering
+  - reproducibility
+  - hydrogel bioink
+  - rheology
+  - polymer informatics
+references:
+  - type: dataset
+    title: "Dataset for Disentangled Generative AI-Guided Closed-Loop Optimization of Deposition Morphology for 3D Bioprinting Applications"
+    authors:
+      - family-names: "Zhang"
+        given-names: "Colin"
+    doi: "10.5281/zenodo.19602891"
+    version: "v0.0.2"
+    date-released: "2026-04-15"
+    license: CC-BY-4.0
