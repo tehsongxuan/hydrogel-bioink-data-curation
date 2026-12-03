@@ -3,7 +3,7 @@
 <html lang="en">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>00_scope_and_source_registry (1)</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>00_scope_and_source_registry</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -8214,7 +8214,7 @@ a.anchor-link {
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>[PASS] P00-04: ALG-Ph_HA-Ph_rheology_data.zip present and identical to the audited file
 [PASS] P00-05: image_index.csv present and identical to the audited file
-[WARN] P00-06: images.zip not found in data/raw/zenodo_19602891/ — run: python scripts/download_data.py --images
+[PASS] P00-06: images.zip present (459.8 MiB); checksum recorded
 </pre>
 </div>
 </div>
@@ -8257,20 +8257,20 @@ a.anchor-link {
   &lt;/tbody&gt;
 <table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>ALG-Ph_HA-Ph_rheology_data.zip</td>
 <td>True</td>
-<td>1121259.0</td>
+<td>1121259</td>
 <td>4eaac901afc46212108bfdad8b39b5c2</td>
 <td>4eaac901afc46212108bfdad8b39b5c2</td>
 </tr>
 <tr><td>image_index.csv</td>
 <td>True</td>
-<td>37937.0</td>
+<td>37937</td>
 <td>e0fc1a61b6f5d5b2ea87a69a97d4aa58</td>
 <td>e0fc1a61b6f5d5b2ea87a69a97d4aa58</td>
 </tr>
 <tr><td>images.zip</td>
-<td>False</td>
-<td>NaN</td>
-<td>None</td>
+<td>True</td>
+<td>482098042</td>
+<td>572bc43b27092f2cc14b0fbd62257964</td>
 <td>None</td>
 </tr>&lt;/tbody&gt;</table>
 </div>
@@ -8469,8 +8469,8 @@ Saved data/metadata/phase00/phase00_run_record.json
 </tr>
 <tr><td>P00-06</td>
 <td>Source file: images.zip</td>
-<td>WARN</td>
-<td>images.zip not found in data/raw/zenodo_19602891/ — run: python scripts/download_data.py --images</td>
+<td>PASS</td>
+<td>images.zip present (459.8 MiB); checksum recorded</td>
 </tr>&lt;/tbody&gt;</table>
 </div>
 </div>
@@ -8478,7 +8478,7 @@ Saved data/metadata/phase00/phase00_run_record.json
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Phase 00: 5 of 6 checks passed, 1 warning(s), 0 failure(s).
+<pre>Phase 00: 6 of 6 checks passed, 0 warning(s), 0 failure(s).
 </pre>
 </div>
 </div>
@@ -8525,10 +8525,10 @@ Saved data/metadata/phase00/phase00_run_record.json
      <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"Assumption"</span><span class="p">,</span>
      <span class="s2">"meaning"</span><span class="p">:</span> <span class="s2">"Version label read from the record page when the files were first downloaded; the checksums, not the label, identify the files"</span><span class="p">,</span>
      <span class="s2">"attention"</span><span class="p">:</span> <span class="s2">"No"</span><span class="p">},</span>
-    <span class="p">{</span><span class="s2">"finding"</span><span class="p">:</span> <span class="s2">"Dataset-specific reuse and redistribution terms"</span><span class="p">,</span>
-     <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"Unresolved"</span><span class="p">,</span>
-     <span class="s2">"meaning"</span><span class="p">:</span> <span class="s2">"Raw files are not committed; derived tables and figures credit the source"</span><span class="p">,</span>
-     <span class="s2">"attention"</span><span class="p">:</span> <span class="s2">"Yes — confirm the licence on the Zenodo record before publishing derived images"</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"finding"</span><span class="p">:</span> <span class="s2">"Dataset licence: Creative Commons Attribution 4.0 (CC BY 4.0), as stated on Zenodo record 19602891"</span><span class="p">,</span>
+     <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"Verified"</span><span class="p">,</span>
+     <span class="s2">"meaning"</span><span class="p">:</span> <span class="s2">"Reuse and redistribution, including derived tables and figures, are allowed with credit to the dataset; raw files are still downloaded rather than committed"</span><span class="p">,</span>
+     <span class="s2">"attention"</span><span class="p">:</span> <span class="s2">"No — credit the dataset as in CITATION.cff"</span><span class="p">},</span>
     <span class="p">{</span><span class="s2">"finding"</span><span class="p">:</span> <span class="s2">"Physical-sample identity across rheology files and images"</span><span class="p">,</span>
      <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"Unresolved"</span><span class="p">,</span>
      <span class="s2">"meaning"</span><span class="p">:</span> <span class="s2">"No sample identifiers link the files; Phases 02–04 treat matches as candidates only"</span><span class="p">,</span>
@@ -8597,19 +8597,19 @@ Saved data/metadata/phase00/phase00_run_record.json
 <td>No</td>
 </tr>
 <tr><td>images.zip available for Phase 06</td>
-<td>Unresolved</td>
-<td>Phases 00–05 can run; Phase 06 cannot</td>
-<td>Only for Phase 06 — download with --images</td>
+<td>Verified</td>
+<td>Phase 06 image audit can run</td>
+<td>No</td>
 </tr>
 <tr><td>Source release is Zenodo v0.0.2</td>
 <td>Assumption</td>
 <td>Version label read from the record page when the files were first downloaded; the checksums, not the label, identify the files</td>
 <td>No</td>
 </tr>
-<tr><td>Dataset-specific reuse and redistribution terms</td>
-<td>Unresolved</td>
-<td>Raw files are not committed; derived tables and figures credit the source</td>
-<td>Yes — confirm the licence on the Zenodo record before publishing derived images</td>
+<tr><td>Dataset licence: Creative Commons Attribution 4.0 (CC BY 4.0), as stated on Zenodo record 19602891</td>
+<td>Verified</td>
+<td>Reuse and redistribution, including derived tables and figures, are allowed with credit to the dataset; raw files are still downloaded rather than committed</td>
+<td>No — credit the dataset as in CITATION.cff</td>
 </tr>
 <tr><td>Physical-sample identity across rheology files and images</td>
 <td>Unresolved</td>

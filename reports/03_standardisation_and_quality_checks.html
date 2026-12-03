@@ -7802,20 +7802,18 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h1 id="Phase-03-%E2%80%94-Standardisation-and-quality-checks"&gt;Phase 03 — Standardisation and quality checks<a class="anchor-link" href="#Phase-03-%E2%80%94-Standardisation-and-quality-checks">¶</a>&lt;/h1&gt;&lt;p&gt;<strong>Project:</strong> Open Materials Data Pipeline for Hydrogel Bioink Design
-<strong>Source:</strong> <a href="https://zenodo.org/records/19602891">Zenodo record 19602891</a>, version v0.0.2&lt;/p&gt;
-&lt;p&gt;<strong>What this notebook does.</strong> It applies the Phase 02 schema. Every source cell is first reconciled against the original workbook, then standardised only where the evidence supports it: explicit percentage strain is divided by 100, other supported quantities keep their recorded units, and the <code>mPas</code> viscosity token is kept without conversion. Image dates gain an ISO-format copy; blank annotations stay unknown. Phase 02's QC findings are linked to the exact cells and image records they concern, and a new review flag marks shear rates below the published method range. No value is deleted, clipped, imputed or averaged.&lt;/p&gt;
-
-&lt;thead&gt;
-
-  &lt;th&gt;&lt;/th&gt;
-  &lt;th&gt;&lt;/th&gt;
-
-&lt;/thead&gt;
-&lt;tbody&gt;
-
-&lt;/tbody&gt;
-<table>&lt;tbody&gt;<tr></tr><tr>
+<h1 id="Phase-03-%E2%80%94-Standardisation-and-quality-checks">Phase 03 — Standardisation and quality checks<a class="anchor-link" href="#Phase-03-%E2%80%94-Standardisation-and-quality-checks">¶</a></h1><p><strong>Project:</strong> Open Materials Data Pipeline for Hydrogel Bioink Design
+<strong>Source:</strong> <a href="https://zenodo.org/records/19602891">Zenodo record 19602891</a>, version v0.0.2</p>
+<p><strong>What this notebook does.</strong> It applies the Phase 02 schema. Every source cell is first reconciled against the original workbook, then standardised only where the evidence supports it: explicit percentage strain is divided by 100, other supported quantities keep their recorded units, and the <code>mPas</code> viscosity token is kept without conversion. Image dates gain an ISO-format copy; blank annotations stay unknown. Phase 02's QC findings are linked to the exact cells and image records they concern, and a new review flag marks shear rates below the published method range. No value is deleted, clipped, imputed or averaged.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
 <td><strong>Inputs</strong></td>
 <td>The two source files; the 11 Phase 01 tables and manifest; the 26 Phase 02 tables and manifest</td>
 </tr>
@@ -7830,10 +7828,11 @@ a.anchor-link {
 <tr>
 <td><strong>Requires</strong></td>
 <td>Phase 02 run in this project folder (12 of 12 checks passed)</td>
-</tr>&lt;/tbody&gt;</table>
-&lt;p&gt;<strong>How to run.</strong> Select the kernel built from <code>environment.yml</code>, then <strong>Kernel → Restart Kernel and Run All Cells</strong>. Section 10 reports this phase's checks as <strong>PASS</strong>, <strong>WARN</strong> or <strong>FAIL</strong>; any failure stops the notebook with the reason. Section 11 lists the findings with the status labels defined in Phase 00: <strong>Verified</strong>, <strong>Preliminary</strong>, <strong>Assumption</strong>, <strong>Unresolved</strong>.&lt;/p&gt;
-&lt;p&gt;<strong>Scope.</strong> Standardisation here means consistent fields, units and statuses, not statistical scaling. No curve fitting, linear-viscoelastic-region selection, record linkage or modelling is performed. Worksheets and image records are not treated as confirmed physical samples.&lt;/p&gt;
-
+</tr>
+</tbody>
+</table>
+<p><strong>How to run.</strong> Select the kernel built from <code>environment.yml</code>, then <strong>Kernel → Restart Kernel and Run All Cells</strong>. Section 10 reports this phase's checks as <strong>PASS</strong>, <strong>WARN</strong> or <strong>FAIL</strong>; any failure stops the notebook with the reason. Section 11 lists the findings with the status labels defined in Phase 00: <strong>Verified</strong>, <strong>Preliminary</strong>, <strong>Assumption</strong>, <strong>Unresolved</strong>.</p>
+<p><strong>Scope.</strong> Standardisation here means consistent fields, units and statuses, not statistical scaling. No curve fitting, linear-viscoelastic-region selection, record linkage or modelling is performed. Worksheets and image records are not treated as confirmed physical samples.</p>
 </div>
 </div>
 </div>
@@ -7844,8 +7843,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="1.-Settings-and-helper-functions"&gt;1. Settings and helper functions<a class="anchor-link" href="#1.-Settings-and-helper-functions">¶</a>&lt;/h2&gt;&lt;p&gt;Paths follow the fixed repository layout, so the notebook gives the same result whether it is opened from the repository root or from <code>notebooks/</code>. <code>check</code> adds a row to the structural ledger exported as <code>validation_summary.csv</code> and stops the notebook on failure. <code>phase_check</code> adds a row to this phase's summary checks (section 10). The reference checksums identify the Phase 02 tables this step was designed and tested against.&lt;/p&gt;
-
+<h2 id="1.-Settings-and-helper-functions">1. Settings and helper functions<a class="anchor-link" href="#1.-Settings-and-helper-functions">¶</a></h2><p>Paths follow the fixed repository layout, so the notebook gives the same result whether it is opened from the repository root or from <code>notebooks/</code>. <code>check</code> adds a row to the structural ledger exported as <code>validation_summary.csv</code> and stops the notebook on failure. <code>phase_check</code> adds a row to this phase's summary checks (section 10). The reference checksums identify the Phase 02 tables this step was designed and tested against.</p>
 </div>
 </div>
 </div>
@@ -8001,9 +7999,8 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="2.-Verify-the-Phase-01-and-Phase-02-handoff"&gt;2. Verify the Phase 01 and Phase 02 handoff<a class="anchor-link" href="#2.-Verify-the-Phase-01-and-Phase-02-handoff">¶</a>&lt;/h2&gt;&lt;p&gt;Both manifests are checked for the expected phase, source record and version. Every file they list (two source files, 11 Phase 01 tables, 26 Phase 02 tables) must exist at its standard location and match its recorded SHA-256; the Phase 01 manifest must match the checksum Phase 02 recorded for it. Row counts, core counts and the exact column list of every table are then checked. The Phase 02 tables must also match the reference checksums from section 1.&lt;/p&gt;
-&lt;p&gt;The Phase 02 manifest is not compared byte for byte, because it contains its run time; its checksum is recorded as <code>RECORDED_NOT_PREPINNED</code>.&lt;/p&gt;
-
+<h2 id="2.-Verify-the-Phase-01-and-Phase-02-handoff">2. Verify the Phase 01 and Phase 02 handoff<a class="anchor-link" href="#2.-Verify-the-Phase-01-and-Phase-02-handoff">¶</a></h2><p>Both manifests are checked for the expected phase, source record and version. Every file they list (two source files, 11 Phase 01 tables, 26 Phase 02 tables) must exist at its standard location and match its recorded SHA-256; the Phase 01 manifest must match the checksum Phase 02 recorded for it. Row counts, core counts and the exact column list of every table are then checked. The Phase 02 tables must also match the reference checksums from section 1.</p>
+<p>The Phase 02 manifest is not compared byte for byte, because it contains its run time; its checksum is recorded as <code>RECORDED_NOT_PREPINNED</code>.</p>
 </div>
 </div>
 </div>
@@ -8126,9 +8123,8 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="3.-Evidence-and-transformation-decisions"&gt;3. Evidence and transformation decisions<a class="anchor-link" href="#3.-Evidence-and-transformation-decisions">¶</a>&lt;/h2&gt;&lt;p&gt;The evidence register records where each decision comes from. The publication and supplementary document are listed with the checksums of the copies reviewed when the rules were written; they are reference records only and are not needed to run the notebook. The decision table states, per topic, whether a transformation is supported, deferred or out of scope.&lt;/p&gt;
-&lt;p&gt;<em>Scientific note:</em> the paper reports viscosity in Pa·s, but that does not define the raw export token <code>mPas</code>, so viscosity conversion stays deferred.&lt;/p&gt;
-
+<h2 id="3.-Evidence-and-transformation-decisions">3. Evidence and transformation decisions<a class="anchor-link" href="#3.-Evidence-and-transformation-decisions">¶</a></h2><p>The evidence register records where each decision comes from. The publication and supplementary document are listed with the checksums of the copies reviewed when the rules were written; they are reference records only and are not needed to run the notebook. The decision table states, per topic, whether a transformation is supported, deferred or out of scope.</p>
+<p><em>Scientific note:</em> the paper reports viscosity in Pa·s, but that does not define the raw export token <code>mPas</code>, so viscosity conversion stays deferred.</p>
 </div>
 </div>
 </div>
@@ -8179,7 +8175,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[3]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8191,69 +8187,69 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;topic&lt;/th&gt;
-      &lt;th&gt;decision_status&lt;/th&gt;
-      &lt;th&gt;decision&lt;/th&gt;
-      &lt;th&gt;evidence_reference&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>STRAIN</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>topic</th>
+<th>decision_status</th>
+<th>decision</th>
+<th>evidence_reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>STRAIN</td>
 <td>supported_by_header</td>
 <td>Divide explicitly labelled percent by 100; retain labelled fractions.</td>
 <td>SOURCE_HEADERS</td>
 </tr>
-<tr><td>VISCOSITY</td>
+<tr>
+<th>1</th>
+<td>VISCOSITY</td>
 <td>unresolved</td>
 <td>Retain mPas and source numeric values; standardised viscosity value/unit remain blank.</td>
 <td>DOC_METHOD;DOC_SUPPLEMENT</td>
 </tr>
-<tr><td>IMAGE_ANNOTATIONS</td>
+<tr>
+<th>2</th>
+<td>IMAGE_ANNOTATIONS</td>
 <td>unresolved</td>
 <td>Retain literal annotations and unknown blanks; do not infer outcomes or reagent presence.</td>
 <td>Phase 2 image dictionary</td>
 </tr>
-<tr><td>INTENSITY</td>
+<tr>
+<th>3</th>
+<td>INTENSITY</td>
 <td>unresolved</td>
 <td>Retain the source token; do not convert to physical irradiance.</td>
 <td>Phase 2 image dictionary</td>
 </tr>
-<tr><td>ACQUISITION_CONTEXT</td>
+<tr>
+<th>4</th>
+<td>ACQUISITION_CONTEXT</td>
 <td>source_preserved</td>
 <td>Keep recorded conditions attached through exact point coordinates.</td>
 <td>SOURCE_HEADERS;DOC_METHOD</td>
 </tr>
-<tr><td>PHYSICAL_LINKAGE</td>
+<tr>
+<th>5</th>
+<td>PHYSICAL_LINKAGE</td>
 <td>deferred_phase4</td>
 <td>No physical samples, formulations or replicate IDs are assigned.</td>
 <td>Phase 2 linkage summary</td>
 </tr>
-<tr><td>LVR_AND_FITTING</td>
+<tr>
+<th>6</th>
+<td>LVR_AND_FITTING</td>
 <td>out_of_scope</td>
 <td>Do not choose an LVR, fit curves or derive representative material properties.</td>
 <td>DOC_METHOD</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8266,9 +8262,8 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="4.-Reconcile-every-source-cell-with-the-original-workbooks"&gt;4. Reconcile every source cell with the original workbooks<a class="anchor-link" href="#4.-Reconcile-every-source-cell-with-the-original-workbooks">¶</a>&lt;/h2&gt;&lt;p&gt;Keys are checked for uniqueness and parent links. Each workbook is then re-read from the archive, and every one of the 39,100 Phase 02 source cells is compared with the original cell: same position, header, unit and value. Image-index records are compared field by field with the original CSV. Any difference stops the notebook.&lt;/p&gt;
-&lt;p&gt;<em>Scientific note:</em> the points along one curve are related observations of one acquisition. Treating them as independent replicates (pseudoreplication) would inflate any later statistics; the keys kept here allow grouping by worksheet later.&lt;/p&gt;
-
+<h2 id="4.-Reconcile-every-source-cell-with-the-original-workbooks">4. Reconcile every source cell with the original workbooks<a class="anchor-link" href="#4.-Reconcile-every-source-cell-with-the-original-workbooks">¶</a></h2><p>Keys are checked for uniqueness and parent links. Each workbook is then re-read from the archive, and every one of the 39,100 Phase 02 source cells is compared with the original cell: same position, header, unit and value. Image-index records are compared field by field with the original CSV. Any difference stops the notebook.</p>
+<p><em>Scientific note:</em> the points along one curve are related observations of one acquisition. Treating them as independent replicates (pseudoreplication) would inflate any later statistics; the keys kept here allow grouping by worksheet later.</p>
 </div>
 </div>
 </div>
@@ -8364,8 +8359,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="5.-Apply-the-transformation-rules"&gt;5. Apply the transformation rules<a class="anchor-link" href="#5.-Apply-the-transformation-rules">¶</a>&lt;/h2&gt;&lt;p&gt;One rule is created per source header from the Phase 02 mapping. Each value is re-parsed from its preserved source scalar and must agree with Phase 02. Only <code>identity</code> and <code>divide by 100</code> rules produce a standardised value; deferred viscosity rows keep their source number with an empty standardised value and the status <code>deferred_unit_semantics</code>. All original columns are kept; new columns are added beside them.&lt;/p&gt;
-
+<h2 id="5.-Apply-the-transformation-rules">5. Apply the transformation rules<a class="anchor-link" href="#5.-Apply-the-transformation-rules">¶</a></h2><p>One rule is created per source header from the Phase 02 mapping. Each value is re-parsed from its preserved source scalar and must agree with Phase 02. Only <code>identity</code> and <code>divide by 100</code> rules produce a standardised value; deferred viscosity rows keep their source number with an empty standardised value and the status <code>deferred_unit_semantics</code>. All original columns are kept; new columns are added beside them.</p>
 </div>
 </div>
 </div>
@@ -8445,7 +8439,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[5]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8457,91 +8451,91 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;canonical_field&lt;/th&gt;
-      &lt;th&gt;transformation_status&lt;/th&gt;
-      &lt;th&gt;source_cells&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>segment_index_source</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>canonical_field</th>
+<th>transformation_status</th>
+<th>source_cells</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>segment_index_source</td>
 <td>text_preserved</td>
 <td>4600</td>
 </tr>
-<tr><td>time_s</td>
+<tr>
+<th>1</th>
+<td>time_s</td>
 <td>applied</td>
 <td>4600</td>
 </tr>
-<tr><td>segment_time_s</td>
+<tr>
+<th>2</th>
+<td>segment_time_s</td>
 <td>applied</td>
 <td>4600</td>
 </tr>
-<tr><td>shear_stress_pa</td>
+<tr>
+<th>3</th>
+<td>shear_stress_pa</td>
 <td>applied</td>
 <td>4600</td>
 </tr>
-<tr><td>storage_modulus_pa</td>
+<tr>
+<th>4</th>
+<td>storage_modulus_pa</td>
 <td>applied</td>
 <td>2300</td>
 </tr>
-<tr><td>loss_modulus_pa</td>
+<tr>
+<th>5</th>
+<td>loss_modulus_pa</td>
 <td>applied</td>
 <td>2300</td>
 </tr>
-<tr><td>complex_viscosity_source</td>
+<tr>
+<th>6</th>
+<td>complex_viscosity_source</td>
 <td>deferred_unit_semantics</td>
 <td>2300</td>
 </tr>
-<tr><td>strain_fraction</td>
+<tr>
+<th>7</th>
+<td>strain_fraction</td>
 <td>applied</td>
 <td>2300</td>
 </tr>
-<tr><td>frequency_hz</td>
+<tr>
+<th>8</th>
+<td>frequency_hz</td>
 <td>applied</td>
 <td>2300</td>
 </tr>
-<tr><td>temperature_c</td>
+<tr>
+<th>9</th>
+<td>temperature_c</td>
 <td>applied</td>
 <td>4600</td>
 </tr>
-<tr><td>shear_rate_per_s</td>
+<tr>
+<th>10</th>
+<td>shear_rate_per_s</td>
 <td>applied</td>
 <td>2300</td>
 </tr>
-<tr><td>apparent_viscosity_source</td>
+<tr>
+<th>11</th>
+<td>apparent_viscosity_source</td>
 <td>deferred_unit_semantics</td>
 <td>2300</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8554,9 +8548,8 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="6.-Check-the-strain-conversion"&gt;6. Check the strain conversion<a class="anchor-link" href="#6.-Check-the-strain-conversion">¶</a>&lt;/h2&gt;&lt;p&gt;Every strain cell is matched to the Phase 02 preview by its source key; the standardised values and factors must agree, and reversing the conversion must return the source value. There are 100 percentage-labelled and 2,200 fraction-labelled strain cells.&lt;/p&gt;
-&lt;p&gt;<em>Scientific note:</em> a fraction of 0.01 equals 1 % strain. Large values labelled as fractions are kept as labelled, not reinterpreted as percentages.&lt;/p&gt;
-
+<h2 id="6.-Check-the-strain-conversion">6. Check the strain conversion<a class="anchor-link" href="#6.-Check-the-strain-conversion">¶</a></h2><p>Every strain cell is matched to the Phase 02 preview by its source key; the standardised values and factors must agree, and reversing the conversion must return the source value. There are 100 percentage-labelled and 2,200 fraction-labelled strain cells.</p>
+<p><em>Scientific note:</em> a fraction of 0.01 equals 1 % strain. Large values labelled as fractions are kept as labelled, not reinterpreted as percentages.</p>
 </div>
 </div>
 </div>
@@ -8606,8 +8599,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="7.-Image-records:-keep-blanks-unknown-and-standardise-dates"&gt;7. Image records: keep blanks unknown and standardise dates<a class="anchor-link" href="#7.-Image-records:-keep-blanks-unknown-and-standardise-dates">¶</a>&lt;/h2&gt;&lt;p&gt;Blank statuses from Phase 02 are re-checked against the values. A valid <code>YYYY/MM/DD</code> date gains an ISO copy (<code>YYYY-MM-DD</code>), checked by converting it back. No annotation is converted to yes/no, and intensity stays a source token.&lt;/p&gt;
-
+<h2 id="7.-Image-records:-keep-blanks-unknown-and-standardise-dates">7. Image records: keep blanks unknown and standardise dates<a class="anchor-link" href="#7.-Image-records:-keep-blanks-unknown-and-standardise-dates">¶</a></h2><p>Blank statuses from Phase 02 are re-checked against the values. A valid <code>YYYY/MM/DD</code> date gains an ISO copy (<code>YYYY-MM-DD</code>), checked by converting it back. No annotation is converted to yes/no, and intensity stays a source token.</p>
 </div>
 </div>
 </div>
@@ -8660,8 +8652,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="8.-Link-QC-findings-to-the-cells-they-concern"&gt;8. Link QC findings to the cells they concern<a class="anchor-link" href="#8.-Link-QC-findings-to-the-cells-they-concern">¶</a>&lt;/h2&gt;&lt;p&gt;Each of the 24 Phase 02 findings gets an ID (<code>P2-QC-001</code> …) and is linked to its exact source cell, or for a column-level image finding, to every blank record. Non-positive responses and acquisition axes are recomputed and must land on the same cells. One new review finding, <code>P3-QC-001</code>, links every shear-rate cell below the paper's stated 0.01 s⁻¹. A link count is a count of affected records, not of samples.&lt;/p&gt;
-
+<h2 id="8.-Link-QC-findings-to-the-cells-they-concern">8. Link QC findings to the cells they concern<a class="anchor-link" href="#8.-Link-QC-findings-to-the-cells-they-concern">¶</a></h2><p>Each of the 24 Phase 02 findings gets an ID (<code>P2-QC-001</code> …) and is linked to its exact source cell, or for a column-level image finding, to every blank record. Non-positive responses and acquisition axes are recomputed and must land on the same cells. One new review finding, <code>P3-QC-001</code>, links every shear-rate cell below the paper's stated 0.01 s⁻¹. A link count is a count of affected records, not of samples.</p>
 </div>
 </div>
 </div>
@@ -8746,7 +8737,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[8]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8758,43 +8749,43 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;finding_origin&lt;/th&gt;
-      &lt;th&gt;rule&lt;/th&gt;
-      &lt;th&gt;finding_records&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>Phase 2 value_qc_findings.csv; one-based data-record order</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>finding_origin</th>
+<th>rule</th>
+<th>finding_records</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>Phase 2 value_qc_findings.csv; one-based data-record order</td>
 <td>ACQUISITION_AXIS</td>
 <td>2</td>
 </tr>
-<tr><td>Phase 2 value_qc_findings.csv; one-based data-record order</td>
+<tr>
+<th>1</th>
+<td>Phase 2 value_qc_findings.csv; one-based data-record order</td>
 <td>IMAGE_BLANK</td>
 <td>2</td>
 </tr>
-<tr><td>Phase 2 value_qc_findings.csv; one-based data-record order</td>
+<tr>
+<th>2</th>
+<td>Phase 2 value_qc_findings.csv; one-based data-record order</td>
 <td>NONPOSITIVE_RESPONSE</td>
 <td>20</td>
 </tr>
-<tr><td>Phase 3 document-context review</td>
+<tr>
+<th>3</th>
+<td>Phase 3 document-context review</td>
 <td>BELOW_NOMINAL_METHOD_RANGE</td>
 <td>1</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8807,8 +8798,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="9.-Point-view,-final-checks-and-outputs"&gt;9. Point view, final checks and outputs<a class="anchor-link" href="#9.-Point-view,-final-checks-and-outputs">¶</a>&lt;/h2&gt;&lt;p&gt;A convenience view with one row per measurement point keeps every condition (frequency, strain, temperature, shear rate, time) beside its responses; the long cell table remains the authoritative record. Final checks confirm coverage, no duplicate rows, and the retained non-positive values. Before writing, every input is re-hashed. The 13 tables and the run manifest replace any earlier run in <code>data/processed/standardisation_and_quality_checks/</code>.&lt;/p&gt;
-
+<h2 id="9.-Point-view,-final-checks-and-outputs">9. Point view, final checks and outputs<a class="anchor-link" href="#9.-Point-view,-final-checks-and-outputs">¶</a></h2><p>A convenience view with one row per measurement point keeps every condition (frequency, strain, temperature, shear rate, time) beside its responses; the long cell table remains the authoritative record. Final checks confirm coverage, no duplicate rows, and the retained non-positive values. Before writing, every input is re-hashed. The 13 tables and the run manifest replace any earlier run in <code>data/processed/standardisation_and_quality_checks/</code>.</p>
 </div>
 </div>
 </div>
@@ -8861,7 +8851,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[9]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8873,167 +8863,178 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;measurement_family&lt;/th&gt;
-      &lt;th&gt;canonical_field&lt;/th&gt;
-      &lt;th&gt;source_unit&lt;/th&gt;
-      &lt;th&gt;standardised_unit&lt;/th&gt;
-      &lt;th&gt;source_cells&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-      &lt;th&gt;12&lt;/th&gt;
-      
-      &lt;th&gt;13&lt;/th&gt;
-      
-      &lt;th&gt;14&lt;/th&gt;
-      
-      &lt;th&gt;15&lt;/th&gt;
-      
-      &lt;th&gt;16&lt;/th&gt;
-      
-      &lt;th&gt;17&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>oscillatory_moduli</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>measurement_family</th>
+<th>canonical_field</th>
+<th>source_unit</th>
+<th>standardised_unit</th>
+<th>source_cells</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>oscillatory_moduli</td>
 <td>complex_viscosity_source</td>
 <td>mPas</td>
 <td></td>
 <td>2300</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>1</th>
+<td>oscillatory_moduli</td>
 <td>frequency_hz</td>
 <td>Hz</td>
 <td>Hz</td>
 <td>2300</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>2</th>
+<td>oscillatory_moduli</td>
 <td>loss_modulus_pa</td>
 <td>Pa</td>
 <td>Pa</td>
 <td>2300</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>3</th>
+<td>oscillatory_moduli</td>
 <td>segment_index_source</td>
 <td>not applicable</td>
 <td></td>
 <td>2300</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>4</th>
+<td>oscillatory_moduli</td>
 <td>segment_time_s</td>
 <td>s</td>
 <td>s</td>
 <td>2300</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>5</th>
+<td>oscillatory_moduli</td>
 <td>shear_stress_pa</td>
 <td>Pa</td>
 <td>Pa</td>
 <td>2300</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>6</th>
+<td>oscillatory_moduli</td>
 <td>storage_modulus_pa</td>
 <td>Pa</td>
 <td>Pa</td>
 <td>2300</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>7</th>
+<td>oscillatory_moduli</td>
 <td>strain_fraction</td>
 <td>%</td>
 <td>1 (strain fraction)</td>
 <td>100</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>8</th>
+<td>oscillatory_moduli</td>
 <td>strain_fraction</td>
 <td>-</td>
 <td>1 (strain fraction)</td>
 <td>2200</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>9</th>
+<td>oscillatory_moduli</td>
 <td>temperature_c</td>
 <td>°C</td>
 <td>°C</td>
 <td>2300</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>10</th>
+<td>oscillatory_moduli</td>
 <td>time_s</td>
 <td>s</td>
 <td>s</td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>11</th>
+<td>steady_shear_viscosity</td>
 <td>apparent_viscosity_source</td>
 <td>mPas</td>
 <td></td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>12</th>
+<td>steady_shear_viscosity</td>
 <td>segment_index_source</td>
 <td>not applicable</td>
 <td></td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>13</th>
+<td>steady_shear_viscosity</td>
 <td>segment_time_s</td>
 <td>s</td>
 <td>s</td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>14</th>
+<td>steady_shear_viscosity</td>
 <td>shear_rate_per_s</td>
 <td>1/s</td>
 <td>1/s</td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>15</th>
+<td>steady_shear_viscosity</td>
 <td>shear_stress_pa</td>
 <td>Pa</td>
 <td>Pa</td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>16</th>
+<td>steady_shear_viscosity</td>
 <td>temperature_c</td>
 <td>°C</td>
 <td>°C</td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>17</th>
+<td>steady_shear_viscosity</td>
 <td>time_s</td>
 <td>s</td>
 <td>s</td>
 <td>2300</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-019">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="Save-outputs-only-after-checks-P03-01-to-P03-09-have-passed">Save outputs only after checks P03-01 to P03-09 have passed<a class="anchor-link" href="#Save-outputs-only-after-checks-P03-01-to-P03-09-have-passed">¶</a></h3><p>The notebook confirms that checks P03-01 to P03-09 passed in this run; otherwise it stops and names the checks that did not pass, and nothing is written. It then records the disposition of the open review items (the viscosity unit stays unconverted; no linear viscoelastic region is selected), re-checks every protected input against its checksum, and writes the 13 tables and the run manifest.</p>
 </div>
 </div>
 </div>
@@ -9212,8 +9213,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="10.-Validation-summary"&gt;10. Validation summary<a class="anchor-link" href="#10.-Validation-summary">¶</a>&lt;/h2&gt;&lt;p&gt;This phase's checks and the overall result. The 674 individual structural checks behind P03-10 are in <code>validation_summary.csv</code>. The table is also saved as <code>phase03_checks.csv</code>.&lt;/p&gt;
-
+<h2 id="10.-Validation-summary">10. Validation summary<a class="anchor-link" href="#10.-Validation-summary">¶</a></h2><p>This phase's checks and the overall result. The 674 individual structural checks behind P03-10 are in <code>validation_summary.csv</code>. The table is also saved as <code>phase03_checks.csv</code>.</p>
 </div>
 </div>
 </div>
@@ -9244,7 +9244,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9256,104 +9256,104 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;check_id&lt;/th&gt;
-      &lt;th&gt;description&lt;/th&gt;
-      &lt;th&gt;status&lt;/th&gt;
-      &lt;th&gt;detail&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>P03-01</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>check_id</th>
+<th>description</th>
+<th>status</th>
+<th>detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>P03-01</td>
 <td>Project folder located</td>
 <td>PASS</td>
 <td>repository root found ('hydrogel-github-main')</td>
 </tr>
-<tr><td>P03-02</td>
+<tr>
+<th>1</th>
+<td>P03-02</td>
 <td>Phase 01 and Phase 02 manifests present</td>
 <td>PASS</td>
 <td>present</td>
 </tr>
-<tr><td>P03-03</td>
+<tr>
+<th>2</th>
+<td>P03-03</td>
 <td>All inputs match their manifests, counts and schemas</td>
 <td>PASS</td>
 <td>41 files verified; 133 handoff checks passed</td>
 </tr>
-<tr><td>P03-04</td>
+<tr>
+<th>3</th>
+<td>P03-04</td>
 <td>Phase 02 tables identical to the reference run</td>
 <td>PASS</td>
 <td>26 of 26 tables identical</td>
 </tr>
-<tr><td>P03-05</td>
+<tr>
+<th>4</th>
+<td>P03-05</td>
 <td>Every source cell and image record matches the original files</td>
 <td>PASS</td>
 <td>39,100 cells and 1,031 image records reconciled</td>
 </tr>
-<tr><td>P03-06</td>
+<tr>
+<th>5</th>
+<td>P03-06</td>
 <td>Transformations applied only where supported</td>
 <td>PASS</td>
 <td>applied 29,900; text_preserved 4,600; deferred_unit_semantics 4,600</td>
 </tr>
-<tr><td>P03-07</td>
+<tr>
+<th>6</th>
+<td>P03-07</td>
 <td>Strain conversion matches the preview and reverses exactly</td>
 <td>PASS</td>
 <td>100 percent cells divided by 100; 2,200 fraction cells kept</td>
 </tr>
-<tr><td>P03-08</td>
+<tr>
+<th>7</th>
+<td>P03-08</td>
 <td>Image blanks unchanged and dates standardised</td>
 <td>PASS</td>
 <td>1,031 of 1,031 dates standardised; completeness_sam 943 unknown; contain_sps 922 unknown</td>
 </tr>
-<tr><td>P03-09</td>
+<tr>
+<th>8</th>
+<td>P03-09</td>
 <td>QC findings linked to exact cells and records</td>
 <td>PASS</td>
 <td>25 findings (24 from Phase 02, 1 new); 2,302 cell/record links; 415 shear-rate cells below 0.01 1/s</td>
 </tr>
-<tr><td>P03-10</td>
+<tr>
+<th>9</th>
+<td>P03-10</td>
 <td>Structural ledger</td>
 <td>PASS</td>
 <td>674 of 674 checks passed (exported as validation_summary.csv)</td>
 </tr>
-<tr><td>P03-11</td>
+<tr>
+<th>10</th>
+<td>P03-11</td>
 <td>Inputs unchanged and outputs written</td>
 <td>PASS</td>
 <td>41 inputs unchanged; 13 tables and standardisation_run_manifest.json written to data/processed/standardisation_and_quality_checks/</td>
 </tr>
-<tr><td>P03-12</td>
+<tr>
+<th>11</th>
+<td>P03-12</td>
 <td>Output tables identical to the reference run (SHA-256)</td>
 <td>PASS</td>
 <td>11 of 11 tables identical (2 run-specific tables not compared)</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9373,8 +9373,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="11.-Findings"&gt;11. Findings<a class="anchor-link" href="#11.-Findings">¶</a>&lt;/h2&gt;&lt;p&gt;Each row summarises one result with its status label, what it means, and whether it needs attention. Details are in the exported table named in the last column.&lt;/p&gt;
-
+<h2 id="11.-Findings">11. Findings<a class="anchor-link" href="#11.-Findings">¶</a></h2><p>Each row summarises one result with its status label, what it means, and whether it needs attention. Details are in the exported table named in the last column.</p>
 </div>
 </div>
 </div>
@@ -9432,7 +9431,7 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[12]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9444,85 +9443,85 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;finding&lt;/th&gt;
-      &lt;th&gt;status&lt;/th&gt;
-      &lt;th&gt;meaning&lt;/th&gt;
-      &lt;th&gt;attention&lt;/th&gt;
-      &lt;th&gt;details&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>All 39,100 source cells and 1,031 image records match the original files exactly</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>finding</th>
+<th>status</th>
+<th>meaning</th>
+<th>attention</th>
+<th>details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>All 39,100 source cells and 1,031 image records match the original files exactly</td>
 <td>Verified</td>
 <td>Phase 02 extraction is faithful; standardisation starts from the true source values</td>
 <td>No</td>
 <td>validation_summary.csv</td>
 </tr>
-<tr><td>29,900 cells standardised; 100 percentage-strain cells divided by 100; 2,200 fraction-strain cells kept as labelled</td>
+<tr>
+<th>1</th>
+<td>29,900 cells standardised; 100 percentage-strain cells divided by 100; 2,200 fraction-strain cells kept as labelled</td>
 <td>Verified</td>
 <td>Strain is now on one scale (fraction); the conversion reverses exactly</td>
 <td>No</td>
 <td>measurement_values_standardised.csv</td>
 </tr>
-<tr><td>4,600 viscosity cells (η and |η*|) keep the source token 'mPas'; no Pa·s value</td>
+<tr>
+<th>2</th>
+<td>4,600 viscosity cells (η and |η*|) keep the source token 'mPas'; no Pa·s value</td>
 <td>Unresolved</td>
 <td>Viscosity cannot yet be compared with values reported in Pa·s</td>
 <td>Yes — confirm the instrument's unit notation</td>
 <td>standardisation_decisions.csv</td>
 </tr>
-<tr><td>20 non-positive response cells and 2 non-positive shear-rate cells retained and flagged</td>
+<tr>
+<th>3</th>
+<td>20 non-positive response cells and 2 non-positive shear-rate cells retained and flagged</td>
 <td>Preliminary</td>
 <td>Cause not established (possibly the measurement limit); excluded from nothing</td>
 <td>Yes — review before log scales or model fitting</td>
 <td>qc_observation_links.csv</td>
 </tr>
-<tr><td>415 shear-rate cells below the paper's stated 0.01 s⁻¹ (new finding P3-QC-001)</td>
+<tr>
+<th>4</th>
+<td>415 shear-rate cells below the paper's stated 0.01 s⁻¹ (new finding P3-QC-001)</td>
 <td>Verified</td>
 <td>The measured range extends below the published method; points retained</td>
 <td>No action in Phase 03</td>
 <td>qc_findings.csv</td>
 </tr>
-<tr><td>1,031 image dates converted to ISO format; blanks kept as unknown</td>
+<tr>
+<th>5</th>
+<td>1,031 image dates converted to ISO format; blanks kept as unknown</td>
 <td>Verified</td>
 <td>Dates are consistent; no blank is read as 'no' or a failed print</td>
 <td>No</td>
 <td>image_records_standardised.csv</td>
 </tr>
-<tr><td>No linear viscoelastic region selected and no curve fitted</td>
+<tr>
+<th>6</th>
+<td>No linear viscoelastic region selected and no curve fitted</td>
 <td>Assumption</td>
 <td>Representative moduli are not derived; this is out of scope for standardisation</td>
 <td>No action in Phase 03</td>
 <td>standardisation_decisions.csv</td>
 </tr>
-<tr><td>Physical samples, formulations and replicates not assigned</td>
+<tr>
+<th>7</th>
+<td>Physical samples, formulations and replicates not assigned</td>
 <td>Unresolved</td>
 <td>Each point carries its worksheet key; Phase 04 tests candidate links</td>
 <td>No action in Phase 03</td>
 <td>measurement_points_view.csv</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9535,9 +9534,8 @@ Settings loaded. Python 3.12.16 | pandas 2.2.3 | numpy 2.5.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;p&gt;<strong>Handoff to Phase 04.</strong> The standardised cell table, point view, image records and QC links in <code>data/processed/standardisation_and_quality_checks/</code> are the inputs to Phase 04, which builds the record-linkage layer. Use <code>source_value_json</code>, <code>numeric_value</code> and <code>source_unit</code> for the original values; <code>standardised_value</code> is empty wherever a conversion is deferred.&lt;/p&gt;
-&lt;p&gt;<strong>References.</strong> <a href="https://zenodo.org/records/19602891">Zenodo record 19602891</a> · Zhang, Elvitigala and Sakai (2026), <a href="https://doi.org/10.1080/17452759.2026.2671497">doi:10.1080/17452759.2026.2671497</a>, Section 5.1.&lt;/p&gt;
-
+<p><strong>Handoff to Phase 04.</strong> The standardised cell table, point view, image records and QC links in <code>data/processed/standardisation_and_quality_checks/</code> are the inputs to Phase 04, which builds the record-linkage layer. Use <code>source_value_json</code>, <code>numeric_value</code> and <code>source_unit</code> for the original values; <code>standardised_value</code> is empty wherever a conversion is deferred.</p>
+<p><strong>References.</strong> <a href="https://zenodo.org/records/19602891">Zenodo record 19602891</a> · Zhang, Elvitigala and Sakai (2026), <a href="https://doi.org/10.1080/17452759.2026.2671497">doi:10.1080/17452759.2026.2671497</a>, Section 5.1.</p>
 </div>
 </div>
 </div>

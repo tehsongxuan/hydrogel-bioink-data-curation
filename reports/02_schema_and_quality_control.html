@@ -7802,20 +7802,18 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h1 id="Phase-02-%E2%80%94-Experimental-schema-and-quality-control"&gt;Phase 02 — Experimental schema and quality control<a class="anchor-link" href="#Phase-02-%E2%80%94-Experimental-schema-and-quality-control">¶</a>&lt;/h1&gt;&lt;p&gt;<strong>Project:</strong> Open Materials Data Pipeline for Hydrogel Bioink Design
-<strong>Source:</strong> <a href="https://zenodo.org/records/19602891">Zenodo record 19602891</a>, version v0.0.2&lt;/p&gt;
-&lt;p&gt;<strong>What this notebook does.</strong> It turns the Phase 01 audit into a schema: what each row represents, which keys identify it, how each source header maps to a defined field and unit, and which quality-control rules apply. The schema is then tested on the real files: every worksheet, measurement point and source cell is represented with its original coordinates, every image-index record keeps its blanks as "unknown", and executable checks confirm nothing was lost, duplicated or silently changed. The percent-to-fraction strain rule is previewed but not applied; viscosity units are not converted.&lt;/p&gt;
-
-&lt;thead&gt;
-
-  &lt;th&gt;&lt;/th&gt;
-  &lt;th&gt;&lt;/th&gt;
-
-&lt;/thead&gt;
-&lt;tbody&gt;
-
-&lt;/tbody&gt;
-<table>&lt;tbody&gt;<tr></tr><tr>
+<h1 id="Phase-02-%E2%80%94-Experimental-schema-and-quality-control">Phase 02 — Experimental schema and quality control<a class="anchor-link" href="#Phase-02-%E2%80%94-Experimental-schema-and-quality-control">¶</a></h1><p><strong>Project:</strong> Open Materials Data Pipeline for Hydrogel Bioink Design
+<strong>Source:</strong> <a href="https://zenodo.org/records/19602891">Zenodo record 19602891</a>, version v0.0.2</p>
+<p><strong>What this notebook does.</strong> It turns the Phase 01 audit into a schema: what each row represents, which keys identify it, how each source header maps to a defined field and unit, and which quality-control rules apply. The schema is then tested on the real files: every worksheet, measurement point and source cell is represented with its original coordinates, every image-index record keeps its blanks as "unknown", and executable checks confirm nothing was lost, duplicated or silently changed. The percent-to-fraction strain rule is previewed but not applied; viscosity units are not converted.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
 <td><strong>Inputs</strong></td>
 <td>The two source files in <code>data/raw/zenodo_19602891/</code>; the 11 Phase 01 tables and <code>audit_run_manifest.json</code> in <code>data/metadata/zenodo_source_audit/</code></td>
 </tr>
@@ -7830,10 +7828,11 @@ a.anchor-link {
 <tr>
 <td><strong>Requires</strong></td>
 <td>Phase 01 run in this project folder (14 of 14 checks passed)</td>
-</tr>&lt;/tbody&gt;</table>
-&lt;p&gt;<strong>How to run.</strong> Select the kernel built from <code>environment.yml</code>, then <strong>Kernel → Restart Kernel and Run All Cells</strong>. Section 12 reports every check as <strong>PASS</strong>, <strong>WARN</strong> or <strong>FAIL</strong>; a failure stops the notebook with the reason. Section 13 lists the findings with the status labels defined in Phase 00: <strong>Verified</strong>, <strong>Preliminary</strong>, <strong>Assumption</strong>, <strong>Unresolved</strong>.&lt;/p&gt;
-&lt;p&gt;<strong>Scope.</strong> Keys identify digital records (worksheets, rows, cells), not physical samples. No sample, formulation, printing-run or construct identifiers are created; those entities stay deferred until the source supports them.&lt;/p&gt;
-
+</tr>
+</tbody>
+</table>
+<p><strong>How to run.</strong> Select the kernel built from <code>environment.yml</code>, then <strong>Kernel → Restart Kernel and Run All Cells</strong>. Section 12 reports every check as <strong>PASS</strong>, <strong>WARN</strong> or <strong>FAIL</strong>; a failure stops the notebook with the reason. Section 13 lists the findings with the status labels defined in Phase 00: <strong>Verified</strong>, <strong>Preliminary</strong>, <strong>Assumption</strong>, <strong>Unresolved</strong>.</p>
+<p><strong>Scope.</strong> Keys identify digital records (worksheets, rows, cells), not physical samples. No sample, formulation, printing-run or construct identifiers are created; those entities stay deferred until the source supports them.</p>
 </div>
 </div>
 </div>
@@ -7844,9 +7843,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="1.-Settings-and-helper-functions"&gt;1. Settings and helper functions<a class="anchor-link" href="#1.-Settings-and-helper-functions">¶</a>&lt;/h2&gt;&lt;p&gt;Paths, expected counts and helper functions. <code>require</code> stops the notebook when a structural condition fails. <code>record</code> adds a row to this phase's check table (section 12). The reference checksums identify the Phase 01 tables this schema was designed against, so a changed audit is detected before it is used.&lt;/p&gt;
-&lt;p&gt;<code>reviewed_inputs</code> is a historical register of the documents consulted when the schema was designed (file names as they were on the author's computer at the time). It is exported for provenance only; it is not read at run time.&lt;/p&gt;
-
+<h2 id="1.-Settings-and-helper-functions">1. Settings and helper functions<a class="anchor-link" href="#1.-Settings-and-helper-functions">¶</a></h2><p>Paths, expected counts and helper functions. <code>require</code> stops the notebook when a structural condition fails. <code>record</code> adds a row to this phase's check table (section 12). The reference checksums identify the Phase 01 tables this schema was designed against, so a changed audit is detected before it is used.</p>
+<p><code>reviewed_inputs</code> is a historical register of the documents consulted when the schema was designed (file names as they were on the author's computer at the time). It is exported for provenance only; it is not read at run time.</p>
 </div>
 </div>
 </div>
@@ -7973,10 +7971,9 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="2.-Verify-the-Phase-01-handoff"&gt;2. Verify the Phase 01 handoff<a class="anchor-link" href="#2.-Verify-the-Phase-01-handoff">¶</a>&lt;/h2&gt;&lt;p&gt;The project folder is found the same way as in Phases 00 and 01. Every file listed in <code>audit_run_manifest.json</code> (the two source files and the 11 audit tables) must exist and match the SHA-256 recorded there. The 11 tables must also match the reference checksums in section 1, which confirms the schema is applied to the audit it was designed for.&lt;/p&gt;
-&lt;p&gt;The manifest file itself is not compared byte for byte: it contains the Phase 01 run time, which changes on every run. Its checksum is recorded in this phase's run manifest for lineage.&lt;/p&gt;
-&lt;p&gt;All CSVs are read as text with automatic missing-value detection switched off, so identifiers and tokens such as <code>NA</code> keep their exact form.&lt;/p&gt;
-
+<h2 id="2.-Verify-the-Phase-01-handoff">2. Verify the Phase 01 handoff<a class="anchor-link" href="#2.-Verify-the-Phase-01-handoff">¶</a></h2><p>The project folder is found the same way as in Phases 00 and 01. Every file listed in <code>audit_run_manifest.json</code> (the two source files and the 11 audit tables) must exist and match the SHA-256 recorded there. The 11 tables must also match the reference checksums in section 1, which confirms the schema is applied to the audit it was designed for.</p>
+<p>The manifest file itself is not compared byte for byte: it contains the Phase 01 run time, which changes on every run. Its checksum is recorded in this phase's run manifest for lineage.</p>
+<p>All CSVs are read as text with automatic missing-value detection switched off, so identifiers and tokens such as <code>NA</code> keep their exact form.</p>
 </div>
 </div>
 </div>
@@ -8057,9 +8054,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="3.-Literature-evidence-and-its-scope"&gt;3. Literature evidence and its scope<a class="anchor-link" href="#3.-Literature-evidence-and-its-scope">¶</a>&lt;/h2&gt;&lt;p&gt;Statements from the publication (<a href="https://doi.org/10.1080/17452759.2026.2671497">Zhang, Elvitigala and Sakai, 2026</a>), its supplementary material and the project documents are recorded with their scope and the schema decision each one supports. Study-level methods are context; they are not copied into individual rows as if measured there.&lt;/p&gt;
-&lt;p&gt;<em>Scientific note:</em> the paper reports amplitude sweeps at 1 Hz and a shear-rate range of 0.01–1000 s⁻¹. Both are compared with the measured axes in section 10 rather than assumed. A rheology record of an ink is not automatically a crosslinked gel: the paper separates ink characterisation from printing and light-driven crosslinking.&lt;/p&gt;
-
+<h2 id="3.-Literature-evidence-and-its-scope">3. Literature evidence and its scope<a class="anchor-link" href="#3.-Literature-evidence-and-its-scope">¶</a></h2><p>Statements from the publication (<a href="https://doi.org/10.1080/17452759.2026.2671497">Zhang, Elvitigala and Sakai, 2026</a>), its supplementary material and the project documents are recorded with their scope and the schema decision each one supports. Study-level methods are context; they are not copied into individual rows as if measured there.</p>
+<p><em>Scientific note:</em> the paper reports amplitude sweeps at 1 Hz and a shear-rate range of 0.01–1000 s⁻¹. Both are compared with the measured axes in section 10 rather than assumed. A rheology record of an ink is not automatically a crosslinked gel: the paper separates ink characterisation from printing and light-driven crosslinking.</p>
 </div>
 </div>
 </div>
@@ -8109,9 +8105,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="4.-Entities,-row-granularity-and-keys"&gt;4. Entities, row granularity and keys<a class="anchor-link" href="#4.-Entities,-row-granularity-and-keys">¶</a>&lt;/h2&gt;&lt;p&gt;Three linked tables describe the rheology data at increasing detail: a <strong>worksheet</strong>, a <strong>measurement point</strong> (one source row) and a <strong>source cell</strong>. Each key is built from source coordinates: <code>member_path + sheet</code>, then <code>+ source_excel_row</code>, then <code>+ source_column_position</code>. Image records are keyed by their CSV record number. Four physical entities are documented but not created, because the source does not identify them.&lt;/p&gt;
-&lt;p&gt;<em>Scientific note:</em> the 50 points on one sweep are repeated observations of one acquisition, not 50 materials. Two files with the same name are not necessarily the same specimen.&lt;/p&gt;
-
+<h2 id="4.-Entities,-row-granularity-and-keys">4. Entities, row granularity and keys<a class="anchor-link" href="#4.-Entities,-row-granularity-and-keys">¶</a></h2><p>Three linked tables describe the rheology data at increasing detail: a <strong>worksheet</strong>, a <strong>measurement point</strong> (one source row) and a <strong>source cell</strong>. Each key is built from source coordinates: <code>member_path + sheet</code>, then <code>+ source_excel_row</code>, then <code>+ source_column_position</code>. Image records are keyed by their CSV record number. Four physical entities are documented but not created, because the source does not identify them.</p>
+<p><em>Scientific note:</em> the 50 points on one sweep are repeated observations of one acquisition, not 50 materials. Two files with the same name are not necessarily the same specimen.</p>
 </div>
 </div>
 </div>
@@ -8150,7 +8145,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8162,53 +8157,53 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;table&lt;/th&gt;
-      &lt;th&gt;row_granularity&lt;/th&gt;
-      &lt;th&gt;primary_key&lt;/th&gt;
-      &lt;th&gt;parent_scope&lt;/th&gt;
-      &lt;th&gt;scientific_boundary&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>worksheet_register</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>table</th>
+<th>row_granularity</th>
+<th>primary_key</th>
+<th>parent_scope</th>
+<th>scientific_boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>worksheet_register</td>
 <td>one source worksheet</td>
 <td>member_path + sheet</td>
 <td>verified archive snapshot</td>
 <td>Digital measurement record; physical experimental identity unresolved</td>
 </tr>
-<tr><td>measurement_points</td>
+<tr>
+<th>1</th>
+<td>measurement_points</td>
 <td>one nonblank source data row</td>
 <td>member_path + sheet + source_excel_row</td>
 <td>worksheet_register</td>
 <td>Repeated acquisition point; not an independent sample</td>
 </tr>
-<tr><td>measurement_values</td>
+<tr>
+<th>2</th>
+<td>measurement_values</td>
 <td>one cell at a measurement point</td>
 <td>member_path + sheet + source_excel_row + source_column_position</td>
 <td>measurement_points</td>
 <td>Preserves both acquisition context and response values</td>
 </tr>
-<tr><td>image_records</td>
+<tr>
+<th>3</th>
+<td>image_records</td>
 <td>one image-index CSV data record</td>
 <td>source_csv_record</td>
 <td>verified image-index snapshot</td>
 <td>Image metadata; no verified image, construct or printing-run identity</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8216,7 +8211,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8228,38 +8223,38 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;entity&lt;/th&gt;
-      &lt;th&gt;reason_not_instantiated&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>formulation</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>entity</th>
+<th>reason_not_instantiated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>formulation</td>
 <td>Source labels retained; validated composition mapping is not yet established.</td>
 </tr>
-<tr><td>physical_sample</td>
+<tr>
+<th>1</th>
+<td>physical_sample</td>
 <td>No verified sample identifier or sample-to-measurement relationship.</td>
 </tr>
-<tr><td>printing_event</td>
+<tr>
+<th>2</th>
+<td>printing_event</td>
 <td>No verified run identifier linking rheology and image records.</td>
 </tr>
-<tr><td>printed_construct</td>
+<tr>
+<th>3</th>
+<td>printed_construct</td>
 <td>Image IDs do not establish construct identity or repeat imaging.</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8272,18 +8267,16 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="5.-Source-to-schema-mapping-and-unit-policy"&gt;5. Source-to-schema mapping and unit policy<a class="anchor-link" href="#5.-Source-to-schema-mapping-and-unit-policy">¶</a>&lt;/h2&gt;&lt;p&gt;Each of the 13 source headers is mapped to a defined field, type, unit and conversion policy; the code stops if any observed header is unmapped. The 7 image-index columns are mapped the same way.&lt;/p&gt;
-
-&lt;thead&gt;
-
-  &lt;th&gt;Policy&lt;/th&gt;
-  &lt;th&gt;Applies to&lt;/th&gt;
-
-&lt;/thead&gt;
-&lt;tbody&gt;
-
-&lt;/tbody&gt;
-<table>&lt;tbody&gt;<tr></tr><tr>
+<h2 id="5.-Source-to-schema-mapping-and-unit-policy">5. Source-to-schema mapping and unit policy<a class="anchor-link" href="#5.-Source-to-schema-mapping-and-unit-policy">¶</a></h2><p>Each of the 13 source headers is mapped to a defined field, type, unit and conversion policy; the code stops if any observed header is unmapped. The 7 image-index columns are mapped the same way.</p>
+<table>
+<thead>
+<tr>
+<th>Policy</th>
+<th>Applies to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
 <td><strong>identity</strong> — value kept as reported</td>
 <td>time, stress, G′, G″, frequency, temperature, shear rate, fractional strain</td>
 </tr>
@@ -8298,9 +8291,10 @@ a.anchor-link {
 <tr>
 <td><strong>retain</strong> — text label</td>
 <td><code>SegIndex</code></td>
-</tr>&lt;/tbody&gt;</table>
-&lt;p&gt;<em>Scientific note:</em> shear stress and shear rate are not viscosity, and complex viscosity (oscillatory) is not steady-shear viscosity even though both use the same unit. If <code>mPas</code> is confirmed as mPa·s, the factor to Pa·s would be 0.001; that conversion is not applied here.&lt;/p&gt;
-
+</tr>
+</tbody>
+</table>
+<p><em>Scientific note:</em> shear stress and shear rate are not viscosity, and complex viscosity (oscillatory) is not steady-shear viscosity even though both use the same unit. If <code>mPas</code> is confirmed as mPa·s, the factor to Pa·s would be 0.001; that conversion is not applied here.</p>
 </div>
 </div>
 </div>
@@ -8353,7 +8347,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[5]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8365,139 +8359,139 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;source_header&lt;/th&gt;
-      &lt;th&gt;canonical_field&lt;/th&gt;
-      &lt;th&gt;logical_type&lt;/th&gt;
-      &lt;th&gt;source_unit&lt;/th&gt;
-      &lt;th&gt;conversion_policy&lt;/th&gt;
-      &lt;th&gt;definition&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-      &lt;th&gt;12&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>SegIndex</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>source_header</th>
+<th>canonical_field</th>
+<th>logical_type</th>
+<th>source_unit</th>
+<th>conversion_policy</th>
+<th>definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>SegIndex</td>
 <td>segment_index_source</td>
 <td>string</td>
 <td>not applicable</td>
 <td>retain</td>
 <td>source acquisition label; detailed segmentation semantics unresolved</td>
 </tr>
-<tr><td>t in s</td>
+<tr>
+<th>1</th>
+<td>t in s</td>
 <td>time_s</td>
 <td>number</td>
 <td>s</td>
 <td>identity</td>
 <td>source time coordinate</td>
 </tr>
-<tr><td>t_seg in s</td>
+<tr>
+<th>2</th>
+<td>t_seg in s</td>
 <td>segment_time_s</td>
 <td>number</td>
 <td>s</td>
 <td>identity</td>
 <td>source segment-time coordinate; zero-time convention unresolved</td>
 </tr>
-<tr><td>τ in Pa</td>
+<tr>
+<th>3</th>
+<td>τ in Pa</td>
 <td>shear_stress_pa</td>
 <td>number</td>
 <td>Pa</td>
 <td>identity</td>
 <td>stress under the recorded test mode</td>
 </tr>
-<tr><td>G' in Pa</td>
+<tr>
+<th>4</th>
+<td>G' in Pa</td>
 <td>storage_modulus_pa</td>
 <td>number</td>
 <td>Pa</td>
 <td>identity</td>
 <td>elastic storage contribution under recorded oscillation conditions</td>
 </tr>
-<tr><td>G" in Pa</td>
+<tr>
+<th>5</th>
+<td>G" in Pa</td>
 <td>loss_modulus_pa</td>
 <td>number</td>
 <td>Pa</td>
 <td>identity</td>
 <td>viscous loss contribution under recorded oscillation conditions</td>
 </tr>
-<tr><td>|η*| in mPas</td>
+<tr>
+<th>6</th>
+<td>|η*| in mPas</td>
 <td>complex_viscosity_source</td>
 <td>number</td>
 <td>mPas</td>
 <td>deferred</td>
 <td>oscillatory complex viscosity; source unit token retained</td>
 </tr>
-<tr><td>ɣ in -</td>
+<tr>
+<th>7</th>
+<td>ɣ in -</td>
 <td>strain_fraction</td>
 <td>number</td>
 <td>-</td>
 <td>identity</td>
 <td>dimensionless strain fraction as labelled</td>
 </tr>
-<tr><td>ɣ in %</td>
+<tr>
+<th>8</th>
+<td>ɣ in %</td>
 <td>strain_fraction</td>
 <td>number</td>
 <td>%</td>
 <td>divide by 100</td>
 <td>percent strain converted only in the explicit preview</td>
 </tr>
-<tr><td>f in Hz</td>
+<tr>
+<th>9</th>
+<td>f in Hz</td>
 <td>frequency_hz</td>
 <td>number</td>
 <td>Hz</td>
 <td>identity</td>
 <td>oscillation frequency, not angular frequency</td>
 </tr>
-<tr><td>T in °C</td>
+<tr>
+<th>10</th>
+<td>T in °C</td>
 <td>temperature_c</td>
 <td>number</td>
 <td>°C</td>
 <td>identity</td>
 <td>recorded temperature; not replaced by a nominal set point</td>
 </tr>
-<tr><td>ɣ̇ in 1/s</td>
+<tr>
+<th>11</th>
+<td>ɣ̇ in 1/s</td>
 <td>shear_rate_per_s</td>
 <td>number</td>
 <td>1/s</td>
 <td>identity</td>
 <td>steady-shear rate</td>
 </tr>
-<tr><td>η in mPas</td>
+<tr>
+<th>12</th>
+<td>η in mPas</td>
 <td>apparent_viscosity_source</td>
 <td>number</td>
 <td>mPas</td>
 <td>deferred</td>
 <td>steady-shear apparent viscosity; source unit token retained</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8510,9 +8504,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="6.-Represent-every-source-cell-with-its-coordinates"&gt;6. Represent every source cell with its coordinates<a class="anchor-link" href="#6.-Represent-every-source-cell-with-its-coordinates">¶</a>&lt;/h2&gt;&lt;p&gt;Each workbook is read from the archive in memory and checked against Phase 01: member checksum, sheet names, headers, row counts and blank rows must all agree, and formula or Excel-error cells stop the notebook. Every non-blank row becomes a measurement point and every cell becomes a source-cell record holding the original value (as JSON, so numbers, text and empty cells stay distinct), its unit and a parse status. The parsed number is an extra field; it never replaces the source value.&lt;/p&gt;
-&lt;p&gt;The measurement family (<code>oscillatory_moduli</code> or <code>steady_shear_viscosity</code>) is assigned from the headers present, not from the folder name.&lt;/p&gt;
-
+<h2 id="6.-Represent-every-source-cell-with-its-coordinates">6. Represent every source cell with its coordinates<a class="anchor-link" href="#6.-Represent-every-source-cell-with-its-coordinates">¶</a></h2><p>Each workbook is read from the archive in memory and checked against Phase 01: member checksum, sheet names, headers, row counts and blank rows must all agree, and formula or Excel-error cells stop the notebook. Every non-blank row becomes a measurement point and every cell becomes a source-cell record holding the original value (as JSON, so numbers, text and empty cells stay distinct), its unit and a parse status. The parsed number is an extra field; it never replaces the source value.</p>
+<p>The measurement family (<code>oscillatory_moduli</code> or <code>steady_shear_viscosity</code>) is assigned from the headers present, not from the folder name.</p>
 </div>
 </div>
 </div>
@@ -8607,7 +8600,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[6]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8619,31 +8612,31 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;measurement_family&lt;/th&gt;
-      &lt;th&gt;worksheets&lt;/th&gt;
-      &lt;th&gt;points&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>oscillatory_moduli</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>measurement_family</th>
+<th>worksheets</th>
+<th>points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>oscillatory_moduli</td>
 <td>46</td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>1</th>
+<td>steady_shear_viscosity</td>
 <td>46</td>
 <td>2300</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8656,8 +8649,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="7.-Image-metadata-and-missing-values"&gt;7. Image metadata and missing values<a class="anchor-link" href="#7.-Image-metadata-and-missing-values">¶</a>&lt;/h2&gt;&lt;p&gt;Each image-index record keeps its source values as text, gains a <code>_status</code> column per field (<code>reported</code> or <code>unknown_blank</code>) and is joined one-to-one to its Phase 01 expected file name. The missing-value rules state how each kind of absence is treated: a blank is unknown, never "no" or zero.&lt;/p&gt;
-
+<h2 id="7.-Image-metadata-and-missing-values">7. Image metadata and missing values<a class="anchor-link" href="#7.-Image-metadata-and-missing-values">¶</a></h2><p>Each image-index record keeps its source values as text, gains a <code>_status</code> column per field (<code>reported</code> or <code>unknown_blank</code>) and is joined one-to-one to its Phase 01 expected file name. The missing-value rules state how each kind of absence is treated: a blank is unknown, never "no" or zero.</p>
 </div>
 </div>
 </div>
@@ -8717,7 +8709,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[7]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8729,49 +8721,49 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;source_condition&lt;/th&gt;
-      &lt;th&gt;interpretation&lt;/th&gt;
-      &lt;th&gt;action&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>blank source cell / CSV token</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>source_condition</th>
+<th>interpretation</th>
+<th>action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>blank source cell / CSV token</td>
 <td>unknown</td>
 <td>Preserve the original scalar/token and mark observed blankness.</td>
 </tr>
-<tr><td>literal no</td>
+<tr>
+<th>1</th>
+<td>literal no</td>
 <td>reported source annotation</td>
 <td>Retain no; do not infer the annotation's full scope or calibration.</td>
 </tr>
-<tr><td>nonnumeric measurement</td>
+<tr>
+<th>2</th>
+<td>nonnumeric measurement</td>
 <td>unparseable</td>
 <td>Retain the source scalar and flag; do not impute.</td>
 </tr>
-<tr><td>quantity absent from a worksheet layout</td>
+<tr>
+<th>3</th>
+<td>quantity absent from a worksheet layout</td>
 <td>structurally absent</td>
 <td>No source-cell row is invented for an absent header.</td>
 </tr>
-<tr><td>unresolved unit or relationship</td>
+<tr>
+<th>4</th>
+<td>unresolved unit or relationship</td>
 <td>unresolved semantics</td>
 <td>Keep the value or label; do not create a converted value or scientific foreign key.</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8784,8 +8776,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="8.-Data-dictionary"&gt;8. Data dictionary<a class="anchor-link" href="#8.-Data-dictionary">¶</a>&lt;/h2&gt;&lt;p&gt;Every field in the four core tables is documented with its type, definition and provenance. The code stops if any field lacks a definition, so the dictionary cannot fall out of step with the tables.&lt;/p&gt;
-
+<h2 id="8.-Data-dictionary">8. Data dictionary<a class="anchor-link" href="#8.-Data-dictionary">¶</a></h2><p>Every field in the four core tables is documented with its type, definition and provenance. The code stops if any field lacks a definition, so the dictionary cannot fall out of step with the tables.</p>
 </div>
 </div>
 </div>
@@ -8863,8 +8854,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="9.-Quality-control-rules-and-structural-checks"&gt;9. Quality-control rules and structural checks<a class="anchor-link" href="#9.-Quality-control-rules-and-structural-checks">¶</a>&lt;/h2&gt;&lt;p&gt;Fourteen QC rules are defined with a severity: <strong>ERROR</strong> rules stop the notebook; <strong>WARNING</strong> rules produce findings that are retained for review; <strong>INFO</strong> documents a tested calculation. The structural checks test unique keys, parent-child links with no orphans or duplicates, and exact agreement of every count with Phase 01. All structural and reconciliation checks are exported together as <code>validation_summary.csv</code>.&lt;/p&gt;
-
+<h2 id="9.-Quality-control-rules-and-structural-checks">9. Quality-control rules and structural checks<a class="anchor-link" href="#9.-Quality-control-rules-and-structural-checks">¶</a></h2><p>Fourteen QC rules are defined with a severity: <strong>ERROR</strong> rules stop the notebook; <strong>WARNING</strong> rules produce findings that are retained for review; <strong>INFO</strong> documents a tested calculation. The structural checks test unique keys, parent-child links with no orphans or duplicates, and exact agreement of every count with Phase 01. All structural and reconciliation checks are exported together as <code>validation_summary.csv</code>.</p>
 </div>
 </div>
 </div>
@@ -8934,7 +8924,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[9]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8946,118 +8936,118 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;rule&lt;/th&gt;
-      &lt;th&gt;severity&lt;/th&gt;
-      &lt;th&gt;criterion&lt;/th&gt;
-      &lt;th&gt;action&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-      &lt;th&gt;12&lt;/th&gt;
-      
-      &lt;th&gt;13&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>CHECKPOINT_HASH</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>rule</th>
+<th>severity</th>
+<th>criterion</th>
+<th>action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>CHECKPOINT_HASH</td>
 <td>ERROR</td>
 <td>Input and audit hashes must match the reviewed snapshot.</td>
 <td>Stop on mismatch.</td>
 </tr>
-<tr><td>SOURCE_COVERAGE</td>
+<tr>
+<th>1</th>
+<td>SOURCE_COVERAGE</td>
 <td>ERROR</td>
 <td>Every audited workbook, sheet, point and cell must be represented.</td>
 <td>Stop on missing or additional records.</td>
 </tr>
-<tr><td>PRIMARY_KEY</td>
+<tr>
+<th>2</th>
+<td>PRIMARY_KEY</td>
 <td>ERROR</td>
 <td>Natural source-coordinate keys must be unique and nonblank.</td>
 <td>Stop; do not deduplicate silently.</td>
 </tr>
-<tr><td>FOREIGN_KEY</td>
+<tr>
+<th>3</th>
+<td>FOREIGN_KEY</td>
 <td>ERROR</td>
 <td>Every child record must have exactly one source parent.</td>
 <td>Stop on orphan or multiplication.</td>
 </tr>
-<tr><td>NUMERIC_PARSE</td>
+<tr>
+<th>4</th>
+<td>NUMERIC_PARSE</td>
 <td>WARNING</td>
 <td>Every measurement value should be finite numeric or explicitly flagged.</td>
 <td>Keep original scalar and parse status.</td>
 </tr>
-<tr><td>NONPOSITIVE_RESPONSE</td>
+<tr>
+<th>5</th>
+<td>NONPOSITIVE_RESPONSE</td>
 <td>WARNING</td>
 <td>Viscosity and moduli &lt;= 0 need review before logs or fitting.</td>
 <td>Retain; cause is not established.</td>
 </tr>
-<tr><td>ACQUISITION_AXIS</td>
+<tr>
+<th>6</th>
+<td>ACQUISITION_AXIS</td>
 <td>WARNING</td>
 <td>Nonpositive frequency/shear rate or negative strain needs review.</td>
 <td>Retain and inspect test context.</td>
 </tr>
-<tr><td>DUPLICATE_ROW</td>
+<tr>
+<th>7</th>
+<td>DUPLICATE_ROW</td>
 <td>WARNING</td>
 <td>Identical full rows in a worksheet need contextual review.</td>
 <td>Retain; do not assume an export error.</td>
 </tr>
-<tr><td>IMAGE_ID</td>
+<tr>
+<th>8</th>
+<td>IMAGE_ID</td>
 <td>WARNING</td>
 <td>Blank or repeated image labels need review.</td>
 <td>Retain source record coordinates.</td>
 </tr>
-<tr><td>IMAGE_DATE</td>
+<tr>
+<th>9</th>
+<td>IMAGE_DATE</td>
 <td>WARNING</td>
 <td>Source dates should parse as YYYY/MM/DD calendar dates.</td>
 <td>Retain original text.</td>
 </tr>
-<tr><td>IMAGE_BLANK</td>
+<tr>
+<th>10</th>
+<td>IMAGE_BLANK</td>
 <td>WARNING</td>
 <td>Blank image metadata remains unknown.</td>
 <td>Do not fill with zero, yes or no.</td>
 </tr>
-<tr><td>IMAGE_VOCABULARY</td>
+<tr>
+<th>11</th>
+<td>IMAGE_VOCABULARY</td>
 <td>ERROR</td>
 <td>Categories and counts must match the Phase 1 snapshot.</td>
 <td>Stop on unexplained drift.</td>
 </tr>
-<tr><td>UNRESOLVED_SEMANTICS</td>
+<tr>
+<th>12</th>
+<td>UNRESOLVED_SEMANTICS</td>
 <td>WARNING</td>
 <td>Unit, annotation and physical-link uncertainties remain explicit.</td>
 <td>Defer unsupported transformations and joins.</td>
 </tr>
-<tr><td>STRAIN_PREVIEW</td>
+<tr>
+<th>13</th>
+<td>STRAIN_PREVIEW</td>
 <td>INFO</td>
 <td>Percent-to-fraction arithmetic must be reversible within floating-point tolerance.</td>
 <td>Preview only; keep the source scalar.</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9070,9 +9060,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="10.-Value-level-QC-without-silent-cleaning"&gt;10. Value-level QC without silent cleaning<a class="anchor-link" href="#10.-Value-level-QC-without-silent-cleaning">¶</a>&lt;/h2&gt;&lt;p&gt;Each source cell is checked for parse problems, non-positive responses (G′, G″, η, |η*|) and non-positive or negative acquisition axes. Repeated rows, blank image fields, image IDs and dates are checked too. Image categories and blank counts must match Phase 01 exactly, and the non-positive response cells must be the same cells Phase 01 flagged. Every finding is recorded with its source location; no value is changed or removed.&lt;/p&gt;
-&lt;p&gt;<em>Scientific note:</em> non-positive moduli or viscosities are physically unusual and may reflect the instrument's measurement limit at low strain or shear rate. The cause is not established here, so the values are kept and flagged.&lt;/p&gt;
-
+<h2 id="10.-Value-level-QC-without-silent-cleaning">10. Value-level QC without silent cleaning<a class="anchor-link" href="#10.-Value-level-QC-without-silent-cleaning">¶</a></h2><p>Each source cell is checked for parse problems, non-positive responses (G′, G″, η, |η*|) and non-positive or negative acquisition axes. Repeated rows, blank image fields, image IDs and dates are checked too. Image categories and blank counts must match Phase 01 exactly, and the non-positive response cells must be the same cells Phase 01 flagged. Every finding is recorded with its source location; no value is changed or removed.</p>
+<p><em>Scientific note:</em> non-positive moduli or viscosities are physically unusual and may reflect the instrument's measurement limit at low strain or shear rate. The cause is not established here, so the values are kept and flagged.</p>
 </div>
 </div>
 </div>
@@ -9158,7 +9147,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[10]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9170,37 +9159,37 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;rule&lt;/th&gt;
-      &lt;th&gt;severity&lt;/th&gt;
-      &lt;th&gt;finding_count&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>ACQUISITION_AXIS</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>rule</th>
+<th>severity</th>
+<th>finding_count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>ACQUISITION_AXIS</td>
 <td>WARNING</td>
 <td>2</td>
 </tr>
-<tr><td>IMAGE_BLANK</td>
+<tr>
+<th>1</th>
+<td>IMAGE_BLANK</td>
 <td>WARNING</td>
 <td>2</td>
 </tr>
-<tr><td>NONPOSITIVE_RESPONSE</td>
+<tr>
+<th>2</th>
+<td>NONPOSITIVE_RESPONSE</td>
 <td>WARNING</td>
 <td>20</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9213,9 +9202,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="11.-Strain-conversion-preview-and-measurement-context"&gt;11. Strain conversion preview and measurement context<a class="anchor-link" href="#11.-Strain-conversion-preview-and-measurement-context">¶</a>&lt;/h2&gt;&lt;p&gt;The percent-to-fraction rule (<code>value / 100</code>) is applied in a separate preview table and checked by reversing it. The source values are not changed; Phase 03 applies the rule. The context summary compares the measured axes with the published methods.&lt;/p&gt;
-&lt;p&gt;<em>Scientific note:</em> a fraction of 0.01 equals 1 % strain. Converting units does not identify the linear viscoelastic region.&lt;/p&gt;
-
+<h2 id="11.-Strain-conversion-preview-and-measurement-context">11. Strain conversion preview and measurement context<a class="anchor-link" href="#11.-Strain-conversion-preview-and-measurement-context">¶</a></h2><p>The percent-to-fraction rule (<code>value / 100</code>) is applied in a separate preview table and checked by reversing it. The source values are not changed; Phase 03 applies the rule. The context summary compares the measured axes with the published methods.</p>
+<p><em>Scientific note:</em> a fraction of 0.01 equals 1 % strain. Converting units does not identify the linear viscoelastic region.</p>
 </div>
 </div>
 </div>
@@ -9253,7 +9241,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[11]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9265,42 +9253,53 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;source_unit&lt;/th&gt;
-      &lt;th&gt;cells&lt;/th&gt;
-      &lt;th&gt;source_min&lt;/th&gt;
-      &lt;th&gt;source_max&lt;/th&gt;
-      &lt;th&gt;fraction_min&lt;/th&gt;
-      &lt;th&gt;fraction_max&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>%</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>source_unit</th>
+<th>cells</th>
+<th>source_min</th>
+<th>source_max</th>
+<th>fraction_min</th>
+<th>fraction_max</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>%</td>
 <td>100</td>
 <td>0.005846</td>
 <td>31.597120</td>
 <td>0.000058</td>
 <td>0.315971</td>
 </tr>
-<tr><td>-</td>
+<tr>
+<th>1</th>
+<td>-</td>
 <td>2200</td>
 <td>0.000071</td>
 <td>335.218689</td>
 <td>0.000071</td>
 <td>335.218689</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-023">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="Axis-context-for-frequency-and-shear-rate-columns">Axis context for frequency and shear-rate columns<a class="anchor-link" href="#Axis-context-for-frequency-and-shear-rate-columns">¶</a></h3><p>This step adds plain context to the axis profile: for each measurement family, it summarises the range and the number of distinct values of the frequency and shear-rate columns. The table shows whether the modulus worksheets vary frequency or strain, and the review questions record what the axis values can and cannot establish. No values are changed.</p>
 </div>
 </div>
 </div>
@@ -9345,7 +9344,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9357,36 +9356,24 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;measurement_family&lt;/th&gt;
-      &lt;th&gt;source_header&lt;/th&gt;
-      &lt;th&gt;worksheets&lt;/th&gt;
-      &lt;th&gt;minimum&lt;/th&gt;
-      &lt;th&gt;maximum&lt;/th&gt;
-      &lt;th&gt;fewest_distinct_values&lt;/th&gt;
-      &lt;th&gt;most_distinct_values&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>oscillatory_moduli</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>measurement_family</th>
+<th>source_header</th>
+<th>worksheets</th>
+<th>minimum</th>
+<th>maximum</th>
+<th>fewest_distinct_values</th>
+<th>most_distinct_values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>oscillatory_moduli</td>
 <td>T in °C</td>
 <td>46</td>
 <td>22.497675</td>
@@ -9394,7 +9381,9 @@ a.anchor-link {
 <td>26</td>
 <td>39</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>1</th>
+<td>oscillatory_moduli</td>
 <td>f in Hz</td>
 <td>46</td>
 <td>1.000000</td>
@@ -9402,7 +9391,9 @@ a.anchor-link {
 <td>1</td>
 <td>1</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>2</th>
+<td>oscillatory_moduli</td>
 <td>ɣ in %</td>
 <td>2</td>
 <td>0.005846</td>
@@ -9410,7 +9401,9 @@ a.anchor-link {
 <td>50</td>
 <td>50</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>3</th>
+<td>oscillatory_moduli</td>
 <td>ɣ in -</td>
 <td>44</td>
 <td>0.000071</td>
@@ -9418,7 +9411,9 @@ a.anchor-link {
 <td>50</td>
 <td>50</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>4</th>
+<td>steady_shear_viscosity</td>
 <td>T in °C</td>
 <td>46</td>
 <td>22.498224</td>
@@ -9426,14 +9421,18 @@ a.anchor-link {
 <td>27</td>
 <td>37</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>5</th>
+<td>steady_shear_viscosity</td>
 <td>ɣ̇ in 1/s</td>
 <td>46</td>
 <td>-0.000967</td>
 <td>1000.525635</td>
 <td>50</td>
 <td>50</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9441,7 +9440,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9453,37 +9452,37 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;question&lt;/th&gt;
-      &lt;th&gt;observed&lt;/th&gt;
-      &lt;th&gt;interpretation&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>Oscillation frequency</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>question</th>
+<th>observed</th>
+<th>interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>Oscillation frequency</td>
 <td>46 sheets; 46 fixed at 1 Hz</td>
 <td>Consistent with the reported amplitude-sweep method; LVR still unassigned.</td>
 </tr>
-<tr><td>Shear-rate lower bound</td>
+<tr>
+<th>1</th>
+<td>Shear-rate lower bound</td>
 <td>46 worksheets include values below 0.01 1/s</td>
 <td>Retain those points and review the difference from the nominal range in Section 5.1.</td>
 </tr>
-<tr><td>Independent sample count</td>
+<tr>
+<th>2</th>
+<td>Independent sample count</td>
 <td>Not established by these source-coordinate keys</td>
 <td>Do not use worksheet or point counts as biological or physical replication.</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9496,8 +9495,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="12.-Carry-forward-Phase-01-issues-and-save-the-outputs"&gt;12. Carry forward Phase 01 issues and save the outputs<a class="anchor-link" href="#12.-Carry-forward-Phase-01-issues-and-save-the-outputs">¶</a>&lt;/h2&gt;&lt;p&gt;Every Phase 01 finding is carried forward unchanged, with a Phase 02 decision for each issue type; the code stops if a type has no decision. Additional review topics found while building the schema are listed separately. Before writing, the notebook confirms that no earlier check failed and that every input is unchanged. The 26 tables and the run manifest replace any earlier run in <code>data/metadata/schema_and_quality_control/</code>.&lt;/p&gt;
-
+<h2 id="12.-Carry-forward-Phase-01-issues-and-save-the-outputs">12. Carry forward Phase 01 issues and save the outputs<a class="anchor-link" href="#12.-Carry-forward-Phase-01-issues-and-save-the-outputs">¶</a></h2><p>Every Phase 01 finding is carried forward unchanged, with a Phase 02 decision for each issue type; the code stops if a type has no decision. Additional review topics found while building the schema are listed separately. Before writing, the notebook confirms that no earlier check failed and that every input is unchanged. The 26 tables and the run manifest replace any earlier run in <code>data/metadata/schema_and_quality_control/</code>.</p>
 </div>
 </div>
 </div>
@@ -9550,7 +9548,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[13]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9562,35 +9560,46 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;quantity&lt;/th&gt;
-      &lt;th&gt;count&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>Source stems in candidate table</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>quantity</th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>Source stems in candidate table</td>
 <td>62</td>
 </tr>
-<tr><td>Stems with exactly one file in each family</td>
+<tr>
+<th>1</th>
+<td>Stems with exactly one file in each family</td>
 <td>30</td>
 </tr>
-<tr><td>Physical-sample links confirmed by this notebook</td>
+<tr>
+<th>2</th>
+<td>Physical-sample links confirmed by this notebook</td>
 <td>0</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-026">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="Save-outputs-only-after-every-check-has-passed">Save outputs only after every check has passed<a class="anchor-link" href="#Save-outputs-only-after-every-check-has-passed">¶</a></h3><p>Outputs are written only if no earlier check in this run failed. Before writing, every protected input file is re-checked against its SHA-256 checksum to confirm that nothing was modified during the run. The 26 tables and the run manifest are then written to the Phase 02 output folder.</p>
 </div>
 </div>
 </div>
@@ -9693,8 +9702,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="13.-Validation-summary"&gt;13. Validation summary<a class="anchor-link" href="#13.-Validation-summary">¶</a>&lt;/h2&gt;&lt;p&gt;This phase's checks, followed by the overall result. The 43 structural checks behind P02-10 are listed individually in <code>validation_summary.csv</code>. The check table is also saved as <code>phase02_checks.csv</code>.&lt;/p&gt;
-
+<h2 id="13.-Validation-summary">13. Validation summary<a class="anchor-link" href="#13.-Validation-summary">¶</a></h2><p>This phase's checks, followed by the overall result. The 43 structural checks behind P02-10 are listed individually in <code>validation_summary.csv</code>. The check table is also saved as <code>phase02_checks.csv</code>.</p>
 </div>
 </div>
 </div>
@@ -9725,7 +9733,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9737,104 +9745,104 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;check_id&lt;/th&gt;
-      &lt;th&gt;description&lt;/th&gt;
-      &lt;th&gt;status&lt;/th&gt;
-      &lt;th&gt;detail&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>P02-01</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>check_id</th>
+<th>description</th>
+<th>status</th>
+<th>detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>P02-01</td>
 <td>Project folder located</td>
 <td>PASS</td>
 <td>repository root found ('hydrogel-github-main')</td>
 </tr>
-<tr><td>P02-02</td>
+<tr>
+<th>1</th>
+<td>P02-02</td>
 <td>Source files and Phase 01 manifest present</td>
 <td>PASS</td>
 <td>present</td>
 </tr>
-<tr><td>P02-03</td>
+<tr>
+<th>2</th>
+<td>P02-03</td>
 <td>Phase 01 files match its run manifest</td>
 <td>PASS</td>
 <td>13 files matched</td>
 </tr>
-<tr><td>P02-04</td>
+<tr>
+<th>3</th>
+<td>P02-04</td>
 <td>Phase 01 tables identical to the reference audit</td>
 <td>PASS</td>
 <td>11 of 11 tables identical</td>
 </tr>
-<tr><td>P02-05</td>
+<tr>
+<th>4</th>
+<td>P02-05</td>
 <td>Every worksheet, point and cell represented</td>
 <td>PASS</td>
 <td>92 worksheets, 4,600 points, 39,100 cells</td>
 </tr>
-<tr><td>P02-06</td>
+<tr>
+<th>5</th>
+<td>P02-06</td>
 <td>Every image record represented with its expected file name</td>
 <td>PASS</td>
 <td>1,031 records; completeness_sam 943 blank; contain_sps 922 blank</td>
 </tr>
-<tr><td>P02-07</td>
+<tr>
+<th>6</th>
+<td>P02-07</td>
 <td>Data dictionary covers every field</td>
 <td>PASS</td>
 <td>37 fields documented across 4 tables</td>
 </tr>
-<tr><td>P02-08</td>
+<tr>
+<th>7</th>
+<td>P02-08</td>
 <td>Non-positive responses match Phase 01</td>
 <td>PASS</td>
 <td>20 cells in 8 worksheets, same locations as Phase 01</td>
 </tr>
-<tr><td>P02-09</td>
+<tr>
+<th>8</th>
+<td>P02-09</td>
 <td>Value-QC findings match the reference run</td>
 <td>PASS</td>
 <td>24 findings recorded</td>
 </tr>
-<tr><td>P02-10</td>
+<tr>
+<th>9</th>
+<td>P02-10</td>
 <td>Structural and reconciliation checks</td>
 <td>PASS</td>
 <td>43 of 43 passed (exported as validation_summary.csv)</td>
 </tr>
-<tr><td>P02-11</td>
+<tr>
+<th>10</th>
+<td>P02-11</td>
 <td>Inputs unchanged and outputs written</td>
 <td>PASS</td>
 <td>14 inputs unchanged; 26 tables and schema_qc_run_manifest.json written to data/metadata/schema_and_quality_control/</td>
 </tr>
-<tr><td>P02-12</td>
+<tr>
+<th>11</th>
+<td>P02-12</td>
 <td>Output tables identical to the reference run (SHA-256)</td>
 <td>PASS</td>
 <td>26 of 26 tables identical</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9854,8 +9862,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="14.-Findings"&gt;14. Findings<a class="anchor-link" href="#14.-Findings">¶</a>&lt;/h2&gt;&lt;p&gt;Each row summarises one result with its status label, what it means, and whether it needs attention. Details are in the exported tables named in the last column.&lt;/p&gt;
-
+<h2 id="14.-Findings">14. Findings<a class="anchor-link" href="#14.-Findings">¶</a></h2><p>Each row summarises one result with its status label, what it means, and whether it needs attention. Details are in the exported tables named in the last column.</p>
 </div>
 </div>
 </div>
@@ -9913,7 +9920,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[16]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9925,117 +9932,117 @@ a.anchor-link {
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;finding&lt;/th&gt;
-      &lt;th&gt;status&lt;/th&gt;
-      &lt;th&gt;meaning&lt;/th&gt;
-      &lt;th&gt;attention&lt;/th&gt;
-      &lt;th&gt;details&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>Schema represents every source cell: 92 worksheets, 4,600 points, 39,100 cells; 13 headers and 7 image fields mapped</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>finding</th>
+<th>status</th>
+<th>meaning</th>
+<th>attention</th>
+<th>details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>Schema represents every source cell: 92 worksheets, 4,600 points, 39,100 cells; 13 headers and 7 image fields mapped</td>
 <td>Verified</td>
 <td>Each value can be traced to its archive file, sheet, Excel row and column</td>
 <td>No</td>
 <td>measurement_values_source.csv</td>
 </tr>
-<tr><td>Formulation, physical sample, printing event and printed construct are not created</td>
+<tr>
+<th>1</th>
+<td>Formulation, physical sample, printing event and printed construct are not created</td>
 <td>Unresolved</td>
 <td>The source has no identifiers for them; keys identify digital records only</td>
 <td>No action in Phase 02</td>
 <td>deferred_entities.csv</td>
 </tr>
-<tr><td>Percentage strain (100 cells) maps to strain fraction by dividing by 100; the preview reverses exactly</td>
+<tr>
+<th>2</th>
+<td>Percentage strain (100 cells) maps to strain fraction by dividing by 100; the preview reverses exactly</td>
 <td>Verified</td>
 <td>The conversion rule is ready; source values are unchanged until Phase 03</td>
 <td>No</td>
 <td>strain_conversion_preview.csv</td>
 </tr>
-<tr><td>Viscosity unit token 'mPas' kept as written; no conversion to Pa·s</td>
+<tr>
+<th>3</th>
+<td>Viscosity unit token 'mPas' kept as written; no conversion to Pa·s</td>
 <td>Unresolved</td>
 <td>Viscosity values cannot yet be compared with values reported in Pa·s</td>
 <td>Yes — confirm the instrument's unit notation</td>
 <td>additional_review_items.csv</td>
 </tr>
-<tr><td>Non-positive G′, G″, η or |η*|: 20 cells in 8 worksheets, same cells as Phase 01</td>
+<tr>
+<th>4</th>
+<td>Non-positive G′, G″, η or |η*|: 20 cells in 8 worksheets, same cells as Phase 01</td>
 <td>Preliminary</td>
 <td>Cause not established (possibly the measurement limit); values retained and flagged</td>
 <td>Yes — review before log scales or model fitting</td>
 <td>value_qc_findings.csv</td>
 </tr>
-<tr><td>Non-positive shear-rate values: 2 cells</td>
+<tr>
+<th>5</th>
+<td>Non-positive shear-rate values: 2 cells</td>
 <td>Preliminary</td>
 <td>Retained; a shear rate of zero or below needs acquisition context</td>
 <td>Yes — review with the non-positive responses</td>
 <td>value_qc_findings.csv</td>
 </tr>
-<tr><td>46 viscosity worksheets include shear rates below the paper's stated 0.01 s⁻¹</td>
+<tr>
+<th>6</th>
+<td>46 viscosity worksheets include shear rates below the paper's stated 0.01 s⁻¹</td>
 <td>Verified</td>
 <td>Measured range differs from the published method; points retained</td>
 <td>No action in Phase 02</td>
 <td>context_review.csv</td>
 </tr>
-<tr><td>46 of 46 modulus worksheets fixed at 1 Hz</td>
+<tr>
+<th>7</th>
+<td>46 of 46 modulus worksheets fixed at 1 Hz</td>
 <td>Assumption</td>
 <td>Consistent with the paper's amplitude sweeps; the linear viscoelastic region is not assigned</td>
 <td>No</td>
 <td>measurement_context_summary.csv</td>
 </tr>
-<tr><td>Image blanks recorded as unknown_blank: completeness_sam 943; contain_sps 922</td>
+<tr>
+<th>8</th>
+<td>Image blanks recorded as unknown_blank: completeness_sam 943; contain_sps 922</td>
 <td>Verified</td>
 <td>No blank is read as 'no', zero or a failed print</td>
 <td>No</td>
 <td>image_missingness.csv</td>
 </tr>
-<tr><td>Intensity: the paper supports a 0–100 % light-setting reading</td>
+<tr>
+<th>9</th>
+<td>Intensity: the paper supports a 0–100 % light-setting reading</td>
 <td>Unresolved</td>
 <td>Partly clarified; the CSV unit and calibration are not confirmed, so no irradiance is calculated</td>
 <td>Yes — confirm with the methods or authors</td>
 <td>phase2_issue_decisions.csv</td>
 </tr>
-<tr><td>Authors' modelling set has 45 points per parameter; the archive has 46 files per family</td>
+<tr>
+<th>10</th>
+<td>Authors' modelling set has 45 points per parameter; the archive has 46 files per family</td>
 <td>Unresolved</td>
 <td>The two populations are not reconciled; no file is excluded to force a match</td>
 <td>No action in Phase 02</td>
 <td>additional_review_items.csv</td>
 </tr>
-<tr><td>62 file-name stems, 30 with one file per family; 0 physical-sample links confirmed</td>
+<tr>
+<th>11</th>
+<td>62 file-name stems, 30 with one file per family; 0 physical-sample links confirmed</td>
 <td>Unresolved</td>
 <td>Name matches remain candidates; Phase 04 tests linkage</td>
 <td>No action in Phase 02</td>
 <td>filename_candidates_unconfirmed.csv</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -10048,8 +10055,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;p&gt;<strong>Handoff to Phase 03.</strong> The 26 tables in <code>data/metadata/schema_and_quality_control/</code> define the schema, its data dictionary and QC rules, and hold the source-preserving tables that Phase 03 standardises. Phase 03 re-verifies every table against the SHA-256 values in <code>schema_qc_run_manifest.json</code>.&lt;/p&gt;
-
+<p><strong>Handoff to Phase 03.</strong> The 26 tables in <code>data/metadata/schema_and_quality_control/</code> define the schema, its data dictionary and QC rules, and hold the source-preserving tables that Phase 03 standardises. Phase 03 re-verifies every table against the SHA-256 values in <code>schema_qc_run_manifest.json</code>.</p>
 </div>
 </div>
 </div>

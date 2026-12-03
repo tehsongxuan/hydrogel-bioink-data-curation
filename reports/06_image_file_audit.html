@@ -7886,6 +7886,18 @@ a.anchor-link {
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-003">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+&lt;h3 id="Libraries-and-analysis-settings"&gt;Libraries and analysis settings<a class="anchor-link" href="#Libraries-and-analysis-settings">¶</a>&lt;/h3&gt;&lt;p&gt;This step imports the libraries and sets the fixed analysis settings in <code>CONFIG</code>: the source file names, the input and output folders, the thumbnail size used for measurements, the number of images shown in example grids, and how often progress is printed. Keeping these settings in one place means a reader can see exactly which values produced the results.&lt;/p&gt;
+
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7d738d66">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -8011,7 +8023,7 @@ a.anchor-link {
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>Phase 6 - Image-file Audit, Image Metadata Validation and Exploratory Image Analysis
-Run ID: phase6_20261201T164704Z
+Run ID: phase6_20261203T155940Z
 Threshold method: NumPy histogram Otsu
 </pre>
 </div>
@@ -8133,6 +8145,18 @@ Raw data folder: data/raw/zenodo_19602891/
 Phase 6 output folder: data/processed/image_file_audit/
 </pre>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-007">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+&lt;h3 id="Helper-functions"&gt;Helper functions<a class="anchor-link" href="#Helper-functions">¶</a>&lt;/h3&gt;&lt;p&gt;These functions are used throughout the notebook: they normalise file names and stems so that index records can be matched to archive files, compute checksums, and read CSV files safely. Defining them once keeps each later step short and applies the same matching rules everywhere.&lt;/p&gt;
+
 </div>
 </div>
 </div>
@@ -8508,6 +8532,18 @@ Phase 6 output folder: data/processed/image_file_audit/
 </tr>&lt;/tbody&gt;</table>
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-010">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+&lt;h3 id="Load-the-image-index-and-supporting-tables"&gt;Load the image index and supporting tables<a class="anchor-link" href="#Load-the-image-index-and-supporting-tables">¶</a>&lt;/h3&gt;&lt;p&gt;This step reads <code>image_index.csv</code>, numbers each record in source order (<code>source_csv_record</code>), and loads the Phase 04 and 05 tables used as context. The previews show the columns and the first records, so the structure can be checked before any matching.&lt;/p&gt;
+
 </div>
 </div>
 </div>
@@ -8922,7 +8958,7 @@ Loaded supporting checkpoint objects: ['candidate_rheology_image_linkage', 'imag
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>ZIP integrity bad member: None
-ZIP integrity check seconds: 1.92
+ZIP integrity check seconds: 1.7
 Archive members: 1032
 Image candidate files: 1031
 Image suffix counts:
@@ -9699,6 +9735,18 @@ Archive-only image files: 0
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-019">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+&lt;h3 id="Open-and-measure-every-image"&gt;Open and measure every image<a class="anchor-link" href="#Open-and-measure-every-image">¶</a>&lt;/h3&gt;&lt;p&gt;Each of the 1,031 images is read directly from <code>images.zip</code>, one at a time, without extracting the archive. For each image the notebook records whether it opens, its size and colour mode, and the screening descriptors (brightness, contrast, foreground area, edge density and a thumbnail hash for near-duplicate detection). Progress is printed every 100 images; this is the slowest step of the phase.&lt;/p&gt;
+
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2737b739">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -9759,17 +9807,17 @@ Archive-only image files: 0
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Processed 100/1031 image files in 25.2 seconds
-Processed 200/1031 image files in 48.8 seconds
-Processed 300/1031 image files in 72.4 seconds
-Processed 400/1031 image files in 94.0 seconds
-Processed 500/1031 image files in 119.0 seconds
-Processed 600/1031 image files in 140.4 seconds
-Processed 700/1031 image files in 162.3 seconds
-Processed 800/1031 image files in 181.7 seconds
-Processed 900/1031 image files in 200.8 seconds
-Processed 1000/1031 image files in 219.8 seconds
-Processed 1031/1031 image files in 226.0 seconds
+<pre>Processed 100/1031 image files in 21.6 seconds
+Processed 200/1031 image files in 43.0 seconds
+Processed 300/1031 image files in 63.6 seconds
+Processed 400/1031 image files in 83.1 seconds
+Processed 500/1031 image files in 103.7 seconds
+Processed 600/1031 image files in 125.1 seconds
+Processed 700/1031 image files in 146.7 seconds
+Processed 800/1031 image files in 167.0 seconds
+Processed 900/1031 image files in 187.2 seconds
+Processed 1000/1031 image files in 206.3 seconds
+Processed 1031/1031 image files in 212.7 seconds
 Readable images: 1031
 Unreadable images: 0
 </pre>
@@ -10408,6 +10456,18 @@ Unreadable images: 0
 </tr>&lt;/tbody&gt;</table>
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-022">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+&lt;h3 id="Combine-the-index,-the-file-links-and-the-image-measurements"&gt;Combine the index, the file links and the image measurements<a class="anchor-link" href="#Combine-the-index,-the-file-links-and-the-image-measurements">¶</a>&lt;/h3&gt;&lt;p&gt;This step joins each index record with its matched image file and that image's measurements, producing one table per record (<code>phase6_image_metadata_feature_layer.csv</code>). It also summarises missing metadata fields; missing values stay missing and are not filled in.&lt;/p&gt;
+
 </div>
 </div>
 </div>
@@ -13103,7 +13163,7 @@ Figure gallery: data/processed/image_file_audit/phase6_figure_gallery.html
 </tr>
 <tr><td>data/processed/image_file_audit/phase06_checks.csv</td>
 <td>phase06_checks.csv</td>
-<td>1019</td>
+<td>991</td>
 <td>.csv</td>
 </tr>
 <tr><td>data/processed/image_file_audit/phase6_archive_only_images.csv</td>
@@ -13203,7 +13263,7 @@ Figure gallery: data/processed/image_file_audit/phase6_figure_gallery.html
 </tr>
 <tr><td>data/processed/image_file_audit/phase6_run_manifest.json</td>
 <td>phase6_run_manifest.json</td>
-<td>21840</td>
+<td>21746</td>
 <td>.json</td>
 </tr>
 <tr><td>data/processed/image_file_audit/phase6_unusual_image_review_panel.csv</td>
@@ -13431,9 +13491,9 @@ Figure gallery: data/processed/image_file_audit/phase6_figure_gallery.html
     <span class="p">{</span><span class="s2">"finding"</span><span class="p">:</span> <span class="s2">"No physical-sample link between images and rheology worksheets"</span><span class="p">,</span>
      <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"Unresolved"</span><span class="p">,</span> <span class="s2">"meaning"</span><span class="p">:</span> <span class="s2">"Images can be grouped by recorded ink, shape and intensity only; no image is linked to a rheology curve"</span><span class="p">,</span>
      <span class="s2">"attention"</span><span class="p">:</span> <span class="s2">"No action in Phase 06"</span><span class="p">,</span> <span class="s2">"details"</span><span class="p">:</span> <span class="s2">"phase6_image_metadata_feature_layer.csv"</span><span class="p">},</span>
-    <span class="p">{</span><span class="s2">"finding"</span><span class="p">:</span> <span class="s2">"Reuse terms for publishing image-derived figures"</span><span class="p">,</span>
-     <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"Unresolved"</span><span class="p">,</span> <span class="s2">"meaning"</span><span class="p">:</span> <span class="s2">"The figures show source photographs; publication depends on the dataset licence"</span><span class="p">,</span>
-     <span class="s2">"attention"</span><span class="p">:</span> <span class="s2">"Yes — confirm the licence on the Zenodo record before sharing figures publicly"</span><span class="p">,</span> <span class="s2">"details"</span><span class="p">:</span> <span class="s2">"phase6_figure_register.csv"</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"finding"</span><span class="p">:</span> <span class="s2">"Dataset licence: CC BY 4.0 (Zenodo record 19602891)"</span><span class="p">,</span>
+     <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"Verified"</span><span class="p">,</span> <span class="s2">"meaning"</span><span class="p">:</span> <span class="s2">"Figures showing source photographs can be published with credit to the dataset"</span><span class="p">,</span>
+     <span class="s2">"attention"</span><span class="p">:</span> <span class="s2">"No — credit the dataset as in CITATION.cff"</span><span class="p">,</span> <span class="s2">"details"</span><span class="p">:</span> <span class="s2">"phase6_figure_register.csv"</span><span class="p">},</span>
 <span class="p">])</span>
 <span class="n">findings_table</span>
 </pre></div>
@@ -13534,10 +13594,10 @@ Figure gallery: data/processed/image_file_audit/phase6_figure_gallery.html
 <td>No action in Phase 06</td>
 <td>phase6_image_metadata_feature_layer.csv</td>
 </tr>
-<tr><td>Reuse terms for publishing image-derived figures</td>
-<td>Unresolved</td>
-<td>The figures show source photographs; publication depends on the dataset licence</td>
-<td>Yes — confirm the licence on the Zenodo record before sharing figures publicly</td>
+<tr><td>Dataset licence: CC BY 4.0 (Zenodo record 19602891)</td>
+<td>Verified</td>
+<td>Figures showing source photographs can be published with credit to the dataset</td>
+<td>No — credit the dataset as in CITATION.cff</td>
 <td>phase6_figure_register.csv</td>
 </tr>&lt;/tbody&gt;</table>
 </div>

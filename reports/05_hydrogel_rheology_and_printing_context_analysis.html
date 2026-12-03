@@ -7802,20 +7802,18 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h1 id="Phase-05-%E2%80%94-Hydrogel-rheology-and-printing-context-exploratory-analysis"&gt;Phase 05 — Hydrogel rheology and printing-context exploratory analysis<a class="anchor-link" href="#Phase-05-%E2%80%94-Hydrogel-rheology-and-printing-context-exploratory-analysis">¶</a>&lt;/h1&gt;&lt;p&gt;<strong>Project:</strong> Open Materials Data Pipeline for Hydrogel Bioink Design
-<strong>Source:</strong> <a href="https://zenodo.org/records/19602891">Zenodo record 19602891</a>, version v0.0.2&lt;/p&gt;
-&lt;p&gt;<strong>What this notebook does.</strong> It uses the Phase 04 evidence layer for descriptive analysis: which measurement families and fields are present, how apparent viscosity changes with shear rate, how G′, G″ and tan δ change with strain, what the image-index metadata contains, and where QC flags fall. Each viscosity and modulus curve gets simple per-worksheet screening statistics. The question it answers is what patterns can be described without turning candidate file-name matches into confirmed samples, formulations or printing runs.&lt;/p&gt;
-
-&lt;thead&gt;
-
-  &lt;th&gt;&lt;/th&gt;
-  &lt;th&gt;&lt;/th&gt;
-
-&lt;/thead&gt;
-&lt;tbody&gt;
-
-&lt;/tbody&gt;
-<table>&lt;tbody&gt;<tr></tr><tr>
+<h1 id="Phase-05-%E2%80%94-Hydrogel-rheology-and-printing-context-exploratory-analysis">Phase 05 — Hydrogel rheology and printing-context exploratory analysis<a class="anchor-link" href="#Phase-05-%E2%80%94-Hydrogel-rheology-and-printing-context-exploratory-analysis">¶</a></h1><p><strong>Project:</strong> Open Materials Data Pipeline for Hydrogel Bioink Design
+<strong>Source:</strong> <a href="https://zenodo.org/records/19602891">Zenodo record 19602891</a>, version v0.0.2</p>
+<p><strong>What this notebook does.</strong> It uses the Phase 04 evidence layer for descriptive analysis: which measurement families and fields are present, how apparent viscosity changes with shear rate, how G′, G″ and tan δ change with strain, what the image-index metadata contains, and where QC flags fall. Each viscosity and modulus curve gets simple per-worksheet screening statistics. The question it answers is what patterns can be described without turning candidate file-name matches into confirmed samples, formulations or printing runs.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
 <td><strong>Inputs</strong></td>
 <td>10 Phase 04 outputs in <code>data/processed/record_linkage_and_analysis_ready_evidence_layer/</code></td>
 </tr>
@@ -7830,10 +7828,11 @@ a.anchor-link {
 <tr>
 <td><strong>Requires</strong></td>
 <td>Phase 04 run in this project folder (10 of 10 checks passed)</td>
-</tr>&lt;/tbody&gt;</table>
-&lt;p&gt;<strong>How to run.</strong> Select the kernel built from <code>environment.yml</code>, then <strong>Kernel → Restart Kernel and Run All Cells</strong>. Figures are saved as PNG files and collected in <code>phase5_figure_gallery.html</code>; four are previewed at the end. The summary at the end reports this phase's checks as <strong>PASS</strong>, <strong>WARN</strong> or <strong>FAIL</strong>, followed by the findings with the status labels defined in Phase 00: <strong>Verified</strong>, <strong>Preliminary</strong>, <strong>Assumption</strong>, <strong>Unresolved</strong>.&lt;/p&gt;
-&lt;p&gt;This is an exploratory analysis, not a modelling step: no model is trained and no printability label is created.&lt;/p&gt;
-
+</tr>
+</tbody>
+</table>
+<p><strong>How to run.</strong> Select the kernel built from <code>environment.yml</code>, then <strong>Kernel → Restart Kernel and Run All Cells</strong>. Figures are saved as PNG files and collected in <code>phase5_figure_gallery.html</code>; four are previewed at the end. The summary at the end reports this phase's checks as <strong>PASS</strong>, <strong>WARN</strong> or <strong>FAIL</strong>, followed by the findings with the status labels defined in Phase 00: <strong>Verified</strong>, <strong>Preliminary</strong>, <strong>Assumption</strong>, <strong>Unresolved</strong>.</p>
+<p>This is an exploratory analysis, not a modelling step: no model is trained and no printability label is created.</p>
 </div>
 </div>
 </div>
@@ -7844,7 +7843,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Scientific-boundaries-for-Phase-5"&gt;Scientific boundaries for Phase 5<a class="anchor-link" href="#Scientific-boundaries-for-Phase-5">¶</a>&lt;/h2&gt;&lt;p&gt;The Phase 4 outputs made the analysis possible, but they did not solve every scientific problem. Phase 5 therefore follows these rules:&lt;/p&gt;
+<h2 id="Scientific-boundaries-for-Phase-5">Scientific boundaries for Phase 5<a class="anchor-link" href="#Scientific-boundaries-for-Phase-5">¶</a></h2><p>The Phase 4 outputs made the analysis possible, but they did not solve every scientific problem. Phase 5 therefore follows these rules:</p>
 <ul>
 <li>Rheology points are treated as measurement points nested inside worksheets, not as independent formulations.</li>
 <li>Filename-stem matching is treated as candidate evidence only, not as confirmed physical sample identity.</li>
@@ -7854,8 +7853,7 @@ a.anchor-link {
 <li>No predictive model, target label or training set is created here.</li>
 <li>QC warnings are retained and reported rather than silently removed.</li>
 </ul>
-&lt;p&gt;This sounds strict, but it is the useful kind of strict. It stops a pretty plot from quietly becoming a claim the source data never earned.&lt;/p&gt;
-
+<p>This sounds strict, but it is the useful kind of strict. It stops a pretty plot from quietly becoming a claim the source data never earned.</p>
 </div>
 </div>
 </div>
@@ -7866,12 +7864,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Data-science-and-polymer-concepts-used-in-this-notebook"&gt;Data-science and polymer concepts used in this notebook<a class="anchor-link" href="#Data-science-and-polymer-concepts-used-in-this-notebook">¶</a>&lt;/h2&gt;&lt;p&gt;<strong>Exploratory data analysis</strong> describes distributions, ranges, missingness, grouping structure and possible patterns. It does not by itself prove causation or prediction readiness.&lt;/p&gt;
-&lt;p&gt;<strong>Measurement hierarchy</strong> matters because a rheology curve contains repeated points from one acquisition. Treating every point as an independent material would inflate the apparent amount of evidence.&lt;/p&gt;
-&lt;p&gt;<strong>Record linkage</strong> remains a source of uncertainty. A software join or matched filename can support review, but it is not the same as a verified material history.&lt;/p&gt;
-&lt;p&gt;<strong>Hydrogel rheology</strong> needs measurement context. Viscosity depends on shear rate and may show shear-thinning. Storage modulus <code>G′</code> and loss modulus <code>G″</code> describe elastic and viscous contributions under oscillatory test conditions. These quantities should be interpreted with strain, frequency, temperature and acquisition context attached.&lt;/p&gt;
-&lt;p&gt;<strong>Printing context</strong> is broader than rheology. Nozzle geometry, pressure, speed, crosslinking, construct design, irradiation, and image quality can matter. This dataset has some image metadata, but Phase 5 does not claim a validated printability target.&lt;/p&gt;
-
+<h2 id="Data-science-and-polymer-concepts-used-in-this-notebook">Data-science and polymer concepts used in this notebook<a class="anchor-link" href="#Data-science-and-polymer-concepts-used-in-this-notebook">¶</a></h2><p><strong>Exploratory data analysis</strong> describes distributions, ranges, missingness, grouping structure and possible patterns. It does not by itself prove causation or prediction readiness.</p>
+<p><strong>Measurement hierarchy</strong> matters because a rheology curve contains repeated points from one acquisition. Treating every point as an independent material would inflate the apparent amount of evidence.</p>
+<p><strong>Record linkage</strong> remains a source of uncertainty. A software join or matched filename can support review, but it is not the same as a verified material history.</p>
+<p><strong>Hydrogel rheology</strong> needs measurement context. Viscosity depends on shear rate and may show shear-thinning. Storage modulus <code>G′</code> and loss modulus <code>G″</code> describe elastic and viscous contributions under oscillatory test conditions. These quantities should be interpreted with strain, frequency, temperature and acquisition context attached.</p>
+<p><strong>Printing context</strong> is broader than rheology. Nozzle geometry, pressure, speed, crosslinking, construct design, irradiation, and image quality can matter. This dataset has some image metadata, but Phase 5 does not claim a validated printability target.</p>
 </div>
 </div>
 </div>
@@ -7882,8 +7879,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Package-check"&gt;Package check<a class="anchor-link" href="#Package-check">¶</a>&lt;/h2&gt;&lt;p&gt;The required packages come from <code>environment.yml</code>. This cell confirms they can be imported and that Matplotlib can render a PNG without a display. Nothing is installed: if a package is missing, the notebook stops and names the command that creates the environment.&lt;/p&gt;
-
+<h2 id="Package-check">Package check<a class="anchor-link" href="#Package-check">¶</a></h2><p>The required packages come from <code>environment.yml</code>. This cell confirms they can be imported and that Matplotlib can render a PNG without a display. Nothing is installed: if a package is missing, the notebook stops and names the command that creates the environment.</p>
 </div>
 </div>
 </div>
@@ -7930,6 +7926,17 @@ a.anchor-link {
 <pre>Package check: PASS | NumPy 2.5.3 | pandas 2.2.3 | Matplotlib 3.11.2
 </pre>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=explain-005">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="Libraries-and-project-folder">Libraries and project folder<a class="anchor-link" href="#Libraries-and-project-folder">¶</a></h3><p>This step imports the libraries used in Phase 05 and finds the project folder the same way as Phases 00–04, so the notebook runs from the repository root or from <code>notebooks/</code>. If the folder cannot be found, the notebook stops with a message rather than reading files from an unexpected location.</p>
 </div>
 </div>
 </div>
@@ -8075,9 +8082,8 @@ Execution will write phase5_execution_progress.log in the Phase 5 output folder.
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Helper-functions"&gt;Helper functions<a class="anchor-link" href="#Helper-functions">¶</a>&lt;/h2&gt;&lt;p&gt;The helper functions below keep the notebook deterministic and restart-safe.&lt;/p&gt;
-&lt;p&gt;The most important principle is <strong>explicit input resolution</strong>. The notebook does not assume that a variable exists from an earlier Jupyter session. It checks that the required Phase 4 files are present, records their sizes and hashes, then uses those verified files for analysis.&lt;/p&gt;
-
+<h2 id="Helper-functions">Helper functions<a class="anchor-link" href="#Helper-functions">¶</a></h2><p>The helper functions below keep the notebook deterministic and restart-safe.</p>
+<p>The most important principle is <strong>explicit input resolution</strong>. The notebook does not assume that a variable exists from an earlier Jupyter session. It checks that the required Phase 4 files are present, records their sizes and hashes, then uses those verified files for analysis.</p>
 </div>
 </div>
 </div>
@@ -8237,9 +8243,8 @@ Execution will write phase5_execution_progress.log in the Phase 5 output folder.
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Resolve-and-load-Phase-4-inputs"&gt;Resolve and load Phase 4 inputs<a class="anchor-link" href="#Resolve-and-load-Phase-4-inputs">¶</a>&lt;/h2&gt;&lt;p&gt;Phase 5 reads the Phase 4 outputs rather than going back to raw Excel workbooks. This is intentional. Phase 4 already created the evidence layer and documented what can be joined safely.&lt;/p&gt;
-&lt;p&gt;The input-resolution table produced here is a Phase 5 audit trail: it records which Phase 4 files were used, their paths, sizes and SHA-256 hashes.&lt;/p&gt;
-
+<h2 id="Resolve-and-load-Phase-4-inputs">Resolve and load Phase 4 inputs<a class="anchor-link" href="#Resolve-and-load-Phase-4-inputs">¶</a></h2><p>Phase 5 reads the Phase 4 outputs rather than going back to raw Excel workbooks. This is intentional. Phase 4 already created the evidence layer and documented what can be joined safely.</p>
+<p>The input-resolution table produced here is a Phase 5 audit trail: it records which Phase 4 files were used, their paths, sizes and SHA-256 hashes.</p>
 </div>
 </div>
 </div>
@@ -8339,8 +8344,7 @@ unresolved review items: 11
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Validate-Phase-5-input-contracts"&gt;Validate Phase 5 input contracts<a class="anchor-link" href="#Validate-Phase-5-input-contracts">¶</a>&lt;/h2&gt;&lt;p&gt;Before plotting, the notebook checks the fields it depends on. This keeps Phase 5 honest: if a future Phase 4 output changes shape, the notebook should fail early with a clear reason rather than quietly producing misleading figures.&lt;/p&gt;
-
+<h2 id="Validate-Phase-5-input-contracts">Validate Phase 5 input contracts<a class="anchor-link" href="#Validate-Phase-5-input-contracts">¶</a></h2><p>Before plotting, the notebook checks the fields it depends on. This keeps Phase 5 honest: if a future Phase 4 output changes shape, the notebook should fail early with a clear reason rather than quietly producing misleading figures.</p>
 </div>
 </div>
 </div>
@@ -8429,9 +8433,8 @@ unresolved review items: 11
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Prepare-analysis-columns"&gt;Prepare analysis columns<a class="anchor-link" href="#Prepare-analysis-columns">¶</a>&lt;/h2&gt;&lt;p&gt;This section creates numeric analysis columns and candidate source-label descriptors.&lt;/p&gt;
-&lt;p&gt;The descriptor extraction is deliberately cautious. The rheology filenames contain useful-looking labels, such as ALG-Ph and HA-Ph concentration tokens, but Phase 4 did not prove that those labels are validated formulation entities. Therefore Phase 5 labels them as <strong>candidate source-label descriptors</strong>, not confirmed formulations.&lt;/p&gt;
-
+<h2 id="Prepare-analysis-columns">Prepare analysis columns<a class="anchor-link" href="#Prepare-analysis-columns">¶</a></h2><p>This section creates numeric analysis columns and candidate source-label descriptors.</p>
+<p>The descriptor extraction is deliberately cautious. The rheology filenames contain useful-looking labels, such as ALG-Ph and HA-Ph concentration tokens, but Phase 4 did not prove that those labels are validated formulation entities. Therefore Phase 5 labels them as <strong>candidate source-label descriptors</strong>, not confirmed formulations.</p>
 </div>
 </div>
 </div>
@@ -8489,7 +8492,7 @@ Candidate source-label descriptor rows: 62
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8501,112 +8504,112 @@ Candidate source-label descriptor rows: 62
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;source_stem&lt;/th&gt;
-      &lt;th&gt;candidate_alg_ph_label&lt;/th&gt;
-      &lt;th&gt;candidate_ha_ph_label&lt;/th&gt;
-      &lt;th&gt;candidate_temperature_c_label&lt;/th&gt;
-      &lt;th&gt;candidate_file_index_label&lt;/th&gt;
-      &lt;th&gt;descriptor_status&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>source_stem</th>
+<th>candidate_alg_ph_label</th>
+<th>candidate_ha_ph_label</th>
+<th>candidate_temperature_c_label</th>
+<th>candidate_file_index_label</th>
+<th>descriptor_status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>0.25</td>
 <td>0.50</td>
 <td>22.5</td>
 <td>0</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0</td>
+<tr>
+<th>1</th>
+<td>ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0</td>
 <td>0.50</td>
 <td>0.75</td>
 <td>22.5</td>
 <td>0</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0</td>
+<tr>
+<th>2</th>
+<td>ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0</td>
 <td>0.75</td>
 <td>0.75</td>
 <td>22.5</td>
 <td>0</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_1.0_22.5C_0</td>
+<tr>
+<th>3</th>
+<td>ALG-I1G-Ph_1.0_22.5C_0</td>
 <td>1.00</td>
 <td>NaN</td>
 <td>22.5</td>
 <td>0</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_1.0_22.5C_1</td>
+<tr>
+<th>4</th>
+<td>ALG-I1G-Ph_1.0_22.5C_1</td>
 <td>1.00</td>
 <td>NaN</td>
 <td>22.5</td>
 <td>1</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1</td>
+<tr>
+<th>5</th>
+<td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1</td>
 <td>1.00</td>
 <td>0.25</td>
 <td>22.5</td>
 <td>1</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0</td>
+<tr>
+<th>6</th>
+<td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>1.00</td>
 <td>0.50</td>
 <td>22.5</td>
 <td>0</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_0</td>
+<tr>
+<th>7</th>
+<td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_0</td>
 <td>1.00</td>
 <td>1.00</td>
 <td>22.5</td>
 <td>0</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_2</td>
+<tr>
+<th>8</th>
+<td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_2</td>
 <td>1.00</td>
 <td>1.00</td>
 <td>22.5</td>
 <td>2</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0</td>
+<tr>
+<th>9</th>
+<td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0</td>
 <td>1.00</td>
 <td>1.50</td>
 <td>22.5</td>
 <td>0</td>
 <td>source_label_descriptor_only_not_validated_formulation</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8626,9 +8629,8 @@ Candidate source-label descriptor rows: 62
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Measurement-family-coverage"&gt;Measurement-family coverage<a class="anchor-link" href="#Measurement-family-coverage">¶</a>&lt;/h2&gt;&lt;p&gt;The first useful Phase 5 question is simple: what measurement families are present, and which columns are populated?&lt;/p&gt;
-&lt;p&gt;This matters because viscosity and oscillatory moduli are different rheological tests. They should not be blended into one response variable just because both came from a rheometer.&lt;/p&gt;
-
+<h2 id="Measurement-family-coverage">Measurement-family coverage<a class="anchor-link" href="#Measurement-family-coverage">¶</a></h2><p>The first useful Phase 5 question is simple: what measurement families are present, and which columns are populated?</p>
+<p>This matters because viscosity and oscillatory moduli are different rheological tests. They should not be blended into one response variable just because both came from a rheometer.</p>
 </div>
 </div>
 </div>
@@ -8698,7 +8700,7 @@ Candidate source-label descriptor rows: 62
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8710,37 +8712,33 @@ Candidate source-label descriptor rows: 62
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;measurement_family&lt;/th&gt;
-      &lt;th&gt;measurement_point_rows&lt;/th&gt;
-      &lt;th&gt;unique_worksheets&lt;/th&gt;
-      &lt;th&gt;unique_source_stems&lt;/th&gt;
-      &lt;th&gt;rows_with_qc_flags&lt;/th&gt;
-      &lt;th&gt;candidate_linkage_rows&lt;/th&gt;
-      &lt;th&gt;unresolved_or_not_one_to_one_rows&lt;/th&gt;
-      &lt;th&gt;shear_rate_per_s_non_null&lt;/th&gt;
-      &lt;th&gt;apparent_viscosity_source_non_null&lt;/th&gt;
-      &lt;th&gt;complex_viscosity_source_non_null&lt;/th&gt;
-      &lt;th&gt;storage_modulus_pa_non_null&lt;/th&gt;
-      &lt;th&gt;loss_modulus_pa_non_null&lt;/th&gt;
-      &lt;th&gt;strain_fraction_non_null&lt;/th&gt;
-      &lt;th&gt;frequency_hz_non_null&lt;/th&gt;
-      &lt;th&gt;temperature_c_non_null&lt;/th&gt;
-      &lt;th&gt;tan_delta_non_null&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>oscillatory_moduli</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>measurement_family</th>
+<th>measurement_point_rows</th>
+<th>unique_worksheets</th>
+<th>unique_source_stems</th>
+<th>rows_with_qc_flags</th>
+<th>candidate_linkage_rows</th>
+<th>unresolved_or_not_one_to_one_rows</th>
+<th>shear_rate_per_s_non_null</th>
+<th>apparent_viscosity_source_non_null</th>
+<th>complex_viscosity_source_non_null</th>
+<th>storage_modulus_pa_non_null</th>
+<th>loss_modulus_pa_non_null</th>
+<th>strain_fraction_non_null</th>
+<th>frequency_hz_non_null</th>
+<th>temperature_c_non_null</th>
+<th>tan_delta_non_null</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>oscillatory_moduli</td>
 <td>2300</td>
 <td>46</td>
 <td>46</td>
@@ -8757,7 +8755,9 @@ Candidate source-label descriptor rows: 62
 <td>2300</td>
 <td>2300</td>
 </tr>
-<tr><td>steady_shear_viscosity</td>
+<tr>
+<th>1</th>
+<td>steady_shear_viscosity</td>
 <td>2300</td>
 <td>46</td>
 <td>46</td>
@@ -8773,7 +8773,9 @@ Candidate source-label descriptor rows: 62
 <td>0</td>
 <td>2300</td>
 <td>0</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -8795,9 +8797,8 @@ Candidate source-label descriptor rows: 62
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Steady-shear-viscosity-exploration"&gt;Steady-shear viscosity exploration<a class="anchor-link" href="#Steady-shear-viscosity-exploration">¶</a>&lt;/h2&gt;&lt;p&gt;Steady-shear viscosity is plotted against shear rate. If viscosity decreases as shear rate increases, that is a screen for shear-thinning behaviour. However, the source token <code>mPas</code> remains unresolved, and nonpositive apparent-viscosity values are retained as QC-warning context rather than forced into a log plot.&lt;/p&gt;
-&lt;p&gt;The log-log slope calculated below is an exploratory screening statistic per worksheet. It is not a fitted constitutive model and not a production materials descriptor.&lt;/p&gt;
-
+<h2 id="Steady-shear-viscosity-exploration">Steady-shear viscosity exploration<a class="anchor-link" href="#Steady-shear-viscosity-exploration">¶</a></h2><p>Steady-shear viscosity is plotted against shear rate. If viscosity decreases as shear rate increases, that is a screen for shear-thinning behaviour. However, the source token <code>mPas</code> remains unresolved, and nonpositive apparent-viscosity values are retained as QC-warning context rather than forced into a log plot.</p>
+<p>The log-log slope calculated below is an exploratory screening statistic per worksheet. It is not a fitted constitutive model and not a production materials descriptor.</p>
 </div>
 </div>
 </div>
@@ -8880,7 +8881,7 @@ Candidate source-label descriptor rows: 62
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -8892,56 +8893,32 @@ Candidate source-label descriptor rows: 62
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;worksheet_key&lt;/th&gt;
-      &lt;th&gt;source_stem&lt;/th&gt;
-      &lt;th&gt;member_path&lt;/th&gt;
-      &lt;th&gt;measurement_points&lt;/th&gt;
-      &lt;th&gt;positive_log_plot_points&lt;/th&gt;
-      &lt;th&gt;qc_flagged_points&lt;/th&gt;
-      &lt;th&gt;shear_rate_min_per_s&lt;/th&gt;
-      &lt;th&gt;shear_rate_max_per_s&lt;/th&gt;
-      &lt;th&gt;apparent_viscosity_min_source_token&lt;/th&gt;
-      &lt;th&gt;apparent_viscosity_median_source_token&lt;/th&gt;
-      &lt;th&gt;apparent_viscosity_max_source_token&lt;/th&gt;
-      &lt;th&gt;loglog_slope_viscosity_vs_shear_rate&lt;/th&gt;
-      &lt;th&gt;slope_screen_interpretation&lt;/th&gt;
-      &lt;th&gt;viscosity_unit_status&lt;/th&gt;
-      &lt;th&gt;analysis_caution&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>viscosity_data/ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0.xlsx||ALG_I1G_Ph_0____Ph_0_5_22_5C_0</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>worksheet_key</th>
+<th>source_stem</th>
+<th>member_path</th>
+<th>measurement_points</th>
+<th>positive_log_plot_points</th>
+<th>qc_flagged_points</th>
+<th>shear_rate_min_per_s</th>
+<th>shear_rate_max_per_s</th>
+<th>apparent_viscosity_min_source_token</th>
+<th>apparent_viscosity_median_source_token</th>
+<th>apparent_viscosity_max_source_token</th>
+<th>loglog_slope_viscosity_vs_shear_rate</th>
+<th>slope_screen_interpretation</th>
+<th>viscosity_unit_status</th>
+<th>analysis_caution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>viscosity_data/ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0.xlsx||ALG_I1G_Ph_0____Ph_0_5_22_5C_0</td>
 <td>ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0.xlsx</td>
 <td>50</td>
@@ -8957,7 +8934,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0.xlsx||ALG_I1G_Ph_0___Ph_0_75_22_5C_0</td>
+<tr>
+<th>1</th>
+<td>viscosity_data/ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0.xlsx||ALG_I1G_Ph_0___Ph_0_75_22_5C_0</td>
 <td>ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0.xlsx</td>
 <td>50</td>
@@ -8973,7 +8952,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0.xlsx||ALG_I1G_Ph_0___Ph_0_75_22_5C_0</td>
+<tr>
+<th>2</th>
+<td>viscosity_data/ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0.xlsx||ALG_I1G_Ph_0___Ph_0_75_22_5C_0</td>
 <td>ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0.xlsx</td>
 <td>50</td>
@@ -8989,7 +8970,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.0_22.5C_0.xlsx||ALG_I1G_Ph_1_0_22_5C_0_rwd</td>
+<tr>
+<th>3</th>
+<td>viscosity_data/ALG-I1G-Ph_1.0_22.5C_0.xlsx||ALG_I1G_Ph_1_0_22_5C_0_rwd</td>
 <td>ALG-I1G-Ph_1.0_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_1.0_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9005,7 +8988,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1.xlsx||ALG_I1G_Ph_1___Ph_0_25_22_5C_1</td>
+<tr>
+<th>4</th>
+<td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1.xlsx||ALG_I1G_Ph_1___Ph_0_25_22_5C_1</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1</td>
 <td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1.xlsx</td>
 <td>50</td>
@@ -9021,7 +9006,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_0_5_22_5C_0</td>
+<tr>
+<th>5</th>
+<td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_0_5_22_5C_0</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9037,7 +9024,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_2.xlsx||ALG_I1G_Ph_1____Ph_1_0_22_5C_2</td>
+<tr>
+<th>6</th>
+<td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_2.xlsx||ALG_I1G_Ph_1____Ph_1_0_22_5C_2</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_2</td>
 <td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_2.xlsx</td>
 <td>50</td>
@@ -9053,7 +9042,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_1_5_22_5C_0</td>
+<tr>
+<th>7</th>
+<td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_1_5_22_5C_0</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9069,7 +9060,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_1.xlsx||ALG_I1G_Ph_1___Ph_2_25_22_5C_1</td>
+<tr>
+<th>8</th>
+<td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_1.xlsx||ALG_I1G_Ph_1___Ph_2_25_22_5C_1</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_1</td>
 <td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_1.xlsx</td>
 <td>50</td>
@@ -9085,7 +9078,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_3_0_22_5C_0</td>
+<tr>
+<th>9</th>
+<td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_3_0_22_5C_0</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9101,7 +9096,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.25_22.5C_0.xlsx||ALG_I1G_Ph_1_25_22_5C_0_rwd</td>
+<tr>
+<th>10</th>
+<td>viscosity_data/ALG-I1G-Ph_1.25_22.5C_0.xlsx||ALG_I1G_Ph_1_25_22_5C_0_rwd</td>
 <td>ALG-I1G-Ph_1.25_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_1.25_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9117,7 +9114,9 @@ Candidate source-label descriptor rows: 62
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
 </tr>
-<tr><td>viscosity_data/ALG-I1G-Ph_1.5_22.5C_0.xlsx||ALG_I1G_1_5_22_5C_0_rwd</td>
+<tr>
+<th>11</th>
+<td>viscosity_data/ALG-I1G-Ph_1.5_22.5C_0.xlsx||ALG_I1G_1_5_22_5C_0_rwd</td>
 <td>ALG-I1G-Ph_1.5_22.5C_0</td>
 <td>viscosity_data/ALG-I1G-Ph_1.5_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9132,7 +9131,9 @@ Candidate source-label descriptor rows: 62
 <td>screen_consistent_with_shear_thinning</td>
 <td>mPas retained; conversion unresolved</td>
 <td>exploratory_screen_only; source token mPas not converted; nonpositive values retained outside log plot</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9157,9 +9158,8 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Oscillatory-moduli-exploration"&gt;Oscillatory moduli exploration<a class="anchor-link" href="#Oscillatory-moduli-exploration">¶</a>&lt;/h2&gt;&lt;p&gt;For oscillatory data, Phase 5 plots storage modulus <code>G′</code> and loss modulus <code>G″</code> against strain fraction. In this dataset, the Phase 4 measurement-point table reports frequency as 1 Hz for the oscillatory rows, so the main visible axis is strain.&lt;/p&gt;
-&lt;p&gt;<code>tan δ = G″/G′</code> is calculated only where <code>G′</code> is nonzero. This ratio can describe relative viscous versus elastic response, but Phase 5 does not use it to claim gelation, LVR selection or printability.&lt;/p&gt;
-
+<h2 id="Oscillatory-moduli-exploration">Oscillatory moduli exploration<a class="anchor-link" href="#Oscillatory-moduli-exploration">¶</a></h2><p>For oscillatory data, Phase 5 plots storage modulus <code>G′</code> and loss modulus <code>G″</code> against strain fraction. In this dataset, the Phase 4 measurement-point table reports frequency as 1 Hz for the oscillatory rows, so the main visible axis is strain.</p>
+<p><code>tan δ = G″/G′</code> is calculated only where <code>G′</code> is nonzero. This ratio can describe relative viscous versus elastic response, but Phase 5 does not use it to claim gelation, LVR selection or printability.</p>
 </div>
 </div>
 </div>
@@ -9260,7 +9260,7 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9272,58 +9272,34 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;worksheet_key&lt;/th&gt;
-      &lt;th&gt;source_stem&lt;/th&gt;
-      &lt;th&gt;member_path&lt;/th&gt;
-      &lt;th&gt;measurement_points&lt;/th&gt;
-      &lt;th&gt;positive_log_plot_points&lt;/th&gt;
-      &lt;th&gt;qc_flagged_points&lt;/th&gt;
-      &lt;th&gt;frequency_hz_unique_count&lt;/th&gt;
-      &lt;th&gt;frequency_hz_min&lt;/th&gt;
-      &lt;th&gt;frequency_hz_max&lt;/th&gt;
-      &lt;th&gt;strain_fraction_min&lt;/th&gt;
-      &lt;th&gt;strain_fraction_median&lt;/th&gt;
-      &lt;th&gt;strain_fraction_max&lt;/th&gt;
-      &lt;th&gt;storage_modulus_pa_median&lt;/th&gt;
-      &lt;th&gt;loss_modulus_pa_median&lt;/th&gt;
-      &lt;th&gt;tan_delta_median&lt;/th&gt;
-      &lt;th&gt;fraction_points_gprime_above_gdoubleprime&lt;/th&gt;
-      &lt;th&gt;analysis_caution&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>GG_data/ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0.xlsx||ALG_I1G_Ph_0____Ph_0_5_22_5C_0</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>worksheet_key</th>
+<th>source_stem</th>
+<th>member_path</th>
+<th>measurement_points</th>
+<th>positive_log_plot_points</th>
+<th>qc_flagged_points</th>
+<th>frequency_hz_unique_count</th>
+<th>frequency_hz_min</th>
+<th>frequency_hz_max</th>
+<th>strain_fraction_min</th>
+<th>strain_fraction_median</th>
+<th>strain_fraction_max</th>
+<th>storage_modulus_pa_median</th>
+<th>loss_modulus_pa_median</th>
+<th>tan_delta_median</th>
+<th>fraction_points_gprime_above_gdoubleprime</th>
+<th>analysis_caution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>GG_data/ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0.xlsx||ALG_I1G_Ph_0____Ph_0_5_22_5C_0</td>
 <td>ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9341,7 +9317,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.02</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0.xlsx||ALG_I1G_Ph_0___Ph_0_75_22_5C_0</td>
+<tr>
+<th>1</th>
+<td>GG_data/ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0.xlsx||ALG_I1G_Ph_0___Ph_0_75_22_5C_0</td>
 <td>ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9359,7 +9337,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0.xlsx||ALG_I1G_Ph_0___Ph_0_75_22_5C_0</td>
+<tr>
+<th>2</th>
+<td>GG_data/ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0.xlsx||ALG_I1G_Ph_0___Ph_0_75_22_5C_0</td>
 <td>ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9377,7 +9357,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.0_22.5C_1.xlsx||ALG_I1G_Ph_1_0_22_5C_1_rwd</td>
+<tr>
+<th>3</th>
+<td>GG_data/ALG-I1G-Ph_1.0_22.5C_1.xlsx||ALG_I1G_Ph_1_0_22_5C_1_rwd</td>
 <td>ALG-I1G-Ph_1.0_22.5C_1</td>
 <td>GG_data/ALG-I1G-Ph_1.0_22.5C_1.xlsx</td>
 <td>50</td>
@@ -9395,7 +9377,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1.xlsx||ALG_I1G_Ph_1___Ph_0_25_22_5C_1</td>
+<tr>
+<th>4</th>
+<td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1.xlsx||ALG_I1G_Ph_1___Ph_0_25_22_5C_1</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1</td>
 <td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1.xlsx</td>
 <td>50</td>
@@ -9413,7 +9397,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_0_5_22_5C_0</td>
+<tr>
+<th>5</th>
+<td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_0_5_22_5C_0</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9431,7 +9417,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_1_0_22_5C_0</td>
+<tr>
+<th>6</th>
+<td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_1_0_22_5C_0</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9449,7 +9437,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_1_5_22_5C_0</td>
+<tr>
+<th>7</th>
+<td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_1_5_22_5C_0</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9467,7 +9457,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_0.xlsx||ALG_I1G_Ph_1___Ph_2_25_22_5C_0</td>
+<tr>
+<th>8</th>
+<td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_0.xlsx||ALG_I1G_Ph_1___Ph_2_25_22_5C_0</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9485,7 +9477,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_3_0_22_5C_0</td>
+<tr>
+<th>9</th>
+<td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0.xlsx||ALG_I1G_Ph_1____Ph_3_0_22_5C_0</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9503,7 +9497,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.25_22.5C_0.xlsx||ALG_I1G_Ph_1_25_22_5C_0_rwd</td>
+<tr>
+<th>10</th>
+<td>GG_data/ALG-I1G-Ph_1.25_22.5C_0.xlsx||ALG_I1G_Ph_1_25_22_5C_0_rwd</td>
 <td>ALG-I1G-Ph_1.25_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_1.25_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9521,7 +9517,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>0.06</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
 </tr>
-<tr><td>GG_data/ALG-I1G-Ph_1.5_22.5C_0.xlsx||ALG_I1G_Ph_1_5_22_5C_0_rwd</td>
+<tr>
+<th>11</th>
+<td>GG_data/ALG-I1G-Ph_1.5_22.5C_0.xlsx||ALG_I1G_Ph_1_5_22_5C_0_rwd</td>
 <td>ALG-I1G-Ph_1.5_22.5C_0</td>
 <td>GG_data/ALG-I1G-Ph_1.5_22.5C_0.xlsx</td>
 <td>50</td>
@@ -9538,7 +9536,9 @@ Rows excluded from log-log plot because shear rate or viscosity was nonpositive/
 <td>21.879620</td>
 <td>0.00</td>
 <td>exploratory_summary_only; no LVR selection or gelation threshold inferred</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9564,9 +9564,8 @@ Rows included in moduli log-log plot: 2300
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Candidate-formulation-label-coverage"&gt;Candidate formulation-label coverage<a class="anchor-link" href="#Candidate-formulation-label-coverage">¶</a>&lt;/h2&gt;&lt;p&gt;This section summarises candidate source-label descriptors extracted from rheology filenames. It is useful for planning Phase 5 comparisons, but it is not a validated formulation table.&lt;/p&gt;
-&lt;p&gt;The reason for this caution is subtle but important: a filename label may reflect intended composition, instrument export name, file naming habit or processing condition. Without explicit source documentation, it should not be promoted into a confirmed formulation entity.&lt;/p&gt;
-
+<h2 id="Candidate-formulation-label-coverage">Candidate formulation-label coverage<a class="anchor-link" href="#Candidate-formulation-label-coverage">¶</a></h2><p>This section summarises candidate source-label descriptors extracted from rheology filenames. It is useful for planning Phase 5 comparisons, but it is not a validated formulation table.</p>
+<p>The reason for this caution is subtle but important: a filename label may reflect intended composition, instrument export name, file naming habit or processing condition. Without explicit source documentation, it should not be promoted into a confirmed formulation entity.</p>
 </div>
 </div>
 </div>
@@ -9635,7 +9634,7 @@ Rows included in moduli log-log plot: 2300
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9647,202 +9646,202 @@ Rows included in moduli log-log plot: 2300
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;candidate_alg_ph_label&lt;/th&gt;
-      &lt;th&gt;candidate_ha_ph_label&lt;/th&gt;
-      &lt;th&gt;candidate_source_stems&lt;/th&gt;
-      &lt;th&gt;measurement_point_rows&lt;/th&gt;
-      &lt;th&gt;source_stem_examples&lt;/th&gt;
-      &lt;th&gt;interpretation_status&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-      &lt;th&gt;12&lt;/th&gt;
-      
-      &lt;th&gt;13&lt;/th&gt;
-      
-      &lt;th&gt;14&lt;/th&gt;
-      
-      &lt;th&gt;15&lt;/th&gt;
-      
-      &lt;th&gt;16&lt;/th&gt;
-      
-      &lt;th&gt;17&lt;/th&gt;
-      
-      &lt;th&gt;18&lt;/th&gt;
-      
-      &lt;th&gt;19&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>0.25</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>candidate_alg_ph_label</th>
+<th>candidate_ha_ph_label</th>
+<th>candidate_source_stems</th>
+<th>measurement_point_rows</th>
+<th>source_stem_examples</th>
+<th>interpretation_status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>0.25</td>
 <td>0.50</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_0.25_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>0.50</td>
+<tr>
+<th>1</th>
+<td>0.50</td>
 <td>0.75</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_0.5_HA-HQ-Ph_0.75_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>0.75</td>
+<tr>
+<th>2</th>
+<td>0.75</td>
 <td>0.75</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_0.75_HA-HQ-Ph_0.75_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.00</td>
+<tr>
+<th>3</th>
+<td>1.00</td>
 <td>0.25</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.25_22.5C_1</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.00</td>
+<tr>
+<th>4</th>
+<td>1.00</td>
 <td>0.50</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.00</td>
+<tr>
+<th>5</th>
+<td>1.00</td>
 <td>1.00</td>
 <td>2</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_0; ALG-I1G-Ph_1.0_HA-HQ-Ph_1.0_22.5C_2</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.00</td>
+<tr>
+<th>6</th>
+<td>1.00</td>
 <td>1.50</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_1.5_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.00</td>
+<tr>
+<th>7</th>
+<td>1.00</td>
 <td>2.25</td>
 <td>2</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_0; ALG-I1G-Ph_1.0_HA-HQ-Ph_2.25_22.5C_1</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.00</td>
+<tr>
+<th>8</th>
+<td>1.00</td>
 <td>3.00</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.0_HA-HQ-Ph_3.0_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.00</td>
+<tr>
+<th>9</th>
+<td>1.00</td>
 <td>NaN</td>
 <td>2</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.0_22.5C_1; ALG-I1G-Ph_1.0_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.25</td>
+<tr>
+<th>10</th>
+<td>1.25</td>
 <td>NaN</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.25_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.50</td>
+<tr>
+<th>11</th>
+<td>1.50</td>
 <td>0.75</td>
 <td>2</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.5_HA-HQ-Ph_0.75_22.5C_1; ALG-I1G-Ph_1.5_HA-HQ-Ph_0.75_22.5C_6</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.50</td>
+<tr>
+<th>12</th>
+<td>1.50</td>
 <td>1.00</td>
 <td>2</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.5_HA-HQ-Ph_1.0_22.5C_0; ALG-I1G-Ph_1.5_HA-HQ-Ph_1.0_22.5C_2</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.50</td>
+<tr>
+<th>13</th>
+<td>1.50</td>
 <td>1.25</td>
 <td>2</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.5_HA-HQ-Ph_1.25_22.5C_0; ALG-I1G-Ph_1.5_HA-HQ-Ph_1.25_22.5C_2</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>1.50</td>
+<tr>
+<th>14</th>
+<td>1.50</td>
 <td>NaN</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_1.5_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>2.00</td>
+<tr>
+<th>15</th>
+<td>2.00</td>
 <td>0.50</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_2.0_HA-HQ-Ph_0.5_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>2.00</td>
+<tr>
+<th>16</th>
+<td>2.00</td>
 <td>1.00</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_2.0_HA-HQ-Ph_1.0_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>2.00</td>
+<tr>
+<th>17</th>
+<td>2.00</td>
 <td>2.00</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_2.0_HA-HQ-Ph_2.0_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>2.00</td>
+<tr>
+<th>18</th>
+<td>2.00</td>
 <td>3.00</td>
 <td>2</td>
 <td>100</td>
 <td>ALG-I1G-Ph_2.0_HA-HQ-Ph_3.0_22.5C_0; ALG-I1G-Ph_2.0_HA-HQ-Ph_3.0_22.5C_1</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
 </tr>
-<tr><td>2.00</td>
+<tr>
+<th>19</th>
+<td>2.00</td>
 <td>NaN</td>
 <td>1</td>
 <td>100</td>
 <td>ALG-I1G-Ph_2.0_22.5C_0</td>
 <td>candidate_source_label_descriptor_only_not_validated_formulation</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -9864,9 +9863,8 @@ Rows included in moduli log-log plot: 2300
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Image-metadata-context"&gt;Image metadata context<a class="anchor-link" href="#Image-metadata-context">¶</a>&lt;/h2&gt;&lt;p&gt;Phase 5 can describe image metadata coverage because Phase 4 linked the standardised image metadata back to raw <code>image_index.csv</code> identifiers.&lt;/p&gt;
-&lt;p&gt;This remains metadata analysis. The physical image files are not inspected here. Image-file integrity, dimensions, colour mode and simple computer-vision features belong in the optional Phase 6 image-file audit.&lt;/p&gt;
-
+<h2 id="Image-metadata-context">Image metadata context<a class="anchor-link" href="#Image-metadata-context">¶</a></h2><p>Phase 5 can describe image metadata coverage because Phase 4 linked the standardised image metadata back to raw <code>image_index.csv</code> identifiers.</p>
+<p>This remains metadata analysis. The physical image files are not inspected here. Image-file integrity, dimensions, colour mode and simple computer-vision features belong in the optional Phase 6 image-file audit.</p>
 </div>
 </div>
 </div>
@@ -9940,7 +9938,7 @@ Rows included in moduli log-log plot: 2300
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -9952,230 +9950,230 @@ Rows included in moduli log-log plot: 2300
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;field&lt;/th&gt;
-      &lt;th&gt;value&lt;/th&gt;
-      &lt;th&gt;record_count&lt;/th&gt;
-      &lt;th&gt;interpretation_note&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-      &lt;th&gt;8&lt;/th&gt;
-      
-      &lt;th&gt;9&lt;/th&gt;
-      
-      &lt;th&gt;10&lt;/th&gt;
-      
-      &lt;th&gt;11&lt;/th&gt;
-      
-      &lt;th&gt;12&lt;/th&gt;
-      
-      &lt;th&gt;13&lt;/th&gt;
-      
-      &lt;th&gt;14&lt;/th&gt;
-      
-      &lt;th&gt;15&lt;/th&gt;
-      
-      &lt;th&gt;16&lt;/th&gt;
-      
-      &lt;th&gt;17&lt;/th&gt;
-      
-      &lt;th&gt;18&lt;/th&gt;
-      
-      &lt;th&gt;19&lt;/th&gt;
-      
-      &lt;th&gt;20&lt;/th&gt;
-      
-      &lt;th&gt;21&lt;/th&gt;
-      
-      &lt;th&gt;22&lt;/th&gt;
-      
-      &lt;th&gt;23&lt;/th&gt;
-      
-      &lt;th&gt;24&lt;/th&gt;
-      
-      &lt;th&gt;25&lt;/th&gt;
-      
-      &lt;th&gt;26&lt;/th&gt;
-      
-      &lt;th&gt;27&lt;/th&gt;
-      
-      &lt;th&gt;28&lt;/th&gt;
-      
-      &lt;th&gt;29&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>shape</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>field</th>
+<th>value</th>
+<th>record_count</th>
+<th>interpretation_note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>shape</td>
 <td>grid</td>
 <td>766</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>shape</td>
+<tr>
+<th>1</th>
+<td>shape</td>
 <td>star</td>
 <td>106</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>shape</td>
+<tr>
+<th>2</th>
+<td>shape</td>
 <td>nose</td>
 <td>90</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>shape</td>
+<tr>
+<th>3</th>
+<td>shape</td>
 <td>ichou</td>
 <td>69</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>4</th>
+<td>ink_type_ph</td>
 <td>HA1.0</td>
 <td>67</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>5</th>
+<td>ink_type_ph</td>
 <td>ALG2.0HA1.0</td>
 <td>61</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>6</th>
+<td>ink_type_ph</td>
 <td>ALG1.0</td>
 <td>60</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>7</th>
+<td>ink_type_ph</td>
 <td>ALG1.0HA1.0</td>
 <td>45</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>8</th>
+<td>ink_type_ph</td>
 <td>ALG1.25</td>
 <td>38</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>9</th>
+<td>ink_type_ph</td>
 <td>ALG0.75HA0.75</td>
 <td>37</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>10</th>
+<td>ink_type_ph</td>
 <td>ALG4.0</td>
 <td>36</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>11</th>
+<td>ink_type_ph</td>
 <td>ALG2.0HA2.0</td>
 <td>33</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>12</th>
+<td>ink_type_ph</td>
 <td>ALG5.0</td>
 <td>26</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>13</th>
+<td>ink_type_ph</td>
 <td>ALG1.5</td>
 <td>25</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>14</th>
+<td>ink_type_ph</td>
 <td>ALG3.0</td>
 <td>25</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>15</th>
+<td>ink_type_ph</td>
 <td>HA2.5</td>
 <td>24</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>16</th>
+<td>ink_type_ph</td>
 <td>HA1.5</td>
 <td>23</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>17</th>
+<td>ink_type_ph</td>
 <td>ALG2.5</td>
 <td>23</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>18</th>
+<td>ink_type_ph</td>
 <td>HA3.0</td>
 <td>22</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>19</th>
+<td>ink_type_ph</td>
 <td>ALG4.5HA0.75</td>
 <td>22</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>20</th>
+<td>ink_type_ph</td>
 <td>ALG4.0HA3.0</td>
 <td>20</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>21</th>
+<td>ink_type_ph</td>
 <td>HA1.25</td>
 <td>20</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>22</th>
+<td>ink_type_ph</td>
 <td>ALG1.0HA0.5</td>
 <td>20</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>23</th>
+<td>ink_type_ph</td>
 <td>ALG2.0HA0.5</td>
 <td>20</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>24</th>
+<td>ink_type_ph</td>
 <td>ALG4.5</td>
 <td>20</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>25</th>
+<td>ink_type_ph</td>
 <td>ALG3.0HA2.0</td>
 <td>20</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>26</th>
+<td>ink_type_ph</td>
 <td>ALG3.5</td>
 <td>19</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>27</th>
+<td>ink_type_ph</td>
 <td>ALG0.5HA0.5</td>
 <td>19</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>28</th>
+<td>ink_type_ph</td>
 <td>ALG4.75HA0.25</td>
 <td>18</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
 </tr>
-<tr><td>ink_type_ph</td>
+<tr>
+<th>29</th>
+<td>ink_type_ph</td>
 <td>ALG0.5HA1.0</td>
 <td>18</td>
 <td>image metadata summary only; physical image files not audited in Phase 5</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -10199,9 +10197,8 @@ Rows included in moduli log-log plot: 2300
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="QC-and-unresolved-boundary-summary"&gt;QC and unresolved-boundary summary<a class="anchor-link" href="#QC-and-unresolved-boundary-summary">¶</a>&lt;/h2&gt;&lt;p&gt;This section keeps the “messy but scientifically important” records visible. The analysis should not hide nonpositive rheology values, unresolved units, missing image annotations or deferred physical-sample entities.&lt;/p&gt;
-&lt;p&gt;For Phase 5, these are not annoying leftovers. They are the guard rails.&lt;/p&gt;
-
+<h2 id="QC-and-unresolved-boundary-summary">QC and unresolved-boundary summary<a class="anchor-link" href="#QC-and-unresolved-boundary-summary">¶</a></h2><p>This section keeps the “messy but scientifically important” records visible. The analysis should not hide nonpositive rheology values, unresolved units, missing image annotations or deferred physical-sample entities.</p>
+<p>For Phase 5, these are not annoying leftovers. They are the guard rails.</p>
 </div>
 </div>
 </div>
@@ -10306,7 +10303,7 @@ Rows included in moduli log-log plot: 2300
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -10318,55 +10315,55 @@ Rows included in moduli log-log plot: 2300
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;topic&lt;/th&gt;
-      &lt;th&gt;count&lt;/th&gt;
-      &lt;th&gt;interpretation&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>phase4_qc_findings_retained</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>topic</th>
+<th>count</th>
+<th>interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>phase4_qc_findings_retained</td>
 <td>25</td>
 <td>QC findings remain part of the analysis context and should be cited when affected records are plotted or summarised.</td>
 </tr>
-<tr><td>measurement_points_with_qc_flags</td>
+<tr>
+<th>1</th>
+<td>measurement_points_with_qc_flags</td>
 <td>415</td>
 <td>These measurement points have propagated QC finding identifiers; they are retained, not silently cleaned away.</td>
 </tr>
-<tr><td>unresolved_review_items</td>
+<tr>
+<th>2</th>
+<td>unresolved_review_items</td>
 <td>11</td>
 <td>Open or deferred issues constrain claims made from Phase 5 summaries.</td>
 </tr>
-<tr><td>candidate_filename_linkage_rows</td>
+<tr>
+<th>3</th>
+<td>candidate_filename_linkage_rows</td>
 <td>62</td>
 <td>Filename-stem relationships are useful for review but are not confirmed physical-sample links.</td>
 </tr>
-<tr><td>confirmed_physical_sample_links</td>
+<tr>
+<th>4</th>
+<td>confirmed_physical_sample_links</td>
 <td>0</td>
 <td>Expected to be zero in Phase 5; no physical sample ID has been instantiated.</td>
 </tr>
-<tr><td>image_records_without_pixel_audit</td>
+<tr>
+<th>5</th>
+<td>image_records_without_pixel_audit</td>
 <td>1031</td>
 <td>Image archive audit is optional Phase 6, not Phase 5.</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -10374,7 +10371,7 @@ Rows included in moduli log-log plot: 2300
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -10386,55 +10383,55 @@ Rows included in moduli log-log plot: 2300
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;analysis_area&lt;/th&gt;
-      &lt;th&gt;safe_use&lt;/th&gt;
-      &lt;th&gt;not_safe_use&lt;/th&gt;
-      &lt;th&gt;reason&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>steady_shear_viscosity</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>analysis_area</th>
+<th>safe_use</th>
+<th>not_safe_use</th>
+<th>reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>steady_shear_viscosity</td>
 <td>Plot source apparent viscosity token against shear rate; calculate exploratory log-log slope on positive points.</td>
 <td>Do not convert mPas to Pa.s or treat curve points as independent formulations.</td>
 <td>Unit token remains unresolved and measurement points are nested within worksheets.</td>
 </tr>
-<tr><td>oscillatory_moduli</td>
+<tr>
+<th>1</th>
+<td>oscillatory_moduli</td>
 <td>Plot G prime, G double-prime and tan delta with strain/frequency context.</td>
 <td>Do not infer LVR, gelation threshold or printability from Phase 5 summaries alone.</td>
 <td>LVR selection and method reconciliation remain unresolved review items.</td>
 </tr>
-<tr><td>candidate_source_label_descriptors</td>
+<tr>
+<th>2</th>
+<td>candidate_source_label_descriptors</td>
 <td>Use filename-derived ALG/HA labels for cautious coverage summaries and manual review planning.</td>
 <td>Do not treat extracted labels as confirmed formulation entities or sample IDs.</td>
 <td>Phase 4 did not instantiate formulation or physical-sample entities.</td>
 </tr>
-<tr><td>image_metadata</td>
+<tr>
+<th>3</th>
+<td>image_metadata</td>
 <td>Summarise shape, ink type, intensity and SPS metadata coverage.</td>
 <td>Do not infer image quality, construct geometry, printability or rheology-image linkage.</td>
 <td>Image pixels and physical image files are not audited until optional Phase 6.</td>
 </tr>
-<tr><td>modelling_readiness</td>
+<tr>
+<th>4</th>
+<td>modelling_readiness</td>
 <td>Use Phase 5 to document populations, comparability limits and candidate future targets.</td>
 <td>Do not train a predictive model or define a ground-truth printability label in this phase.</td>
 <td>Target definition, independent units and leakage-safe validation are not established.</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -10454,7 +10451,7 @@ Rows included in moduli log-log plot: 2300
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Expanded-exploratory-visualisation-atlas-%E2%80%94-how-to-read-it"&gt;Expanded exploratory visualisation atlas — how to read it<a class="anchor-link" href="#Expanded-exploratory-visualisation-atlas-%E2%80%94-how-to-read-it">¶</a>&lt;/h2&gt;&lt;p&gt;The figures below are <strong>descriptive evidence</strong>, not fitted material-design models. A measurement point is <strong>not an independent formulation</strong>, and a worksheet is <strong>not automatically an independent physical sample</strong>. We show many views to reveal limitations as well as scientific structure.&lt;/p&gt;
+<h2 id="Expanded-exploratory-visualisation-atlas-%E2%80%94-how-to-read-it">Expanded exploratory visualisation atlas — how to read it<a class="anchor-link" href="#Expanded-exploratory-visualisation-atlas-%E2%80%94-how-to-read-it">¶</a></h2><p>The figures below are <strong>descriptive evidence</strong>, not fitted material-design models. A measurement point is <strong>not an independent formulation</strong>, and a worksheet is <strong>not automatically an independent physical sample</strong>. We show many views to reveal limitations as well as scientific structure.</p>
 <ul>
 <li>A logarithmic rheology plot uses <strong>positive finite measurements only</strong>. The excluded and QC-flagged observations are counted separately; they are never quietly removed from the underlying data.</li>
 <li>The apparent-viscosity source token <strong><code>mPas</code> has unresolved unit meaning</strong>. We therefore make <strong>no conversion into Pa·s</strong> and no cross-study magnitude comparison.</li>
@@ -10577,8 +10574,7 @@ Rows included in moduli log-log plot: 2300
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h3 id="Steady-shear-%E2%80%94-viscosity,-flow-curves-and-quality-exclusions"&gt;Steady shear — viscosity, flow curves and quality exclusions<a class="anchor-link" href="#Steady-shear-%E2%80%94-viscosity,-flow-curves-and-quality-exclusions">¶</a>&lt;/h3&gt;&lt;p&gt;When a viscosity curve falls as shear rate increases, it is <strong>consistent with</strong> shear-thinning over that measured range. The log–log slope is an <strong>exploratory screen</strong>, not a fitted constitutive-law parameter or a guaranteed demonstration of extrusion printability. Plotting stress against shear rate adds a complementary flow-curve view. Negative or zero readings cannot be shown on log axes and are counted explicitly.&lt;/p&gt;
-
+<h3 id="Steady-shear-%E2%80%94-viscosity,-flow-curves-and-quality-exclusions">Steady shear — viscosity, flow curves and quality exclusions<a class="anchor-link" href="#Steady-shear-%E2%80%94-viscosity,-flow-curves-and-quality-exclusions">¶</a></h3><p>When a viscosity curve falls as shear rate increases, it is <strong>consistent with</strong> shear-thinning over that measured range. The log–log slope is an <strong>exploratory screen</strong>, not a fitted constitutive-law parameter or a guaranteed demonstration of extrusion printability. Plotting stress against shear rate adds a complementary flow-curve view. Negative or zero readings cannot be shown on log axes and are counted explicitly.</p>
 </div>
 </div>
 </div>
@@ -10686,8 +10682,7 @@ Rows included in moduli log-log plot: 2300
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h3 id="Oscillatory-mechanics-%E2%80%94-G%E2%80%B2,-G%E2%80%B3-and-the-loss-tangent"&gt;Oscillatory mechanics — G′, G″ and the loss tangent<a class="anchor-link" href="#Oscillatory-mechanics-%E2%80%94-G%E2%80%B2,-G%E2%80%B3-and-the-loss-tangent">¶</a>&lt;/h3&gt;&lt;p&gt;Storage modulus <strong>G′</strong> describes recoverable (elastic) response; loss modulus <strong>G″</strong> describes dissipative (viscous) response under oscillatory loading. <strong>tan δ = G″ / G′</strong> describes their relative balance at each measurement point. The line <code>tan δ = 1</code> means G′ and G″ are equal <strong>at that particular measured strain</strong>, not a validated gel point. Determining a linear viscoelastic region (LVR) requires a separately justified method and instrument-condition review.&lt;/p&gt;
-
+<h3 id="Oscillatory-mechanics-%E2%80%94-G%E2%80%B2,-G%E2%80%B3-and-the-loss-tangent">Oscillatory mechanics — G′, G″ and the loss tangent<a class="anchor-link" href="#Oscillatory-mechanics-%E2%80%94-G%E2%80%B2,-G%E2%80%B3-and-the-loss-tangent">¶</a></h3><p>Storage modulus <strong>G′</strong> describes recoverable (elastic) response; loss modulus <strong>G″</strong> describes dissipative (viscous) response under oscillatory loading. <strong>tan δ = G″ / G′</strong> describes their relative balance at each measurement point. The line <code>tan δ = 1</code> means G′ and G″ are equal <strong>at that particular measured strain</strong>, not a validated gel point. Determining a linear viscoelastic region (LVR) requires a separately justified method and instrument-condition review.</p>
 </div>
 </div>
 </div>
@@ -10799,8 +10794,7 @@ Recorded oscillatory frequencies: [1.0]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h3 id="Data-quality,-provenance-and-linkage-%E2%80%94-what-limits-a-prediction-model?"&gt;Data quality, provenance and linkage — what limits a prediction model?<a class="anchor-link" href="#Data-quality,-provenance-and-linkage-%E2%80%94-what-limits-a-prediction-model?">¶</a>&lt;/h3&gt;&lt;p&gt;The modelling unit must be a verified formulation or physical sample, <strong>not</strong> one point along a rheology curve. Here we visualise QC prevalence and filename-stem pairings at the appropriate levels. A candidate one-to-one pair of <em>files</em> does <strong>not</strong> establish that they are measurements from one physical sample. In future ML, grouping train/test splits by independent sample or formulation would be essential to avoid leakage.&lt;/p&gt;
-
+<h3 id="Data-quality,-provenance-and-linkage-%E2%80%94-what-limits-a-prediction-model?">Data quality, provenance and linkage — what limits a prediction model?<a class="anchor-link" href="#Data-quality,-provenance-and-linkage-%E2%80%94-what-limits-a-prediction-model?">¶</a></h3><p>The modelling unit must be a verified formulation or physical sample, <strong>not</strong> one point along a rheology curve. Here we visualise QC prevalence and filename-stem pairings at the appropriate levels. A candidate one-to-one pair of <em>files</em> does <strong>not</strong> establish that they are measurements from one physical sample. In future ML, grouping train/test splits by independent sample or formulation would be essential to avoid leakage.</p>
 </div>
 </div>
 </div>
@@ -10902,8 +10896,7 @@ Recorded oscillatory frequencies: [1.0]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h3 id="Printing-context-metadata-%E2%80%94-categorical-and-temporal-coverage"&gt;Printing-context <em>metadata</em> — categorical and temporal coverage<a class="anchor-link" href="#Printing-context-metadata-%E2%80%94-categorical-and-temporal-coverage">¶</a>&lt;/h3&gt;&lt;p&gt;The image index records geometry labels, formulation-like strings and irradiation-intensity <strong>tokens</strong>. These are not validated specimen measurements, print-quality scores, or confirmed material-performance targets. Missing SPS/completeness annotations are shown as <strong>missing</strong>, never silently interpreted as “no”. Dates refer to <strong>recorded image-index metadata</strong>, not necessarily independent print trials.&lt;/p&gt;
-
+<h3 id="Printing-context-metadata-%E2%80%94-categorical-and-temporal-coverage">Printing-context <em>metadata</em> — categorical and temporal coverage<a class="anchor-link" href="#Printing-context-metadata-%E2%80%94-categorical-and-temporal-coverage">¶</a></h3><p>The image index records geometry labels, formulation-like strings and irradiation-intensity <strong>tokens</strong>. These are not validated specimen measurements, print-quality scores, or confirmed material-performance targets. Missing SPS/completeness annotations are shown as <strong>missing</strong>, never silently interpreted as “no”. Dates refer to <strong>recorded image-index metadata</strong>, not necessarily independent print trials.</p>
 </div>
 </div>
 </div>
@@ -10999,10 +10992,9 @@ Recorded oscillatory frequencies: [1.0]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h3 id="Exploratory-interpretation-and-next-stage-decision-boundary"&gt;Exploratory interpretation and next-stage decision boundary<a class="anchor-link" href="#Exploratory-interpretation-and-next-stage-decision-boundary">¶</a>&lt;/h3&gt;&lt;p&gt;<strong>Data science:</strong> the complete evidence chain lets us produce repeatable descriptive tables, worksheet-grouped curves, QC audits and provenance. The current source does <strong>not</strong> establish independent sample IDs, validated structure/composition predictors or ground-truth printability labels. Supervised regression or classification of printability would therefore be premature.&lt;/p&gt;
-&lt;p&gt;<strong>Polymer science:</strong> a shear-thinning screen may help formulate <em>future</em> extrusion questions, while G′, G″ and tan δ help describe elastic and viscous behaviour. But neither by itself establishes a printability window. Interpreting any concentration–rheology trend requires verified formulation composition and sample linkage; it cannot be inferred from naming conventions.&lt;/p&gt;
-&lt;p&gt;<strong>Reproducibility:</strong> the input manifest preserves hashes and row counts. Figure filenames and source tables are generated in a deterministic order. With the documented Python environment selected, the notebook can be closed, reopened, restarted and run top-to-bottom without any hidden in-memory variables.&lt;/p&gt;
-
+<h3 id="Exploratory-interpretation-and-next-stage-decision-boundary">Exploratory interpretation and next-stage decision boundary<a class="anchor-link" href="#Exploratory-interpretation-and-next-stage-decision-boundary">¶</a></h3><p><strong>Data science:</strong> the complete evidence chain lets us produce repeatable descriptive tables, worksheet-grouped curves, QC audits and provenance. The current source does <strong>not</strong> establish independent sample IDs, validated structure/composition predictors or ground-truth printability labels. Supervised regression or classification of printability would therefore be premature.</p>
+<p><strong>Polymer science:</strong> a shear-thinning screen may help formulate <em>future</em> extrusion questions, while G′, G″ and tan δ help describe elastic and viscous behaviour. But neither by itself establishes a printability window. Interpreting any concentration–rheology trend requires verified formulation composition and sample linkage; it cannot be inferred from naming conventions.</p>
+<p><strong>Reproducibility:</strong> the input manifest preserves hashes and row counts. Figure filenames and source tables are generated in a deterministic order. With the documented Python environment selected, the notebook can be closed, reopened, restarted and run top-to-bottom without any hidden in-memory variables.</p>
 </div>
 </div>
 </div>
@@ -11013,8 +11005,7 @@ Recorded oscillatory frequencies: [1.0]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Write-data-dictionary,-validation-ledger,-README-summary-and-run-manifest"&gt;Write data dictionary, validation ledger, README summary and run manifest<a class="anchor-link" href="#Write-data-dictionary,-validation-ledger,-README-summary-and-run-manifest">¶</a>&lt;/h2&gt;&lt;p&gt;The final cell writes the Phase 5 documentation outputs. This makes the notebook useful as a GitHub checkpoint: a reviewer can see the code, the tables, the figures, and the stated scientific boundaries.&lt;/p&gt;
-
+<h2 id="Write-data-dictionary,-validation-ledger,-README-summary-and-run-manifest">Write data dictionary, validation ledger, README summary and run manifest<a class="anchor-link" href="#Write-data-dictionary,-validation-ledger,-README-summary-and-run-manifest">¶</a></h2><p>The final cell writes the Phase 5 documentation outputs. This makes the notebook useful as a GitHub checkpoint: a reviewer can see the code, the tables, the figures, and the stated scientific boundaries.</p>
 </div>
 </div>
 </div>
@@ -11350,8 +11341,7 @@ Critical validation failures: 0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Validation-summary"&gt;Validation summary<a class="anchor-link" href="#Validation-summary">¶</a>&lt;/h2&gt;&lt;p&gt;This phase's checks and the overall result. The individual checks behind P05-05 and P05-06 are in <code>phase5_validation_summary.csv</code>. The table is also saved as <code>phase05_checks.csv</code>.&lt;/p&gt;
-
+<h2 id="Validation-summary">Validation summary<a class="anchor-link" href="#Validation-summary">¶</a></h2><p>This phase's checks and the overall result. The individual checks behind P05-05 and P05-06 are in <code>phase5_validation_summary.csv</code>. The table is also saved as <code>phase05_checks.csv</code>.</p>
 </div>
 </div>
 </div>
@@ -11382,7 +11372,7 @@ Critical validation failures: 0
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -11394,76 +11384,76 @@ Critical validation failures: 0
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;check_id&lt;/th&gt;
-      &lt;th&gt;description&lt;/th&gt;
-      &lt;th&gt;status&lt;/th&gt;
-      &lt;th&gt;detail&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>P05-01</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>check_id</th>
+<th>description</th>
+<th>status</th>
+<th>detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>P05-01</td>
 <td>Project folder located</td>
 <td>PASS</td>
 <td>repository root found ('hydrogel-github-main')</td>
 </tr>
-<tr><td>P05-02</td>
+<tr>
+<th>1</th>
+<td>P05-02</td>
 <td>Phase 04 outputs present</td>
 <td>PASS</td>
 <td>10 inputs present</td>
 </tr>
-<tr><td>P05-03</td>
+<tr>
+<th>2</th>
+<td>P05-03</td>
 <td>Phase 04 outputs match its run manifest</td>
 <td>PASS</td>
 <td>9 files matched</td>
 </tr>
-<tr><td>P05-04</td>
+<tr>
+<th>3</th>
+<td>P05-04</td>
 <td>Phase 04 tables identical to the reference run</td>
 <td>PASS</td>
 <td>9 of 9 comparable tables identical</td>
 </tr>
-<tr><td>P05-05</td>
+<tr>
+<th>4</th>
+<td>P05-05</td>
 <td>Phase 04 columns and row counts as expected</td>
 <td>PASS</td>
 <td>40 input-contract checks passed; 4,600 points, 1,031 image records, 62 candidate stems</td>
 </tr>
-<tr><td>P05-06</td>
+<tr>
+<th>5</th>
+<td>P05-06</td>
 <td>Outputs and validation ledger written</td>
 <td>PASS</td>
 <td>20 tables; 86 of 86 ledger checks passed; manifest written</td>
 </tr>
-<tr><td>P05-07</td>
+<tr>
+<th>6</th>
+<td>P05-07</td>
 <td>All figures saved</td>
 <td>PASS</td>
 <td>25 of 25 figures saved; gallery written</td>
 </tr>
-<tr><td>P05-08</td>
+<tr>
+<th>7</th>
+<td>P05-08</td>
 <td>Output tables identical to the reference run (SHA-256)</td>
 <td>PASS</td>
 <td>18 of 18 tables identical</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
@@ -11483,8 +11473,7 @@ Critical validation failures: 0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="Findings"&gt;Findings<a class="anchor-link" href="#Findings">¶</a>&lt;/h2&gt;&lt;p&gt;Each row summarises one descriptive result with its status label, what it means, and whether it needs attention. All results are exploratory screens on measurement points nested in worksheets; none is a fitted material property.&lt;/p&gt;
-
+<h2 id="Findings">Findings<a class="anchor-link" href="#Findings">¶</a></h2><p>Each row summarises one descriptive result with its status label, what it means, and whether it needs attention. All results are exploratory screens on measurement points nested in worksheets; none is a fitted material property.</p>
 </div>
 </div>
 </div>
@@ -11548,7 +11537,7 @@ Critical validation failures: 0
 <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[20]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
-&lt;style scoped&gt;
+<style scoped="">
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -11560,85 +11549,85 @@ Critical validation failures: 0
     .dataframe thead th {
         text-align: right;
     }
-&lt;/style&gt;
-
-  &lt;thead&gt;
-    
-      &lt;th&gt;&lt;/th&gt;
-      &lt;th&gt;finding&lt;/th&gt;
-      &lt;th&gt;status&lt;/th&gt;
-      &lt;th&gt;meaning&lt;/th&gt;
-      &lt;th&gt;attention&lt;/th&gt;
-      &lt;th&gt;details&lt;/th&gt;
-    
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    
-      &lt;th&gt;0&lt;/th&gt;
-      
-      &lt;th&gt;1&lt;/th&gt;
-      
-      &lt;th&gt;2&lt;/th&gt;
-      
-      &lt;th&gt;3&lt;/th&gt;
-      
-      &lt;th&gt;4&lt;/th&gt;
-      
-      &lt;th&gt;5&lt;/th&gt;
-      
-      &lt;th&gt;6&lt;/th&gt;
-      
-      &lt;th&gt;7&lt;/th&gt;
-      
-  &lt;/tbody&gt;
-<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>4,600 measurement points in 92 worksheets: 2,300 steady-shear, 2,300 oscillatory</td>
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>finding</th>
+<th>status</th>
+<th>meaning</th>
+<th>attention</th>
+<th>details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>4,600 measurement points in 92 worksheets: 2,300 steady-shear, 2,300 oscillatory</td>
 <td>Verified</td>
 <td>Both rheology families are fully covered; points are nested in worksheets, not independent samples</td>
 <td>No</td>
 <td>phase5_measurement_family_summary.csv</td>
 </tr>
-<tr><td>33 of 46 viscosity curves have a negative log-log slope (shear-thinning screen); 13 are near flat</td>
+<tr>
+<th>1</th>
+<td>33 of 46 viscosity curves have a negative log-log slope (shear-thinning screen); 13 are near flat</td>
 <td>Preliminary</td>
 <td>Most inks thin under shear, which suits extrusion; a screening slope is not a fitted flow model</td>
 <td>No action in Phase 05</td>
 <td>phase5_viscosity_curve_screening_summary.csv</td>
 </tr>
-<tr><td>46 of 46 modulus curves at a single fixed frequency; G′ exceeds G″ at fewer than half the points in 45 of 46</td>
+<tr>
+<th>2</th>
+<td>46 of 46 modulus curves at a single fixed frequency; G′ exceeds G″ at fewer than half the points in 45 of 46</td>
 <td>Preliminary</td>
 <td>Most inks respond more viscously than elastically across the strain range; no gel point or LVR is inferred</td>
 <td>No action in Phase 05</td>
 <td>phase5_moduli_curve_screening_summary.csv</td>
 </tr>
-<tr><td>Fraction-labelled strain reaches 335</td>
+<tr>
+<th>3</th>
+<td>Fraction-labelled strain reaches 335</td>
 <td>Unresolved</td>
 <td>Values far above 1 are unusual for a fraction; kept as labelled rather than reinterpreted as percent</td>
 <td>Yes — confirm the strain label with the instrument export or authors</td>
 <td>phase5_moduli_curve_screening_summary.csv</td>
 </tr>
-<tr><td>415 of 2,300 steady-shear points (18.0%) carry QC flags; oscillatory points carry none</td>
+<tr>
+<th>4</th>
+<td>415 of 2,300 steady-shear points (18.0%) carry QC flags; oscillatory points carry none</td>
 <td>Verified</td>
 <td>Flags come mainly from shear rates below the published range and non-positive values; excluded from log plots only</td>
 <td>Yes — state how flagged points are handled in any later analysis</td>
 <td>phase5_qc_prevalence_by_rheology_family.csv</td>
 </tr>
-<tr><td>Viscosity plotted in the source token mPas</td>
+<tr>
+<th>5</th>
+<td>Viscosity plotted in the source token mPas</td>
 <td>Unresolved</td>
 <td>Absolute viscosity values are not comparable with published Pa·s values until the unit is confirmed</td>
 <td>Yes — confirm the instrument unit notation</td>
 <td>phase5_viscosity_curve_screening_summary.csv</td>
 </tr>
-<tr><td>ALG/HA concentrations read from file names are candidate labels only</td>
+<tr>
+<th>6</th>
+<td>ALG/HA concentrations read from file names are candidate labels only</td>
 <td>Assumption</td>
 <td>Used to describe coverage, not as validated formulation variables</td>
 <td>No</td>
 <td>phase5_candidate_formulation_label_summary.csv</td>
 </tr>
-<tr><td>No printability target or model-ready feature set</td>
+<tr>
+<th>7</th>
+<td>No printability target or model-ready feature set</td>
 <td>Verified</td>
 <td>Supervised prediction is not supported yet: no confirmed sample links and no measured printability label</td>
 <td>No action in Phase 05</td>
 <td>phase5_analysis_boundary_table.csv</td>
-</tr>&lt;/tbody&gt;</table>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
