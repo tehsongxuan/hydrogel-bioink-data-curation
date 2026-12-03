@@ -7,7 +7,7 @@
 
 ## Reproducible run (current version)
 
-**Result:** `Phase 06: 10 of 10 checks passed, 0 warning(s), 0 failure(s).` The detailed ledger (`phase6_validation_summary.csv`) records 10 of 10 checks passed. Published run: 2 December 2026, on Windows with the pinned environment, after Phases 00–05.
+**Result:** `Phase 06: 10 of 10 checks passed, 0 warning(s), 0 failure(s).` The detailed ledger (`phase6_validation_summary.csv`) records 10 of 10 checks passed. Published run: 4 December 2026, on Windows with the pinned environment, after Phases 00–05.
 
 **How to run.** From the repository root, download the source files including the image archive with `python scripts/download_data.py --images` (460 MiB). Open the notebook, select the kernel built from `environment.yml`, then choose **Kernel → Restart Kernel and Run All Cells**. Phases run in order, because each phase reads the outputs of the phase before it. Phase 06 takes about 3–5 minutes, because each of the 1,031 images is opened once.
 
@@ -30,7 +30,7 @@ What the checks establish:
 - **Lineage from the source and from Phases 04–05.** `images.zip` and `image_index.csv` are checked against the verified download (P06-03), and the Phase 04 and 05 files used for context against their run manifests (P06-04).
 - **Standard project paths.** The notebook finds the project folder by looking for `README.md`, `environment.yml` and `notebooks/`, and reads every input from its standard location. Paths in the notebook, report and outputs are relative to the project folder, so no personal folder names appear. Outputs are written to `data/processed/image_file_audit/`.
 - **No optional switches.** Thresholds always use the NumPy implementation; the optional scikit-image setting and the local Matplotlib cache folder were removed, so results do not depend on an environment variable.
-- **Findings with status labels.** The notebook's final section lists its findings as **Verified**, **Preliminary**, **Assumption** or **Unresolved**.
+- **Findings with status labels.** The notebook's final section lists its findings as **Verified**, **Preliminary**, **Assumption** or **Unresolved**. The dataset licence is recorded as Verified: the Zenodo record is published under CC BY 4.0, so figures showing the source photographs can be published with credit to the dataset.
 
 ## Scope and method
 

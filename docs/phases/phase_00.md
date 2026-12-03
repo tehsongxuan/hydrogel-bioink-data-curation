@@ -7,7 +7,7 @@
 
 ## Reproducible run (current version)
 
-**Result:** `Phase 00: 5 of 6 checks passed, 1 warning(s), 0 failure(s).` Published run: 25 November 2026, on Windows with the pinned environment. The warning is expected: `images.zip` is needed only for Phase 06 and is downloaded separately with `python scripts/download_data.py --images`.
+**Result:** `Phase 00: 6 of 6 checks passed, 0 warning(s), 0 failure(s).` Published run: 3 December 2026, on Windows with the pinned environment, after all three source files were downloaded with `python scripts/download_data.py --images`. Without `images.zip`, check P00-06 gives a warning instead, because only Phase 06 needs that file.
 
 **How to run.** From the repository root, download the source files with `python scripts/download_data.py`. Open the notebook, select the kernel built from `environment.yml`, then choose **Kernel → Restart Kernel and Run All Cells**. Phases run in order, because each phase reads the outputs of the phase before it.
 
@@ -20,7 +20,7 @@ Phase 00 does not open or change any data. It confirms that the notebook is runn
 | P00-03 | Package versions match `environment.yml` | Pass — 8 of 8 match |
 | P00-04 | Source file `ALG-Ph_HA-Ph_rheology_data.zip` present and identical to the audited file (MD5) | Pass |
 | P00-05 | Source file `image_index.csv` present and identical to the audited file (MD5) | Pass |
-| P00-06 | Source file `images.zip` present (needed for Phase 06 only) | Warning — not downloaded in this run |
+| P00-06 | Source file `images.zip` present (needed for Phase 06 only) | Pass — present (459.8 MiB) |
 
 A different package version is reported as a warning, not a failure: the workflow still runs, but numerical outputs are only expected to match the published reports exactly under the pinned versions. A missing package or a changed source file is a failure, and the notebook stops.
 
@@ -28,9 +28,9 @@ A different package version is reported as a warning, not a failure: the workflo
 |---|---|---|
 | Rheology archive and image index are identical to the files audited in Phase 01 | Verified | Later phases read the same bytes as the published reports |
 | Python packages match `environment.yml` | Verified | Numerical outputs are expected to match the reports |
-| `images.zip` available for Phase 06 | Unresolved in the published run | Phases 00–05 can run; Phase 06 needs the download |
+| `images.zip` available for Phase 06 | Verified | Phase 06 image audit can run |
 | Source release is Zenodo v0.0.2 | Assumption | Version label read from the record page; the checksums, not the label, identify the files |
-| Dataset-specific reuse and redistribution terms | Unresolved | Raw files are not committed; derived tables and figures credit the source |
+| Dataset licence: Creative Commons Attribution 4.0 (CC BY 4.0), as stated on Zenodo record 19602891 | Verified | Reuse and redistribution, including derived tables and figures, are allowed with credit to the dataset; raw files are still downloaded rather than committed |
 | Physical-sample identity across rheology files and images | Unresolved | No sample identifiers link the files; later phases treat matches as candidates only |
 
 | Output (in `data/metadata/phase00/`) | Contents |
